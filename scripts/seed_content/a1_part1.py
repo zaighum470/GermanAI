@@ -1,0 +1,567 @@
+"""A1 modules 1-4."""
+
+from __future__ import annotations
+
+from seed_content.base import lesson, module
+
+A1_PART1_MODULES = [
+    module(
+        "A1",
+        1,
+        "German Fundamentals",
+        "Sounds, greetings, numbers and the first sentences about where you come from.",
+        "Alphabet, greetings, numbers, countries",
+        [
+            lesson(
+                "a1-m1-alphabet",
+                "Alphabet and sounds",
+                "communication",
+                "Learn the German alphabet and the letter combinations that sound different from English.",
+                "جرمن حروف تہجی اور آوازیں",
+                [
+                    "Say the German alphabet.",
+                    "Pronounce ä, ö, ü and ß.",
+                    "Read common letter combinations like ei, ie, ch and sch.",
+                ],
+                "German spelling is friendly: once you know the sounds, you can pronounce almost any word. The umlauts change the vowel, and ß is simply a sharp 's'.",
+                "Letter + sound → word",
+                [
+                    ("Vowels with umlauts", "ä sounds like 'e' in bed, ö like the 'u' in French 'tu', ü like 'ee' with rounded lips."),
+                    ("ei and ie", "'ei' sounds like 'eye' (Wein), 'ie' sounds like 'ee' (sieben)."),
+                    ("Special consonants", "w sounds like English 'v', v like 'f', z like 'ts', and ß like a sharp 's'."),
+                ],
+                [
+                    ("Straße", "street", "سڑک"),
+                    ("schön", "beautiful / nice", "خوبصورت"),
+                    ("Wein", "wine", "شراب"),
+                    ("sieben", "seven", "سات"),
+                    ("Zug", "train", "ٹرین"),
+                ],
+                [
+                    ("Ich heiße Zara.", "In German, 'z' is pronounced 'ts', so 'Zara' starts with a 'ts' sound.", "جرمن میں z کا تلفظ 'تس' ہوتا ہے۔"),
+                    ("Die Straße ist lang.", "Use ß for a sharp s; the vowel before it is usually long.", "ß تیز 'س' کی آواز دیتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Which word contains the sound 'eye'?", "Wein", "'ei' is pronounced like 'eye'."),
+                    ("fill_blank", "Complete: Ich wohne in einer großen ___ (street).", "Straße", "Straße is written with ß after a long vowel."),
+                    ("short_answer", "How do you pronounce the letter 'z' in German?", "ts", "German z is an affricate, like 'ts' in cats."),
+                ],
+            ),
+            lesson(
+                "a1-m1-greetings",
+                "Greetings and farewells",
+                "communication",
+                "Greet people formally and informally at the right time of day.",
+                "جرمن میں سلام اور الوداع",
+                [
+                    "Use 'Hallo', 'Guten Morgen', 'Guten Tag' and 'Guten Abend'.",
+                    "Choose between du and Sie.",
+                    "Say goodbye in formal and informal situations.",
+                ],
+                "A greeting depends on the time of day and on how well you know the person. In shops and offices, use the formal form with Sie.",
+                "Guten + time of day / Hallo + first name",
+                [
+                    ("Formal vs informal", "Use 'Sie' with strangers, officials and older people. Use 'du' with friends, family and children."),
+                    ("Time of day", "Morgen until about 11:00, Tag until about 18:00, Abend after that. 'Gute Nacht' is only for bedtime."),
+                ],
+                [
+                    ("Guten Morgen, Frau Weber.", "Good morning, Ms Weber.", "صبح بخیر، محترمہ ویبر۔"),
+                    ("Hallo Ben, wie geht's?", "Hi Ben, how are you? (informal)", "ہیلو بین، کیسے ہو؟"),
+                    ("Auf Wiedersehen!", "Goodbye! (formal)", "خدا حافظ!"),
+                    ("Tschüss, bis morgen!", "Bye, see you tomorrow! (informal)", "الوداع، کل ملتے ہیں!"),
+                ],
+                [
+                    ("Gute Nacht, Herr Klein!", "Guten Tag, Herr Klein!", "'Gute Nacht' is only used before sleeping, not when leaving an office.", "رات کو سوتے وقت 'Gute Nacht' کہتے ہیں، دن میں نہیں۔"),
+                ],
+                [
+                    ("multiple_choice", "It is 09:00. Which greeting fits a shop assistant?", "Guten Morgen", "Before about 11:00, use Guten Morgen."),
+                    ("fill_blank", "Formal goodbye: Auf ___!", "Wiedersehen", "Auf Wiedersehen is the standard formal goodbye."),
+                    ("short_answer", "Which pronoun do you use with a stranger: du or Sie?", "Sie", "Strangers are addressed formally with Sie."),
+                ],
+            ),
+            lesson(
+                "a1-m1-numbers",
+                "Numbers and prices",
+                "vocabulary",
+                "Count from 0 to 100 and understand prices in a shop.",
+                "جرمن گنتی اور قیمتیں",
+                [
+                    "Count from 0 to 20.",
+                    "Build numbers like 21 and 47.",
+                    "Ask and understand how much something costs.",
+                ],
+                "German numbers above 20 put the small number first: 21 is 'einundzwanzig' (one-and-twenty). Prices use 'Euro' and 'Cent'.",
+                "unit + und + ten",
+                [
+                    ("Teens", "13 to 19 end in -zehn: dreizehn, vierzehn, fünfzehn."),
+                    ("Tens", "20 zwanzig, 30 dreißig, 40 vierzig, 50 fünfzig, 60 sechzig, 70 siebzig, 80 achtzig, 90 neunzig, 100 hundert."),
+                    ("Prices", "Say 'drei Euro fünfzig'. In writing: 3,50 €."),
+                ],
+                [
+                    ("einundzwanzig", "twenty-one", "اکیس"),
+                    ("siebenundvierzig", "forty-seven", "سینتالیس"),
+                    ("Was kostet das Brot?", "How much does the bread cost?", "روٹی کی قیمت کتنی ہے؟"),
+                    ("Das kostet drei Euro fünfzig.", "That costs three euros fifty.", "اس کی قیمت ساڑھے تین یورو ہے۔"),
+                ],
+                [
+                    ("Ich habe zwanzigundfünf.", "Ich habe fünfundzwanzig.", "Above 20, the unit comes first: fünf + und + zwanzig.", "بیس کے بعد چھوٹا عدد پہلے آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Which number is 34?", "vierunddreißig", "34 = vier + und + dreißig."),
+                    ("fill_blank", "Write 67 in German: ___", "siebenundsechzig", "7 + und + 60."),
+                    ("short_answer", "How do you say 12?", "zwölf", "12 is irregular: zwölf."),
+                ],
+            ),
+            lesson(
+                "a1-m1-countries",
+                "Countries, languages and origin",
+                "communication",
+                "Say where you come from, where you live and which languages you speak.",
+                "ملک، زبان اور تعلق",
+                [
+                    "Ask 'Woher kommst du?' and answer.",
+                    "Say where you live with 'in'.",
+                    "Name languages with 'Ich spreche …'.",
+                ],
+                "Use 'Ich komme aus …' for your origin and 'Ich wohne in …' for your home. Most country names need no article; a few do, such as die Türkei and die Schweiz.",
+                "Ich komme aus + country · Ich wohne in + city",
+                [
+                    ("Origin", "'aus' is always followed by the dative, but country names usually show no ending."),
+                    ("Languages", "Languages are neuter nouns: Deutsch, Englisch, Urdu. 'Ich spreche Deutsch' needs no article."),
+                    ("Country names with articles", "die Schweiz, die Türkei, die USA, der Iran. Use 'in der Schweiz', 'in der Türkei'."),
+                ],
+                [
+                    ("Ich komme aus Pakistan.", "I come from Pakistan.", "میں پاکستان سے ہوں۔"),
+                    ("Ich wohne in Berlin.", "I live in Berlin.", "میں برلن میں رہتا ہوں۔"),
+                    ("Sprichst du Englisch?", "Do you speak English?", "کیا تم انگریزی بولتے ہو؟"),
+                    ("Meine Freundin kommt aus der Türkei.", "My friend comes from Turkey.", "میری دوست ترکی سے ہے۔"),
+                ],
+                [
+                    ("Ich bin aus Pakistan gekommen.", "Ich komme aus Pakistan.", "For origin, the simple present is normal; the Perfekt sounds like a one-off trip.", "اپنے ملک کے بارے میں سادہ حال استعمال کریں۔"),
+                ],
+                [
+                    ("multiple_choice", "Which sentence asks about origin?", "Woher kommst du?", "Woher = from where."),
+                    ("fill_blank", "Ich wohne ___ Hamburg.", "in", "Use 'in' with cities."),
+                    ("short_answer", "Say in German: I speak Urdu.", "Ich spreche Urdu.", "Use sprechen + language without an article."),
+                ],
+            ),
+        ],
+    ),
+    module(
+        "A1",
+        2,
+        "Basic Grammar",
+        "Pronouns, sein and haben, regular verbs and your first questions.",
+        "Pronouns, sein/haben, present tense, questions",
+        [
+            lesson(
+                "a1-m2-pronouns-sein",
+                "Pronouns and 'sein'",
+                "grammar",
+                "Use ich, du, er, sie, es, wir, ihr, sie with the verb sein.",
+                "ضمیریں اور فعل sein",
+                [
+                    "Name all personal pronouns.",
+                    "Conjugate 'sein' in the present.",
+                    "Introduce yourself with 'Ich bin …'.",
+                ],
+                "The verb 'sein' (to be) is irregular and very common. Learn its forms as a block: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+                "ich bin · du bist · er/sie/es ist · wir sind · ihr seid · sie/Sie sind",
+                [
+                    ("Formal Sie", "The formal 'Sie' always takes 'sind', even for one person: Sind Sie Frau Klein?"),
+                    ("sie vs sie", "Lowercase 'sie' = she or they; capital 'Sie' = you (formal). The verb form tells you which."),
+                ],
+                [
+                    ("Ich bin Lehrerin.", "I am a teacher (female).", "میں ٹیچر ہوں۔"),
+                    ("Bist du müde?", "Are you tired?", "کیا تم تھکے ہو؟"),
+                    ("Wir sind aus Lahore.", "We are from Lahore.", "ہم لاہور سے ہیں۔"),
+                    ("Sind Sie Herr Schmidt?", "Are you Mr Schmidt?", "کیا آپ محترم شمٹ ہیں؟"),
+                ],
+                [
+                    ("Ich sein Student.", "Ich bin Student.", "'sein' must be conjugated: ich bin.", "فعل کو صیغے کے مطابق بدلیں: ich bin۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Du ___ sehr freundlich.", "bist", "du always takes bist."),
+                    ("fill_blank", "Wir ___ aus Deutschland.", "sind", "wir takes sind."),
+                    ("short_answer", "Make it formal: Bist du Frau Braun?", "Sind Sie Frau Braun?", "Formal you = Sie + sind."),
+                ],
+            ),
+            lesson(
+                "a1-m2-haben",
+                "The verb 'haben'",
+                "grammar",
+                "Talk about what you have: family, time, pets and everyday objects.",
+                "فعل haben اور ملکیت",
+                [
+                    "Conjugate 'haben' in the present.",
+                    "Use 'ich habe' and 'du hast' in questions.",
+                    "Use kein to say you do not have something.",
+                ],
+                "The verb 'haben' (to have) is also irregular: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. Use it for possessions, family and many fixed phrases.",
+                "ich habe · du hast · er/sie/es hat · wir haben · ihr habt · sie/Sie haben",
+                [
+                    ("Time phrases", "'Ich habe Zeit' = I have time. 'Ich habe keine Zeit' = I have no time."),
+                    ("kein with nouns", "To negate a noun, use kein/keine: Ich habe kein Auto. Ich habe keine Schwester."),
+                ],
+                [
+                    ("Ich habe einen Bruder.", "I have a brother.", "میرا ایک بھائی ہے۔"),
+                    ("Hast du ein Haustier?", "Do you have a pet?", "کیا تمہارے پاس پالتو جانور ہے؟"),
+                    ("Wir haben heute keine Zeit.", "We have no time today.", "ہمارے پاس آج وقت نہیں ہے۔"),
+                ],
+                [
+                    ("Ich habe nicht ein Auto.", "Ich habe kein Auto.", "Negate nouns with kein, not nicht ein.", "اسم کی نفی kein سے کریں۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Er ___ zwei Schwestern.", "hat", "er/sie/es takes hat."),
+                    ("fill_blank", "Ich habe ___ Zeit. (no time)", "keine", "Zeit is feminine, so kein becomes keine."),
+                    ("short_answer", "Translate: Do you have a pen?", "Hast du einen Stift?", "Yes/no questions start with the verb."),
+                ],
+            ),
+            lesson(
+                "a1-m2-regular-verbs",
+                "Regular verbs in the present",
+                "grammar",
+                "Conjugate regular verbs by removing -en and adding the right ending.",
+                "باقاعدہ فعل حال میں",
+                [
+                    "Find the stem of a regular verb.",
+                    "Add -e, -st, -t, -en, -t, -en.",
+                    "Handle stems ending in -t or -d.",
+                ],
+                "Take a verb like 'wohnen', remove -en to get 'wohn-', then add the ending for each person. Most German verbs follow this pattern.",
+                "wohn- + e · st · t · en · t · en",
+                [
+                    ("Endings", "ich wohne, du wohnst, er/sie/es wohnt, wir wohnen, ihr wohnt, sie/Sie wohnen."),
+                    ("Extra e", "If the stem ends in -t or -d, add an e before -st and -t: du arbeitest, er arbeitet."),
+                    ("Vowel change", "A few verbs change their vowel with du/er, e.g. sprechen → du sprichst, er spricht. Learn these separately."),
+                ],
+                [
+                    ("Ich wohne in Hamburg.", "I live in Hamburg.", "میں ہیمبرگ میں رہتا ہوں۔"),
+                    ("Du arbeitest viel.", "You work a lot.", "تم بہت کام کرتے ہو۔"),
+                    ("Sie lernt Deutsch.", "She learns German.", "وہ جرمن سیکھتی ہے۔"),
+                    ("Wir spielen am Samstag Fußball.", "We play football on Saturday.", "ہم ہفتے کو فٹبال کھیلتے ہیں۔"),
+                ],
+                [
+                    ("Du wohnen in Berlin.", "Du wohnst in Berlin.", "du needs the ending -st.", "du کے ساتھ -st لگتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Er ___ in München. (wohnen)", "wohnt", "er takes -t."),
+                    ("fill_blank", "Du ___ jeden Tag. (arbeiten)", "arbeitest", "Stems in -t add an extra e: arbeitest."),
+                    ("short_answer", "Conjugate 'lernen' for wir.", "wir lernen", "wir takes the infinitive ending -en."),
+                ],
+            ),
+            lesson(
+                "a1-m2-questions",
+                "Questions",
+                "grammar",
+                "Ask yes/no questions and information questions with W-words.",
+                "جرمن میں سوال پوچھنا",
+                [
+                    "Make yes/no questions by moving the verb first.",
+                    "Use wer, was, wo, wann, wie and warum.",
+                    "Answer with short and full sentences.",
+                ],
+                "In a yes/no question, the conjugated verb comes first: 'Wohnst du in Berlin?'. In a W-question, the W-word comes first and the verb second: 'Wo wohnst du?'.",
+                "W-word + verb + subject + …?",
+                [
+                    ("Yes/no questions", "Verb first: Hast du Zeit? Kommt er morgen? The answer can be Ja, Nein or Doch."),
+                    ("W-words", "wer (who), was (what), wo (where), woher (from where), wohin (to where), wann (when), wie (how), warum (why)."),
+                    ("Doch", "Use 'Doch' to contradict a negative question: Hast du keine Zeit? – Doch, ich habe Zeit."),
+                ],
+                [
+                    ("Wo wohnst du?", "Where do you live?", "تم کہاں رہتے ہو؟"),
+                    ("Wann beginnt der Kurs?", "When does the course start?", "کورس کب شروع ہوتا ہے؟"),
+                    ("Sprichst du Deutsch?", "Do you speak German?", "کیا تم جرمن بولتے ہو؟"),
+                    ("Warum lernst du German?", "Why are you learning German?", "تم جرمن کیوں سیکھ رہے ہو؟"),
+                ],
+                [
+                    ("Wo du wohnst?", "Wo wohnst du?", "In a W-question the verb stays in second position.", "سوال میں فعل دوسری جگہ رہتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Which is a correct yes/no question?", "Kommst du heute?", "The verb comes first."),
+                    ("fill_blank", "___ heißt du? (What is your name?)", "Wie", "Use wie for 'how/what' in names."),
+                    ("short_answer", "Ask: Where do you come from?", "Woher kommst du?", "Woher = from where."),
+                ],
+            ),
+        ],
+    ),
+    module(
+        "A1",
+        3,
+        "Nouns and Articles",
+        "Gender, ein/eine, plurals, possessives and kein.",
+        "Gender, articles, plurals, possessives",
+        [
+            lesson(
+                "a1-m3-gender",
+                "Gender and der, die, das",
+                "grammar",
+                "Learn why every German noun has a gender and how to use the definite article.",
+                "جرمن اسم کی جنس اور der، die، das",
+                [
+                    "Name the three genders.",
+                    "Use der, die and das correctly.",
+                    "Recognise common gender patterns.",
+                ],
+                "Every German noun is masculine, feminine or neuter. The article must be learned with the noun: der Tisch, die Lampe, das Fenster. There are patterns, but memorising noun + article together is the safest strategy.",
+                "der/die/das + noun",
+                [
+                    ("Useful patterns", "-er often masculine (der Lehrer), -ung/-heit/-keit usually feminine (die Zeitung), -chen/-lein neuter (das Mädchen)."),
+                    ("People and professions", "Male people are usually masculine, female people feminine: der Arzt, die Ärztin."),
+                    ("No perfect rule", "Gender is grammatical, not logical: das Mädchen (girl) is neuter because of -chen."),
+                ],
+                [
+                    ("der Tisch", "the table", "میز"),
+                    ("die Lampe", "the lamp", "چراغ"),
+                    ("das Fenster", "the window", "کھڑکی"),
+                    ("die Zeitung", "the newspaper", "اخبار"),
+                    ("das Mädchen", "the girl", "لڑکی"),
+                ],
+                [
+                    ("die Mädchen", "das Mädchen", "The diminutive -chen makes the noun neuter.", "-chen والے اسم نپنس ہوتے ہیں۔"),
+                ],
+                [
+                    ("multiple_choice", "Which article fits 'Zeitung'?", "die", "-ung is normally feminine."),
+                    ("fill_blank", "___ Fenster ist offen.", "Das", "Fenster is neuter."),
+                    ("short_answer", "What is the article for 'Lehrer'?", "der", "Male professions are masculine."),
+                ],
+            ),
+            lesson(
+                "a1-m3-ein-eine",
+                "Indefinite articles: ein and eine",
+                "grammar",
+                "Say 'a' or 'an' and talk about one person or thing.",
+                "غیر معینہ حروف ein اور eine",
+                [
+                    "Use ein with masculine and neuter nouns.",
+                    "Use eine with feminine nouns.",
+                    "Use the negative form kein/keine.",
+                ],
+                "The indefinite article has only two forms in the nominative: ein for masculine and neuter, eine for feminine. There is no plural form; use no article or 'keine'.",
+                "ein + masculine/neuter · eine + feminine",
+                [
+                    ("Nominative", "der → ein, das → ein, die → eine."),
+                    ("Negation", "der/das → kein, die → keine: Das ist kein Problem. Ich habe keine Frage."),
+                    ("Plural", "Ein has no plural: Das sind Bücher. Not 'eins Bücher'."),
+                ],
+                [
+                    ("Das ist ein Stift.", "That is a pen.", "یہ ایک قلم ہے۔"),
+                    ("Ich habe eine Frage.", "I have a question.", "میرا ایک سوال ہے۔"),
+                    ("Das ist kein Problem.", "That is not a problem.", "یہ کوئی مسئلہ نہیں ہے۔"),
+                ],
+                [
+                    ("Ich habe ein Schwester.", "Ich habe eine Schwester.", "Schwester is feminine, so use eine.", "Schwester مونث ہے، اس لیے eine آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Das ist ___ Buch.", "ein", "Buch is neuter, so ein."),
+                    ("fill_blank", "Ich habe ___ Idee.", "eine", "Idee is feminine."),
+                    ("short_answer", "Make it negative: Das ist ein Problem.", "Das ist kein Problem.", "Neuter noun → kein."),
+                ],
+            ),
+            lesson(
+                "a1-m3-plurals",
+                "Plural forms",
+                "grammar",
+                "Form and recognise the most common German plural patterns.",
+                "جرمن اسم کی جمع",
+                [
+                    "Recognise common plural endings.",
+                    "Use the plural definite article 'die'.",
+                    "Match adjectives and verbs with plural nouns.",
+                ],
+                "All plural nouns use 'die' in the nominative. The noun itself changes in different ways: -e, -er, -n/-en, -s, or no ending with an umlaut.",
+                "die + plural noun",
+                [
+                    ("Common endings", "der Tisch → die Tische, das Kind → die Kinder, die Frau → die Frauen, das Auto → die Autos."),
+                    ("Umlaut plurals", "Some add an umlaut and -e or -er: der Stuhl → die Stühle, das Haus → die Häuser."),
+                    ("No plural", "Some nouns have no plural: die Milch, das Wasser, die Zeit."),
+                ],
+                [
+                    ("die Kinder", "the children", "بچے"),
+                    ("die Frauen", "the women", "عورتیں"),
+                    ("die Autos", "the cars", "کاریں"),
+                    ("die Stühle", "the chairs", "کرسیاں"),
+                ],
+                [
+                    ("die Kinders", "die Kinder", "Kind takes -er in the plural, not -s.", "Kind کی جمع Kinder ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "What is the plural of 'das Haus'?", "die Häuser", "Haus takes an umlaut and -er."),
+                    ("fill_blank", "Die ___ (woman) sprechen Deutsch.", "Frauen", "Frau → Frauen."),
+                    ("short_answer", "What is the plural article for all nouns?", "die", "All nominative plurals use die."),
+                ],
+            ),
+            lesson(
+                "a1-m3-possessives",
+                "Possessives and kein",
+                "grammar",
+                "Say my, your, his and her, and negate nouns correctly.",
+                "ملکیت کے الفاظ اور kein",
+                [
+                    "Use mein/meine and dein/deine.",
+                    "Match possessives to the noun's gender.",
+                    "Use kein/keine to negate nouns.",
+                ],
+                "Possessive words take the same endings as ein/eine: mein Bruder, meine Schwester, mein Kind. The ending depends on the noun that follows, not on the owner.",
+                "mein/dein/sein/ihr + noun",
+                [
+                    ("Forms", "ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr."),
+                    ("Endings", "Masculine/neuter: -; feminine/plural: -e. mein Vater, meine Mutter, meine Eltern."),
+                    ("kein", "kein follows the same pattern: kein Bruder, keine Schwester, keine Kinder."),
+                ],
+                [
+                    ("Mein Vater heißt Ali.", "My father is called Ali.", "میرے والد کا نام علی ہے۔"),
+                    ("Meine Mutter kommt aus Lahore.", "My mother comes from Lahore.", "میری والدہ لاہور سے ہیں۔"),
+                    ("Ist das dein Handy?", "Is that your phone?", "کیا یہ تمہارا فون ہے؟"),
+                    ("Ich habe keine Geschwister.", "I have no siblings.", "میرے کوئی بہن بھائی نہیں ہیں۔"),
+                ],
+                [
+                    ("Mein Schwester ist Ärztin.", "Meine Schwester ist Ärztin.", "Schwester is feminine, so mein becomes meine.", "مونث اسم کے ساتھ meine آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: ___ Mutter ist Lehrerin.", "Meine", "Mutter is feminine."),
+                    ("fill_blank", "Ist das ___ Buch? (your, neuter)", "dein", "Neuter noun takes dein without an ending."),
+                    ("short_answer", "Translate: I have no car.", "Ich habe kein Auto.", "Auto is neuter → kein."),
+                ],
+            ),
+        ],
+    ),
+    module(
+        "A1",
+        4,
+        "Sentence Formation",
+        "Word order, negation, the accusative and modal verbs.",
+        "Word order, negation, accusative, modal verbs",
+        [
+            lesson(
+                "a1-m4-word-order",
+                "Word order: the verb comes second",
+                "grammar",
+                "Build correct main clauses with the conjugated verb in position two.",
+                "جرمن جملے کی ترتیب",
+                [
+                    "Put the conjugated verb in second position.",
+                    "Move the subject after a fronted time or place phrase.",
+                    "Use the order time – manner – place.",
+                ],
+                "In a German main clause, the conjugated verb is always the second element. If you start with a time phrase, the subject moves behind the verb: 'Am Montag arbeite ich.'",
+                "Position 1 + verb + subject + rest",
+                [
+                    ("Verb second", "Ich lerne heute Deutsch. / Heute lerne ich Deutsch. The verb stays second."),
+                    ("Time before place", "Ich fahre morgen mit dem Bus nach Berlin. (time – manner – place)"),
+                    ("Statement vs question", "In yes/no questions the verb moves to position one."),
+                ],
+                [
+                    ("Ich lerne heute Deutsch.", "I am learning German today.", "میں آج جرمن سیکھ رہا ہوں۔"),
+                    ("Heute lerne ich Deutsch.", "Today I am learning German.", "آج میں جرمن سیکھ رہا ہوں۔"),
+                    ("Am Samstag fahren wir nach Köln.", "On Saturday we are going to Cologne.", "ہفتے کو ہم کولون جا رہے ہیں۔"),
+                ],
+                [
+                    ("Heute ich lerne Deutsch.", "Heute lerne ich Deutsch.", "After a fronted phrase, the verb still comes second and the subject follows it.", "پہلے وقت لکھیں تو فعل دوسری جگہ اور فاعل اس کے بعد آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Which sentence is correct?", "Morgen arbeite ich.", "Verb second after the time phrase."),
+                    ("fill_blank", "Am Abend ___ ich Musik. (hören)", "höre", "Verb in second position."),
+                    ("short_answer", "Rewrite with 'Heute' first: Ich gehe ins Kino.", "Heute gehe ich ins Kino.", "Subject moves behind the verb."),
+                ],
+            ),
+            lesson(
+                "a1-m4-negation",
+                "Negation with nicht and kein",
+                "grammar",
+                "Say no to verbs, adjectives and nouns with the right negative word.",
+                "نفی: nicht اور kein",
+                [
+                    "Use 'nicht' for verbs and adjectives.",
+                    "Use 'kein' for nouns.",
+                    "Place 'nicht' in the right position.",
+                ],
+                "Use 'nicht' to negate an action, an adjective or a whole sentence. Use 'kein' before a noun that has ein or no article. 'Nicht' usually stands at the end of the sentence or before the word it negates.",
+                "nicht + verb/adjective · kein + noun",
+                [
+                    ("kein", "Ich habe kein Geld. Er ist kein Lehrer. Wir haben keine Zeit."),
+                    ("nicht position", "Ich komme heute nicht. Das ist nicht gut. Er wohnt nicht in Berlin."),
+                    ("nicht vs kein", "If the positive sentence uses ein or no article, negate with kein. If it uses der/die/das, use nicht: Das ist nicht der Bus."),
+                ],
+                [
+                    ("Ich arbeite heute nicht.", "I am not working today.", "میں آج کام نہیں کر رہا۔"),
+                    ("Das ist nicht teuer.", "That is not expensive.", "یہ مہنگا نہیں ہے۔"),
+                    ("Ich habe keine Zeit.", "I have no time.", "میرے پاس وقت نہیں ہے۔"),
+                ],
+                [
+                    ("Ich habe nicht Zeit.", "Ich habe keine Zeit.", "Zeit is a noun, so use keine.", "اسم کی نفی kein/keine سے ہوتی ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Das ist ___ Problem.", "kein", "Problem is neuter."),
+                    ("fill_blank", "Ich verstehe das ___.", "nicht", "Negate the verb with nicht at the end."),
+                    ("short_answer", "Negate: Ich habe ein Auto.", "Ich habe kein Auto.", "Noun with ein → kein."),
+                ],
+            ),
+            lesson(
+                "a1-m4-accusative",
+                "The accusative case",
+                "grammar",
+                "Use the accusative for the direct object and change only the masculine article.",
+                "مفعولِ بہ (accusative) کا استعمال",
+                [
+                    "Identify the direct object.",
+                    "Change der → den and ein → einen.",
+                    "Use mich, dich, ihn, sie, es.",
+                ],
+                "The accusative marks the person or thing that receives the action. Only masculine articles change: der → den, ein → einen. Feminine, neuter and plural stay the same.",
+                "subject + verb + accusative object",
+                [
+                    ("Articles", "der Stift → den Stift, ein Stift → einen Stift. die Lampe → die Lampe, das Buch → das Buch."),
+                    ("Pronouns", "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie."),
+                    ("Common verbs", "haben, kaufen, essen, trinken, sehen, brauchen and möchten often take an accusative object."),
+                ],
+                [
+                    ("Ich kaufe den Apfel.", "I am buying the apple.", "میں سیب خرید رہا ہوں۔"),
+                    ("Ich habe einen Bruder.", "I have a brother.", "میرا ایک بھائی ہے۔"),
+                    ("Siehst du mich?", "Do you see me?", "کیا تم مجھے دیکھ رہے ہو؟"),
+                ],
+                [
+                    ("Ich kaufe der Apfel.", "Ich kaufe den Apfel.", "Apfel is masculine, so der becomes den in the accusative.", "مذکر اسم کے ساتھ der کا den بنتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich brauche ___ Stift. (ein)", "einen", "Masculine accusative → einen."),
+                    ("fill_blank", "Ich sehe ___ Frau. (die)", "die", "Feminine accusative does not change."),
+                    ("short_answer", "Replace 'den Mann' with a pronoun: Ich sehe den Mann.", "Ich sehe ihn.", "Masculine accusative pronoun = ihn."),
+                ],
+            ),
+            lesson(
+                "a1-m4-modals",
+                "Modal verbs and separable verbs",
+                "grammar",
+                "Express ability, permission and obligation, and use verbs like aufstehen.",
+                "موڈل فعل اور الگ ہونے والے فعل",
+                [
+                    "Conjugate können, müssen, wollen and möchten.",
+                    "Place the second verb at the end.",
+                    "Split separable verbs like aufstehen.",
+                ],
+                "Modal verbs change the main verb into an infinitive at the end: 'Ich kann heute nicht kommen.' Separable verbs split: 'Ich stehe um sieben Uhr auf.'",
+                "modal verb + … + infinitive",
+                [
+                    ("Modal forms", "können: kann, kannst, kann, können, könnt, können. müssen: muss, musst, muss, müssen, müsst, müssen."),
+                    ("Sentence bracket", "The modal is in position two, the infinitive at the end: Wir wollen am Wochenende nach Berlin fahren."),
+                    ("Separable verbs", "aufstehen → ich stehe auf, einkaufen → ich kaufe ein, anrufen → ich rufe an."),
+                ],
+                [
+                    ("Ich kann gut kochen.", "I can cook well.", "میں اچھا کھانا پکا سکتا ہوں۔"),
+                    ("Wir müssen jetzt gehen.", "We have to go now.", "ہمیں ابھی جانا ہے۔"),
+                    ("Ich stehe um sechs Uhr auf.", "I get up at six o'clock.", "میں چھ بجے اٹھتا ہوں۔"),
+                    ("Rufst du mich später an?", "Will you call me later?", "کیا تم مجھے بعد میں کال کروگے؟"),
+                ],
+                [
+                    ("Ich kann kommen heute nicht.", "Ich kann heute nicht kommen.", "The infinitive goes to the end.", "دوسرا فعل جملے کے آخر میں آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich ___ heute nicht arbeiten. (können)", "kann", "ich kann."),
+                    ("fill_blank", "Ich stehe um sieben Uhr ___. (aufstehen)", "auf", "Separable prefix goes to the end."),
+                    ("short_answer", "Translate: We want to travel to Berlin.", "Wir wollen nach Berlin fahren.", "Modal + infinitive at the end."),
+                ],
+            ),
+        ],
+    ),
+]

@@ -1,0 +1,372 @@
+{
+  "level_code": "A1",
+  "module_number": 2,
+  "title": "Basic Grammar",
+  "description": "Pronouns, sein and haben, regular verbs and your first questions.",
+  "focus": "Pronouns, sein/haben, present tense, questions",
+  "estimated_minutes": 48,
+  "sort_order": 2,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m2-pronouns-sein",
+      "title": "Pronouns and 'sein'",
+      "lesson_type": "grammar",
+      "summary": "Use ich, du, er, sie, es, wir, ihr, sie with the verb sein.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name all personal pronouns.",
+          "Conjugate 'sein' in the present.",
+          "Introduce yourself with 'Ich bin …'."
+        ],
+        "explanation": {
+          "en": "The verb 'sein' (to be) is irregular and very common. Learn its forms as a block: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+          "ur": "اس سبق میں آپ ضمیریں اور فعل sein سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "ich bin · du bist · er/sie/es ist · wir sind · ihr seid · sie/Sie sind",
+        "rules": [
+          {
+            "title": "Formal Sie",
+            "detail_en": "The formal 'Sie' always takes 'sind', even for one person: Sind Sie Frau Klein?",
+            "detail_ur": ""
+          },
+          {
+            "title": "sie vs sie",
+            "detail_en": "Lowercase 'sie' = she or they; capital 'Sie' = you (formal). The verb form tells you which.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich bin Lehrerin.",
+            "en": "I am a teacher (female).",
+            "ur": "میں ٹیچر ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Bist du müde?",
+            "en": "Are you tired?",
+            "ur": "کیا تم تھکے ہو؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir sind aus Lahore.",
+            "en": "We are from Lahore.",
+            "ur": "ہم لاہور سے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sind Sie Herr Schmidt?",
+            "en": "Are you Mr Schmidt?",
+            "ur": "کیا آپ محترم شمٹ ہیں؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich sein Student.",
+            "right": "Ich bin Student.",
+            "why_en": "'sein' must be conjugated: ich bin.",
+            "why_ur": "فعل کو صیغے کے مطابق بدلیں: ich bin۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Du ___ sehr freundlich.",
+            "answer": "bist",
+            "explanation": "du always takes bist."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Wir ___ aus Deutschland.",
+            "answer": "sind",
+            "explanation": "wir takes sind."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Make it formal: Bist du Frau Braun?",
+            "answer": "Sind Sie Frau Braun?",
+            "explanation": "Formal you = Sie + sind."
+          }
+        ],
+        "summary_en": "Use ich, du, er, sie, es, wir, ihr, sie with the verb sein.",
+        "summary_ur": "خلاصہ: ضمیریں اور فعل sein۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m2-haben",
+      "title": "The verb 'haben'",
+      "lesson_type": "grammar",
+      "summary": "Talk about what you have: family, time, pets and everyday objects.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Conjugate 'haben' in the present.",
+          "Use 'ich habe' and 'du hast' in questions.",
+          "Use kein to say you do not have something."
+        ],
+        "explanation": {
+          "en": "The verb 'haben' (to have) is also irregular: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. Use it for possessions, family and many fixed phrases.",
+          "ur": "اس سبق میں آپ فعل haben اور ملکیت سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "ich habe · du hast · er/sie/es hat · wir haben · ihr habt · sie/Sie haben",
+        "rules": [
+          {
+            "title": "Time phrases",
+            "detail_en": "'Ich habe Zeit' = I have time. 'Ich habe keine Zeit' = I have no time.",
+            "detail_ur": ""
+          },
+          {
+            "title": "kein with nouns",
+            "detail_en": "To negate a noun, use kein/keine: Ich habe kein Auto. Ich habe keine Schwester.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe einen Bruder.",
+            "en": "I have a brother.",
+            "ur": "میرا ایک بھائی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Hast du ein Haustier?",
+            "en": "Do you have a pet?",
+            "ur": "کیا تمہارے پاس پالتو جانور ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir haben heute keine Zeit.",
+            "en": "We have no time today.",
+            "ur": "ہمارے پاس آج وقت نہیں ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe nicht ein Auto.",
+            "right": "Ich habe kein Auto.",
+            "why_en": "Negate nouns with kein, not nicht ein.",
+            "why_ur": "اسم کی نفی kein سے کریں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Er ___ zwei Schwestern.",
+            "answer": "hat",
+            "explanation": "er/sie/es takes hat."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich habe ___ Zeit. (no time)",
+            "answer": "keine",
+            "explanation": "Zeit is feminine, so kein becomes keine."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: Do you have a pen?",
+            "answer": "Hast du einen Stift?",
+            "explanation": "Yes/no questions start with the verb."
+          }
+        ],
+        "summary_en": "Talk about what you have: family, time, pets and everyday objects.",
+        "summary_ur": "خلاصہ: فعل haben اور ملکیت۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m2-regular-verbs",
+      "title": "Regular verbs in the present",
+      "lesson_type": "grammar",
+      "summary": "Conjugate regular verbs by removing -en and adding the right ending.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Find the stem of a regular verb.",
+          "Add -e, -st, -t, -en, -t, -en.",
+          "Handle stems ending in -t or -d."
+        ],
+        "explanation": {
+          "en": "Take a verb like 'wohnen', remove -en to get 'wohn-', then add the ending for each person. Most German verbs follow this pattern.",
+          "ur": "اس سبق میں آپ باقاعدہ فعل حال میں سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "wohn- + e · st · t · en · t · en",
+        "rules": [
+          {
+            "title": "Endings",
+            "detail_en": "ich wohne, du wohnst, er/sie/es wohnt, wir wohnen, ihr wohnt, sie/Sie wohnen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Extra e",
+            "detail_en": "If the stem ends in -t or -d, add an e before -st and -t: du arbeitest, er arbeitet.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Vowel change",
+            "detail_en": "A few verbs change their vowel with du/er, e.g. sprechen → du sprichst, er spricht. Learn these separately.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich wohne in Hamburg.",
+            "en": "I live in Hamburg.",
+            "ur": "میں ہیمبرگ میں رہتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Du arbeitest viel.",
+            "en": "You work a lot.",
+            "ur": "تم بہت کام کرتے ہو۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sie lernt Deutsch.",
+            "en": "She learns German.",
+            "ur": "وہ جرمن سیکھتی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir spielen am Samstag Fußball.",
+            "en": "We play football on Saturday.",
+            "ur": "ہم ہفتے کو فٹبال کھیلتے ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Du wohnen in Berlin.",
+            "right": "Du wohnst in Berlin.",
+            "why_en": "du needs the ending -st.",
+            "why_ur": "du کے ساتھ -st لگتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Er ___ in München. (wohnen)",
+            "answer": "wohnt",
+            "explanation": "er takes -t."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Du ___ jeden Tag. (arbeiten)",
+            "answer": "arbeitest",
+            "explanation": "Stems in -t add an extra e: arbeitest."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Conjugate 'lernen' for wir.",
+            "answer": "wir lernen",
+            "explanation": "wir takes the infinitive ending -en."
+          }
+        ],
+        "summary_en": "Conjugate regular verbs by removing -en and adding the right ending.",
+        "summary_ur": "خلاصہ: باقاعدہ فعل حال میں۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m2-questions",
+      "title": "Questions",
+      "lesson_type": "grammar",
+      "summary": "Ask yes/no questions and information questions with W-words.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Make yes/no questions by moving the verb first.",
+          "Use wer, was, wo, wann, wie and warum.",
+          "Answer with short and full sentences."
+        ],
+        "explanation": {
+          "en": "In a yes/no question, the conjugated verb comes first: 'Wohnst du in Berlin?'. In a W-question, the W-word comes first and the verb second: 'Wo wohnst du?'.",
+          "ur": "اس سبق میں آپ جرمن میں سوال پوچھنا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "W-word + verb + subject + …?",
+        "rules": [
+          {
+            "title": "Yes/no questions",
+            "detail_en": "Verb first: Hast du Zeit? Kommt er morgen? The answer can be Ja, Nein or Doch.",
+            "detail_ur": ""
+          },
+          {
+            "title": "W-words",
+            "detail_en": "wer (who), was (what), wo (where), woher (from where), wohin (to where), wann (when), wie (how), warum (why).",
+            "detail_ur": ""
+          },
+          {
+            "title": "Doch",
+            "detail_en": "Use 'Doch' to contradict a negative question: Hast du keine Zeit? – Doch, ich habe Zeit.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wo wohnst du?",
+            "en": "Where do you live?",
+            "ur": "تم کہاں رہتے ہو؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Wann beginnt der Kurs?",
+            "en": "When does the course start?",
+            "ur": "کورس کب شروع ہوتا ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Sprichst du Deutsch?",
+            "en": "Do you speak German?",
+            "ur": "کیا تم جرمن بولتے ہو؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Warum lernst du German?",
+            "en": "Why are you learning German?",
+            "ur": "تم جرمن کیوں سیکھ رہے ہو؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Wo du wohnst?",
+            "right": "Wo wohnst du?",
+            "why_en": "In a W-question the verb stays in second position.",
+            "why_ur": "سوال میں فعل دوسری جگہ رہتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is a correct yes/no question?",
+            "answer": "Kommst du heute?",
+            "explanation": "The verb comes first."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ heißt du? (What is your name?)",
+            "answer": "Wie",
+            "explanation": "Use wie for 'how/what' in names."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Ask: Where do you come from?",
+            "answer": "Woher kommst du?",
+            "explanation": "Woher = from where."
+          }
+        ],
+        "summary_en": "Ask yes/no questions and information questions with W-words.",
+        "summary_ur": "خلاصہ: جرمن میں سوال پوچھنا۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

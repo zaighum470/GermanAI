@@ -1,0 +1,369 @@
+{
+  "level_code": "A1",
+  "module_number": 7,
+  "title": "A1 Practice",
+  "description": "Mixed practice for reading, listening, writing, speaking and the A1 mock exam.",
+  "focus": "Integrated practice and assessment",
+  "estimated_minutes": 48,
+  "sort_order": 7,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m7-reading-listening",
+      "title": "Reading and listening strategies",
+      "lesson_type": "practice",
+      "summary": "Use simple strategies to understand short A1 texts and audio.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Find key words in a short text.",
+          "Predict content from the title.",
+          "Listen for numbers, names and times."
+        ],
+        "explanation": {
+          "en": "You do not need every word. Look for known words, numbers and names. In listening, focus on the question first, then listen for the answer.",
+          "ur": "اس سبق میں آپ پڑھنے اور سننے کی حکمتِ عملی سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Question → key words → answer",
+        "rules": [
+          {
+            "title": "Skimming",
+            "detail_en": "Read the title and the first sentence. Ask: who, where, when, what?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Scanning",
+            "detail_en": "For a price or time, look only for numbers and currency words.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Listening twice",
+            "detail_en": "First listen for the situation, then for the specific detail.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Apotheke ist am Marktplatz.",
+            "en": "The pharmacy is on the market square.",
+            "ur": "فارمیسی بازار کے چوک پر ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Der Zug fährt um 14:30 Uhr.",
+            "en": "The train leaves at 14:30.",
+            "ur": "ٹرین 14:30 بجے روانہ ہوتی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Öffnungszeiten: Montag bis Freitag, 9 bis 18 Uhr.",
+            "en": "Opening hours: Monday to Friday, 9 to 18.",
+            "ur": "اوقاتِ کار: پیر تا جمعہ، 9 سے 18 بجے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "I must understand every word.",
+            "right": "Focus on the key words and the question.",
+            "why_en": "For A1, key-word reading is enough; do not panic about unknown words.",
+            "why_ur": "ہر لفظ سمجھنا ضروری نہیں؛ اہم الفاظ پر توجہ دیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "A text says 'Die Praxis ist geschlossen'. What does it mean?",
+            "answer": "The practice is closed.",
+            "explanation": "geschlossen = closed."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "A ticket says 'Abfahrt 09:15'. What time does it leave?",
+            "answer": "09:15",
+            "explanation": "Abfahrt = departure."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Name one strategy for listening.",
+            "answer": "Listen for key words / numbers.",
+            "explanation": "Key words carry the answer."
+          }
+        ],
+        "summary_en": "Use simple strategies to understand short A1 texts and audio.",
+        "summary_ur": "خلاصہ: پڑھنے اور سننے کی حکمتِ عملی۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m7-writing",
+      "title": "Writing a short message",
+      "lesson_type": "practice",
+      "summary": "Write a greeting, an invitation or a short message of 4-6 sentences.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use a greeting and a closing.",
+          "Write short, correct main clauses.",
+          "Check articles, verb endings and capitals."
+        ],
+        "explanation": {
+          "en": "A1 writing is about clear, short sentences. Plan three points: why you are writing, the key information and a closing. Then check every verb and noun.",
+          "ur": "اس سبق میں آپ مختصر جرمن پیغام لکھنا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Greeting + information + closing",
+        "rules": [
+          {
+            "title": "Greetings",
+            "detail_en": "Liebe Anna, / Hallo Ben, / Guten Tag Frau Weber,",
+            "detail_ur": ""
+          },
+          {
+            "title": "Closings",
+            "detail_en": "Viele Grüße / Bis bald / Mit freundlichen Grüßen (formal)",
+            "detail_ur": ""
+          },
+          {
+            "title": "Capital letters",
+            "detail_en": "All nouns are capitalised in German: Haus, Zeit, Freund.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Hallo Ben, hast du am Samstag Zeit?",
+            "en": "Hi Ben, do you have time on Saturday?",
+            "ur": "ہیلو بین، کیا تمہارے پاس ہفتے کو وقت ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir können um 18 Uhr ins Kino gehen.",
+            "en": "We can go to the cinema at 18:00.",
+            "ur": "ہم 18 بجے سنیما جا سکتے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Viele Grüße, Sara",
+            "en": "Best wishes, Sara",
+            "ur": "بہت دعائیں، سارہ",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "hallo ben, ich habe zeit am samstag.",
+            "right": "Hallo Ben, ich habe am Samstag Zeit.",
+            "why_en": "Capitalise names and nouns; put the time phrase after the verb.",
+            "why_ur": "نام اور اسم بڑے حروف میں لکھیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which closing is informal?",
+            "answer": "Viele Grüße",
+            "explanation": "Viele Grüße works with friends and acquaintances."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ Anna, wie geht es dir?",
+            "answer": "Liebe",
+            "explanation": "Liebe + female name."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Write one sentence inviting a friend for coffee.",
+            "answer": "Hast du Lust auf einen Kaffee?",
+            "explanation": "Hast du Lust auf …? = Do you feel like …?"
+          }
+        ],
+        "summary_en": "Write a greeting, an invitation or a short message of 4-6 sentences.",
+        "summary_ur": "خلاصہ: مختصر جرمن پیغام لکھنا۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m7-speaking",
+      "title": "Speaking with confidence",
+      "lesson_type": "practice",
+      "summary": "Prepare and deliver short A1 answers about yourself and your day.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Answer five common A1 questions.",
+          "Use filler phrases to gain time.",
+          "Self-correct without stopping."
+        ],
+        "explanation": {
+          "en": "Speak in short sentences and do not fear mistakes. Learn five answers by heart: name, origin, home, job/studies and hobby. Use 'Also …' or 'Moment …' while you think.",
+          "ur": "اس سبق میں آپ اعتماد سے جرمن بولنا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Question → short answer + one detail",
+        "rules": [
+          {
+            "title": "Core answers",
+            "detail_en": "Ich heiße …, Ich komme aus …, Ich wohne in …, Ich arbeite als …, In meiner Freizeit …",
+            "detail_ur": ""
+          },
+          {
+            "title": "Gaining time",
+            "detail_en": "Also … / Moment bitte … / Wie sagt man …?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Self-correction",
+            "detail_en": "Ich habe … äh, ich bin … — correct yourself and continue.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "In meiner Freizeit lese ich gern.",
+            "en": "In my free time I like reading.",
+            "ur": "فرصت کے وقت میں پڑھنا پسند کرتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich arbeite als Verkäufer.",
+            "en": "I work as a sales assistant.",
+            "ur": "میں سیلز اسسٹنٹ کے طور پر کام کرتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Kannst du das bitte wiederholen?",
+            "en": "Can you repeat that, please?",
+            "ur": "کیا آپ اسے دوبارہ کہہ سکتے ہیں؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bin wohne in Berlin.",
+            "right": "Ich wohne in Berlin.",
+            "why_en": "Use one verb: either sein or wohnen, not both.",
+            "why_ur": "ایک ہی فعل استعمال کریں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which phrase buys you thinking time?",
+            "answer": "Moment bitte …",
+            "explanation": "Moment bitte = one moment, please."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "In meiner ___ spiele ich Fußball. (free time)",
+            "answer": "Freizeit",
+            "explanation": "die Freizeit = free time."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Answer: Woher kommst du?",
+            "answer": "Ich komme aus …",
+            "explanation": "Use kommen aus."
+          }
+        ],
+        "summary_en": "Prepare and deliver short A1 answers about yourself and your day.",
+        "summary_ur": "خلاصہ: اعتماد سے جرمن بولنا۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m7-mock-exam",
+      "title": "A1 mock exam",
+      "lesson_type": "assessment",
+      "summary": "Practise the format of an A1 exam: reading, listening, writing and speaking.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Understand the four A1 exam parts.",
+          "Manage your time in each part.",
+          "Identify what to revise next."
+        ],
+        "explanation": {
+          "en": "A typical A1 exam tests reading, listening, writing and speaking. Do the easy questions first, read the task twice and leave time to check your writing.",
+          "ur": "اس سبق میں آپ A1 ماک امتحان سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Reading → Listening → Writing → Speaking",
+        "rules": [
+          {
+            "title": "Reading",
+            "detail_en": "Short notices, emails and adverts. Find specific information.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Listening",
+            "detail_en": "Short announcements and conversations. Listen twice if allowed.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Writing",
+            "detail_en": "A short message or form. Include all required points.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Speaking",
+            "detail_en": "Introduce yourself, ask and answer simple questions.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Lesen Sie die Aufgabe genau.",
+            "en": "Read the task carefully.",
+            "ur": "ہدایت غور سے پڑھیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Schreiben Sie 4 bis 6 Sätze.",
+            "en": "Write 4 to 6 sentences.",
+            "ur": "چار سے چھ جملے لکھیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sprechen Sie langsam und deutlich.",
+            "en": "Speak slowly and clearly.",
+            "ur": "آہستہ اور واضح بولیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "I will write one long complicated sentence.",
+            "right": "Write several short, correct sentences.",
+            "why_en": "At A1, short correct sentences score better than long risky ones.",
+            "why_ur": "A1 میں مختصر اور درست جملے بہتر ہیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which part usually comes first in the exam?",
+            "answer": "Reading",
+            "explanation": "Most A1 exams start with reading or listening; check your exam's order."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "In writing, include all ___ from the task.",
+            "answer": "points / information",
+            "explanation": "Missing content loses marks."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "What should you do before writing?",
+            "answer": "Read the task twice and plan.",
+            "explanation": "Planning prevents missing information."
+          }
+        ],
+        "summary_en": "Practise the format of an A1 exam: reading, listening, writing and speaking.",
+        "summary_ur": "خلاصہ: A1 ماک امتحان۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

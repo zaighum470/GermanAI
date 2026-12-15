@@ -1,0 +1,370 @@
+{
+  "level_code": "A1",
+  "module_number": 4,
+  "title": "Sentence Formation",
+  "description": "Word order, negation, the accusative and modal verbs.",
+  "focus": "Word order, negation, accusative, modal verbs",
+  "estimated_minutes": 48,
+  "sort_order": 4,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m4-word-order",
+      "title": "Word order: the verb comes second",
+      "lesson_type": "grammar",
+      "summary": "Build correct main clauses with the conjugated verb in position two.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Put the conjugated verb in second position.",
+          "Move the subject after a fronted time or place phrase.",
+          "Use the order time – manner – place."
+        ],
+        "explanation": {
+          "en": "In a German main clause, the conjugated verb is always the second element. If you start with a time phrase, the subject moves behind the verb: 'Am Montag arbeite ich.'",
+          "ur": "اس سبق میں آپ جرمن جملے کی ترتیب سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Position 1 + verb + subject + rest",
+        "rules": [
+          {
+            "title": "Verb second",
+            "detail_en": "Ich lerne heute Deutsch. / Heute lerne ich Deutsch. The verb stays second.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Time before place",
+            "detail_en": "Ich fahre morgen mit dem Bus nach Berlin. (time – manner – place)",
+            "detail_ur": ""
+          },
+          {
+            "title": "Statement vs question",
+            "detail_en": "In yes/no questions the verb moves to position one.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich lerne heute Deutsch.",
+            "en": "I am learning German today.",
+            "ur": "میں آج جرمن سیکھ رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Heute lerne ich Deutsch.",
+            "en": "Today I am learning German.",
+            "ur": "آج میں جرمن سیکھ رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Am Samstag fahren wir nach Köln.",
+            "en": "On Saturday we are going to Cologne.",
+            "ur": "ہفتے کو ہم کولون جا رہے ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Heute ich lerne Deutsch.",
+            "right": "Heute lerne ich Deutsch.",
+            "why_en": "After a fronted phrase, the verb still comes second and the subject follows it.",
+            "why_ur": "پہلے وقت لکھیں تو فعل دوسری جگہ اور فاعل اس کے بعد آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which sentence is correct?",
+            "answer": "Morgen arbeite ich.",
+            "explanation": "Verb second after the time phrase."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Am Abend ___ ich Musik. (hören)",
+            "answer": "höre",
+            "explanation": "Verb in second position."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Rewrite with 'Heute' first: Ich gehe ins Kino.",
+            "answer": "Heute gehe ich ins Kino.",
+            "explanation": "Subject moves behind the verb."
+          }
+        ],
+        "summary_en": "Build correct main clauses with the conjugated verb in position two.",
+        "summary_ur": "خلاصہ: جرمن جملے کی ترتیب۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m4-negation",
+      "title": "Negation with nicht and kein",
+      "lesson_type": "grammar",
+      "summary": "Say no to verbs, adjectives and nouns with the right negative word.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use 'nicht' for verbs and adjectives.",
+          "Use 'kein' for nouns.",
+          "Place 'nicht' in the right position."
+        ],
+        "explanation": {
+          "en": "Use 'nicht' to negate an action, an adjective or a whole sentence. Use 'kein' before a noun that has ein or no article. 'Nicht' usually stands at the end of the sentence or before the word it negates.",
+          "ur": "اس سبق میں آپ نفی: nicht اور kein سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "nicht + verb/adjective · kein + noun",
+        "rules": [
+          {
+            "title": "kein",
+            "detail_en": "Ich habe kein Geld. Er ist kein Lehrer. Wir haben keine Zeit.",
+            "detail_ur": ""
+          },
+          {
+            "title": "nicht position",
+            "detail_en": "Ich komme heute nicht. Das ist nicht gut. Er wohnt nicht in Berlin.",
+            "detail_ur": ""
+          },
+          {
+            "title": "nicht vs kein",
+            "detail_en": "If the positive sentence uses ein or no article, negate with kein. If it uses der/die/das, use nicht: Das ist nicht der Bus.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich arbeite heute nicht.",
+            "en": "I am not working today.",
+            "ur": "میں آج کام نہیں کر رہا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das ist nicht teuer.",
+            "en": "That is not expensive.",
+            "ur": "یہ مہنگا نہیں ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich habe keine Zeit.",
+            "en": "I have no time.",
+            "ur": "میرے پاس وقت نہیں ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe nicht Zeit.",
+            "right": "Ich habe keine Zeit.",
+            "why_en": "Zeit is a noun, so use keine.",
+            "why_ur": "اسم کی نفی kein/keine سے ہوتی ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Das ist ___ Problem.",
+            "answer": "kein",
+            "explanation": "Problem is neuter."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich verstehe das ___.",
+            "answer": "nicht",
+            "explanation": "Negate the verb with nicht at the end."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Negate: Ich habe ein Auto.",
+            "answer": "Ich habe kein Auto.",
+            "explanation": "Noun with ein → kein."
+          }
+        ],
+        "summary_en": "Say no to verbs, adjectives and nouns with the right negative word.",
+        "summary_ur": "خلاصہ: نفی: nicht اور kein۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m4-accusative",
+      "title": "The accusative case",
+      "lesson_type": "grammar",
+      "summary": "Use the accusative for the direct object and change only the masculine article.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Identify the direct object.",
+          "Change der → den and ein → einen.",
+          "Use mich, dich, ihn, sie, es."
+        ],
+        "explanation": {
+          "en": "The accusative marks the person or thing that receives the action. Only masculine articles change: der → den, ein → einen. Feminine, neuter and plural stay the same.",
+          "ur": "اس سبق میں آپ مفعولِ بہ (accusative) کا استعمال سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "subject + verb + accusative object",
+        "rules": [
+          {
+            "title": "Articles",
+            "detail_en": "der Stift → den Stift, ein Stift → einen Stift. die Lampe → die Lampe, das Buch → das Buch.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Pronouns",
+            "detail_en": "ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Common verbs",
+            "detail_en": "haben, kaufen, essen, trinken, sehen, brauchen and möchten often take an accusative object.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich kaufe den Apfel.",
+            "en": "I am buying the apple.",
+            "ur": "میں سیب خرید رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich habe einen Bruder.",
+            "en": "I have a brother.",
+            "ur": "میرا ایک بھائی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Siehst du mich?",
+            "en": "Do you see me?",
+            "ur": "کیا تم مجھے دیکھ رہے ہو؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich kaufe der Apfel.",
+            "right": "Ich kaufe den Apfel.",
+            "why_en": "Apfel is masculine, so der becomes den in the accusative.",
+            "why_ur": "مذکر اسم کے ساتھ der کا den بنتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich brauche ___ Stift. (ein)",
+            "answer": "einen",
+            "explanation": "Masculine accusative → einen."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich sehe ___ Frau. (die)",
+            "answer": "die",
+            "explanation": "Feminine accusative does not change."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Replace 'den Mann' with a pronoun: Ich sehe den Mann.",
+            "answer": "Ich sehe ihn.",
+            "explanation": "Masculine accusative pronoun = ihn."
+          }
+        ],
+        "summary_en": "Use the accusative for the direct object and change only the masculine article.",
+        "summary_ur": "خلاصہ: مفعولِ بہ (accusative) کا استعمال۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m4-modals",
+      "title": "Modal verbs and separable verbs",
+      "lesson_type": "grammar",
+      "summary": "Express ability, permission and obligation, and use verbs like aufstehen.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Conjugate können, müssen, wollen and möchten.",
+          "Place the second verb at the end.",
+          "Split separable verbs like aufstehen."
+        ],
+        "explanation": {
+          "en": "Modal verbs change the main verb into an infinitive at the end: 'Ich kann heute nicht kommen.' Separable verbs split: 'Ich stehe um sieben Uhr auf.'",
+          "ur": "اس سبق میں آپ موڈل فعل اور الگ ہونے والے فعل سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "modal verb + … + infinitive",
+        "rules": [
+          {
+            "title": "Modal forms",
+            "detail_en": "können: kann, kannst, kann, können, könnt, können. müssen: muss, musst, muss, müssen, müsst, müssen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Sentence bracket",
+            "detail_en": "The modal is in position two, the infinitive at the end: Wir wollen am Wochenende nach Berlin fahren.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Separable verbs",
+            "detail_en": "aufstehen → ich stehe auf, einkaufen → ich kaufe ein, anrufen → ich rufe an.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich kann gut kochen.",
+            "en": "I can cook well.",
+            "ur": "میں اچھا کھانا پکا سکتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir müssen jetzt gehen.",
+            "en": "We have to go now.",
+            "ur": "ہمیں ابھی جانا ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich stehe um sechs Uhr auf.",
+            "en": "I get up at six o'clock.",
+            "ur": "میں چھ بجے اٹھتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Rufst du mich später an?",
+            "en": "Will you call me later?",
+            "ur": "کیا تم مجھے بعد میں کال کروگے؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich kann kommen heute nicht.",
+            "right": "Ich kann heute nicht kommen.",
+            "why_en": "The infinitive goes to the end.",
+            "why_ur": "دوسرا فعل جملے کے آخر میں آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich ___ heute nicht arbeiten. (können)",
+            "answer": "kann",
+            "explanation": "ich kann."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich stehe um sieben Uhr ___. (aufstehen)",
+            "answer": "auf",
+            "explanation": "Separable prefix goes to the end."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: We want to travel to Berlin.",
+            "answer": "Wir wollen nach Berlin fahren.",
+            "explanation": "Modal + infinitive at the end."
+          }
+        ],
+        "summary_en": "Express ability, permission and obligation, and use verbs like aufstehen.",
+        "summary_ur": "خلاصہ: موڈل فعل اور الگ ہونے والے فعل۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

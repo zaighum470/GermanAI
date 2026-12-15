@@ -1,0 +1,376 @@
+{
+  "level_code": "A2",
+  "module_number": 2,
+  "title": "Verb Tenses",
+  "description": "Perfekt, Präteritum and the future — talking about past and future.",
+  "focus": "Perfekt, Präteritum, future",
+  "estimated_minutes": 48,
+  "sort_order": 2,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m2-perfekt-haben",
+      "title": "Perfekt with haben",
+      "lesson_type": "grammar",
+      "summary": "Talk about completed actions using haben + past participle.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Form regular past participles.",
+          "Use haben with most verbs.",
+          "Place the participle at the end."
+        ],
+        "explanation": {
+          "en": "The Perfekt is the normal spoken past. Most verbs use haben + participle: 'Ich habe gearbeitet'. Regular participles start with ge- and end in -t.",
+          "ur": "اس سبق میں آپ haben کے ساتھ ماضی قریب سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "haben + … + ge-…-t",
+        "rules": [
+          {
+            "title": "Regular participles",
+            "detail_en": "machen → gemacht, lernen → gelernt, arbeiten → gearbeitet, kaufen → gekauft.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Irregular participles",
+            "detail_en": "sehen → gesehen, essen → gegessen, trinken → getrunken, schreiben → geschrieben.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Word order",
+            "detail_en": "The participle goes to the end: Ich habe gestern einen Film gesehen.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe gestern gearbeitet.",
+            "en": "I worked yesterday.",
+            "ur": "میں نے کل کام کیا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir haben einen Film gesehen.",
+            "en": "We watched a film.",
+            "ur": "ہم نے ایک فلم دیکھی۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Hast du schon gegessen?",
+            "en": "Have you already eaten?",
+            "ur": "کیا تم کھانا کھا چکے ہو؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe gestern gearbeitet nicht.",
+            "right": "Ich habe gestern nicht gearbeitet.",
+            "why_en": "nicht comes before the participle.",
+            "why_ur": "نفی کرنے والا لفظ participle سے پہلے آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the participle of 'kaufen'?",
+            "answer": "gekauft",
+            "explanation": "Regular: ge- + kauf + -t."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich habe Deutsch ___. (lernen)",
+            "answer": "gelernt",
+            "explanation": "Regular participle."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: I have eaten.",
+            "answer": "Ich habe gegessen.",
+            "explanation": "essen → gegessen."
+          }
+        ],
+        "summary_en": "Talk about completed actions using haben + past participle.",
+        "summary_ur": "خلاصہ: haben کے ساتھ ماضی قریب۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m2-perfekt-sein",
+      "title": "Perfekt with sein and participles",
+      "lesson_type": "grammar",
+      "summary": "Use sein with movement and change-of-state verbs, and master irregular participles.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Choose haben or sein correctly.",
+          "Recognise movement and change-of-state verbs.",
+          "Use common irregular participles."
+        ],
+        "explanation": {
+          "en": "Use sein with verbs of movement from A to B (gehen, fahren, fliegen, kommen) and change of state (aufstehen, einschlafen, werden, bleiben). Most other verbs use haben.",
+          "ur": "اس سبق میں آپ sein کے ساتھ ماضی اور غیر باقاعدہ اسمِ مفعول سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "sein + … + participle",
+        "rules": [
+          {
+            "title": "sein verbs",
+            "detail_en": "gehen → ist gegangen, fahren → ist gefahren, kommen → ist gekommen, bleiben → ist geblieben, werden → ist geworden.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Irregular participles",
+            "detail_en": "gehen → gegangen, fahren → gefahren, trinken → getrunken, sprechen → gesprochen, nehmen → genommen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "No ge-",
+            "detail_en": "Verbs with inseparable prefixes keep no ge-: besuchen → besucht, verstehen → verstanden.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich bin nach Berlin gefahren.",
+            "en": "I travelled to Berlin.",
+            "ur": "میں برلن گیا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sie ist um sieben Uhr aufgestanden.",
+            "en": "She got up at seven.",
+            "ur": "وہ سات بجے اٹھی۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir sind zu Hause geblieben.",
+            "en": "We stayed at home.",
+            "ur": "ہم گھر پر رہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Er hat mir geholfen.",
+            "en": "He helped me.",
+            "ur": "اس نے میری مدد کی۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe nach Berlin gefahren.",
+            "right": "Ich bin nach Berlin gefahren.",
+            "why_en": "Movement from A to B takes sein.",
+            "why_ur": "ایک جگہ سے دوسری جگہ جانے پر sein آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Wir ___ gestern ins Kino gegangen.",
+            "answer": "sind",
+            "explanation": "gehen is a movement verb → sein."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich bin zu Hause ___. (bleiben)",
+            "answer": "geblieben",
+            "explanation": "bleiben → geblieben."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: She has spoken German.",
+            "answer": "Sie hat Deutsch gesprochen.",
+            "explanation": "sprechen takes haben."
+          }
+        ],
+        "summary_en": "Use sein with movement and change-of-state verbs, and master irregular participles.",
+        "summary_ur": "خلاصہ: sein کے ساتھ ماضی اور غیر باقاعدہ اسمِ مفعول۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m2-praeteritum",
+      "title": "Präteritum: written past",
+      "lesson_type": "grammar",
+      "summary": "Use the simple past of sein, haben and modal verbs, and recognise narrative past forms.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Conjugate sein and haben in the Präteritum.",
+          "Use modal verbs in the Präteritum.",
+          "Recognise regular -te forms in stories."
+        ],
+        "explanation": {
+          "en": "The Präteritum is common in writing and with sein, haben and modal verbs even in speech: 'Ich war müde', 'Ich hatte keine Zeit', 'Ich musste arbeiten'.",
+          "ur": "اس سبق میں آپ ماضی سادہ (Präteritum) سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "verb stem + -te / irregular forms",
+        "rules": [
+          {
+            "title": "sein / haben",
+            "detail_en": "ich war, du warst, er war, wir waren, ihr wart, sie waren. ich hatte, du hattest, er hatte, wir hatten.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Modals",
+            "detail_en": "können → konnte, müssen → musste, wollen → wollte, dürfen → durfte, sollen → sollte, mögen → mochte.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Regular",
+            "detail_en": "machen → machte, lernen → lernte, wohnen → wohnte.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich war gestern müde.",
+            "en": "I was tired yesterday.",
+            "ur": "میں کل تھکا ہوا تھا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir hatten keine Zeit.",
+            "en": "We had no time.",
+            "ur": "ہمارے پاس وقت نہیں تھا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sie musste früh aufstehen.",
+            "en": "She had to get up early.",
+            "ur": "اسے جلدی اٹھنا پڑا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Er wohnte damals in München.",
+            "en": "He lived in Munich at that time.",
+            "ur": "وہ اس وقت میونخ میں رہتا تھا۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe gestern müde gewesen.",
+            "right": "Ich war gestern müde.",
+            "why_en": "sein is normally used in the Präteritum, not the Perfekt.",
+            "why_ur": "sein عام طور پر Präteritum میں استعمال ہوتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich ___ keine Zeit. (haben, Präteritum)",
+            "answer": "hatte",
+            "explanation": "haben → hatte."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Er ___ nach Hause gehen. (müssen, Präteritum)",
+            "answer": "musste",
+            "explanation": "müssen → musste."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate in the Präteritum: We were in Berlin.",
+            "answer": "Wir waren in Berlin.",
+            "explanation": "sein → waren."
+          }
+        ],
+        "summary_en": "Use the simple past of sein, haben and modal verbs, and recognise narrative past forms.",
+        "summary_ur": "خلاصہ: ماضی سادہ (Präteritum)۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m2-future",
+      "title": "Talking about the future",
+      "lesson_type": "grammar",
+      "summary": "Express plans and predictions with werden + infinitive and the present tense.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use werden + infinitive for plans and predictions.",
+          "Use the present tense with a future time word.",
+          "Distinguish intention from prediction."
+        ],
+        "explanation": {
+          "en": "German often uses the present tense plus a time word for the future: 'Morgen fahre ich nach Berlin'. Use 'werden + infinitive' for predictions, promises and formal plans.",
+          "ur": "اس سبق میں آپ مستقبل کا اظہار سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "werden + … + infinitive",
+        "rules": [
+          {
+            "title": "werden forms",
+            "detail_en": "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Present + time",
+            "detail_en": "Nächste Woche beginne ich den Kurs. (very common)",
+            "detail_ur": ""
+          },
+          {
+            "title": "Predictions",
+            "detail_en": "Es wird morgen regnen. Das wird teuer.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich werde nächstes Jahr Deutsch lernen.",
+            "en": "I will learn German next year.",
+            "ur": "میں اگلے سال جرمن سیکھوں گا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Morgen fahre ich nach Hamburg.",
+            "en": "Tomorrow I am going to Hamburg.",
+            "ur": "کل میں ہیمبرگ جا رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Es wird wahrscheinlich regnen.",
+            "en": "It will probably rain.",
+            "ur": "غالباً بارش ہوگی۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich werde nach Hamburg fahren morgen.",
+            "right": "Ich werde morgen nach Hamburg fahren.",
+            "why_en": "The time word goes before the infinitive at the end.",
+            "why_ur": "وقت کا لفظ آخر میں آنے والے فعل سے پہلے آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Wir ___ dich besuchen.",
+            "answer": "werden",
+            "explanation": "wir werden."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Es ___ morgen kalt. (werden)",
+            "answer": "wird",
+            "explanation": "er/sie/es wird."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: Next week I will start the course.",
+            "answer": "Nächste Woche beginne ich den Kurs.",
+            "explanation": "Present + future time word is natural."
+          }
+        ],
+        "summary_en": "Express plans and predictions with werden + infinitive and the present tense.",
+        "summary_ur": "خلاصہ: مستقبل کا اظہار۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

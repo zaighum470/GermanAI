@@ -1,0 +1,364 @@
+{
+  "level_code": "A2",
+  "module_number": 5,
+  "title": "A2 Vocabulary",
+  "description": "Thematic vocabulary for education, work, travel, health, housing and technology.",
+  "focus": "Topic vocabulary in context",
+  "estimated_minutes": 48,
+  "sort_order": 5,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m5-education",
+      "title": "Education and learning",
+      "lesson_type": "vocabulary",
+      "summary": "Talk about courses, exams and learning goals.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name types of schools and courses.",
+          "Talk about exams and certificates.",
+          "Describe your learning goals."
+        ],
+        "explanation": {
+          "en": "Education vocabulary appears in everyday life and in exams. Learn words in phrases: einen Kurs besuchen, eine Prüfung machen, das Zertifikat bekommen.",
+          "ur": "اس سبق میں آپ تعلیم اور سیکھنے سے متعلق الفاظ سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "einen Kurs besuchen · eine Prüfung machen",
+        "rules": [
+          {
+            "title": "Places",
+            "detail_en": "die Schule, die Universität, die Volkshochschule, der Kurs, der Unterricht.",
+            "detail_ur": ""
+          },
+          {
+            "title": "People",
+            "detail_en": "der Lehrer, die Lehrerin, der Student, die Studentin, der Teilnehmer.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Actions",
+            "detail_en": "lernen, üben, wiederholen, bestehen, durchfallen, sich anmelden.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich besuche einen Deutschkurs an der Volkshochschule.",
+            "en": "I attend a German course at the adult education centre.",
+            "ur": "میں ایڈلٹ ایجوکیشن سینٹر میں جرمن کورس کر رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Prüfung war schwieriger als erwartet.",
+            "en": "The exam was harder than expected.",
+            "ur": "امتحان توقع سے مشکل تھا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich möchte das A2-Zertifikat bekommen.",
+            "en": "I would like to get the A2 certificate.",
+            "ur": "میں A2 سرٹیفکیٹ حاصل کرنا چاہتا ہوں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich mache einen Kurs.",
+            "right": "Ich besuche einen Kurs.",
+            "why_en": "Courses are 'besucht', exams are 'gemacht'.",
+            "why_ur": "کورس 'besuchen' سے اور امتحان 'machen' سے ہوتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which word means 'exam'?",
+            "answer": "die Prüfung",
+            "explanation": "Prüfung = exam."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich möchte mich für den Kurs ___. (register)",
+            "answer": "anmelden",
+            "explanation": "sich anmelden = to register."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I passed the exam.",
+            "answer": "Ich habe die Prüfung bestanden.",
+            "explanation": "bestehen → bestanden."
+          }
+        ],
+        "summary_en": "Talk about courses, exams and learning goals.",
+        "summary_ur": "خلاصہ: تعلیم اور سیکھنے سے متعلق الفاظ۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m5-work",
+      "title": "Work and careers",
+      "lesson_type": "vocabulary",
+      "summary": "Describe jobs, working hours and simple career plans.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name common jobs and workplaces.",
+          "Talk about working hours and conditions.",
+          "Describe a job application."
+        ],
+        "explanation": {
+          "en": "Work vocabulary is useful for the workplace and for exam role-plays. Learn the difference between 'die Arbeit' (work), 'der Beruf' (profession) and 'die Stelle' (position).",
+          "ur": "اس سبق میں آپ کام اور پیشے سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich arbeite als … · Ich suche eine Stelle als …",
+        "rules": [
+          {
+            "title": "Jobs",
+            "detail_en": "der Arzt / die Ärztin, der Verkäufer, der Ingenieur, der Kellner, die Sekretärin, der Lehrer.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Conditions",
+            "detail_en": "die Arbeitszeit, der Vertrag, das Gehalt, die Kollegen, der Chef, die Chefin.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Applications",
+            "detail_en": "sich bewerben um, der Lebenslauf, das Bewerbungsschreiben, das Vorstellungsgespräch.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich arbeite als Krankenpfleger in einem Krankenhaus.",
+            "en": "I work as a nurse in a hospital.",
+            "ur": "میں ہسپتال میں نرس کے طور پر کام کرتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Arbeitszeit ist von acht bis sechzehn Uhr.",
+            "en": "Working hours are from eight to four.",
+            "ur": "کام کا وقت آٹھ سے چار بجے تک ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich möchte mich um diese Stelle bewerben.",
+            "en": "I would like to apply for this position.",
+            "ur": "میں اس آسامی کے لیے درخواست دینا چاہتا ہوں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bewerbe diese Stelle.",
+            "right": "Ich bewerbe mich um diese Stelle.",
+            "why_en": "sich bewerben um = to apply for.",
+            "why_ur": "درخواست دینے کے لیے 'sich bewerben um' آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is 'das Gehalt'?",
+            "answer": "salary",
+            "explanation": "Gehalt = salary."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich arbeite ___ Verkäufer.",
+            "answer": "als",
+            "explanation": "arbeiten als + profession."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I am looking for a part-time job.",
+            "answer": "Ich suche eine Teilzeitstelle.",
+            "explanation": "Teilzeit = part-time."
+          }
+        ],
+        "summary_en": "Describe jobs, working hours and simple career plans.",
+        "summary_ur": "خلاصہ: کام اور پیشے۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m5-travel",
+      "title": "Travel and holidays",
+      "lesson_type": "vocabulary",
+      "summary": "Book accommodation, describe trips and deal with travel problems.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name accommodation and transport.",
+          "Talk about a trip in the past.",
+          "Report a simple travel problem."
+        ],
+        "explanation": {
+          "en": "Travel vocabulary combines transport, accommodation and past narration. Use the Perfekt to report what happened: 'Ich habe den Zug verpasst'.",
+          "ur": "اس سبق میں آپ سفر اور چھٹیاں سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich habe … gebucht / verpasst / besucht",
+        "rules": [
+          {
+            "title": "Transport",
+            "detail_en": "der Zug, der Bus, das Flugzeug, der Bahnhof, der Flughafen, die Fahrkarte, der Anschluss.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Accommodation",
+            "detail_en": "das Hotel, die Pension, die Ferienwohnung, das Zimmer, die Rezeption, die Buchung.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Problems",
+            "detail_en": "Ich habe den Zug verpasst. Mein Koffer ist nicht angekommen. Das Hotel war voll.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wir haben eine Ferienwohnung in Italien gebucht.",
+            "en": "We booked a holiday flat in Italy.",
+            "ur": "ہم نے اٹلی میں چھٹیوں کا اپارٹمنٹ بک کیا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Der Zug hatte zwanzig Minuten Verspätung.",
+            "en": "The train was twenty minutes late.",
+            "ur": "ٹرین بیس منٹ تاخیر سے تھی۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich habe meinen Koffer am Flughafen verloren.",
+            "en": "I lost my suitcase at the airport.",
+            "ur": "میں نے اپنا سوٹ کیس ہوائی اڈے پر کھو دیا۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe den Zug verpasst gehabt.",
+            "right": "Ich habe den Zug verpasst.",
+            "why_en": "The Perfekt needs only one helping verb.",
+            "why_ur": "Perfekt میں ایک ہی معاون فعل آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is 'die Verspätung'?",
+            "answer": "delay",
+            "explanation": "Verspätung = delay."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich möchte ein Zimmer ___. (book)",
+            "answer": "buchen",
+            "explanation": "buchen = to book."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I missed the bus.",
+            "answer": "Ich habe den Bus verpasst.",
+            "explanation": "verpassen → verpasst."
+          }
+        ],
+        "summary_en": "Book accommodation, describe trips and deal with travel problems.",
+        "summary_ur": "خلاصہ: سفر اور چھٹیاں۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m5-health",
+      "title": "Health, housing and technology",
+      "lesson_type": "vocabulary",
+      "summary": "Handle health appointments, describe your home and use everyday technology words.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Describe symptoms and make a doctor's appointment.",
+          "Describe rooms, rent and housing problems.",
+          "Use common technology and internet words."
+        ],
+        "explanation": {
+          "en": "These three areas appear together in A2 exams. Learn useful chunks: 'Ich habe Kopfschmerzen', 'Die Miete ist hoch', 'Das Internet funktioniert nicht'.",
+          "ur": "اس سبق میں آپ صحت، رہائش اور ٹیکنالوجی سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich habe …schmerzen · Die Miete ist … · … funktioniert nicht",
+        "rules": [
+          {
+            "title": "Health",
+            "detail_en": "die Kopfschmerzen, das Fieber, der Husten, die Erkältung, die Tablette, das Rezept, der Termin.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Housing",
+            "detail_en": "die Miete, die Nebenkosten, der Vermieter, die Wohnung, der Balkon, die Heizung, der Umzug.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Technology",
+            "detail_en": "das Handy, der Laptop, das WLAN, das Passwort, der Bildschirm, die App, funktionieren.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe seit gestern Kopfschmerzen.",
+            "en": "I have had a headache since yesterday.",
+            "ur": "مجھے کل سے سر درد ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Miete ist zu hoch für mich.",
+            "en": "The rent is too high for me.",
+            "ur": "میرے لیے کرایہ بہت زیادہ ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das WLAN funktioniert nicht. Kannst du mir helfen?",
+            "en": "The Wi-Fi is not working. Can you help me?",
+            "ur": "وائی فائی کام نہیں کر رہا۔ کیا آپ مدد کر سکتے ہیں؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe Kopfschmerz.",
+            "right": "Ich habe Kopfschmerzen.",
+            "why_en": "Use the plural for this common symptom.",
+            "why_ur": "عام طور پر Kopfschmerzen جمع میں آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which word means 'rent'?",
+            "answer": "die Miete",
+            "explanation": "Miete = rent."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Die Heizung ___ nicht. (work)",
+            "answer": "funktioniert",
+            "explanation": "funktionieren = to work/function."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I need a doctor's appointment.",
+            "answer": "Ich brauche einen Termin beim Arzt.",
+            "explanation": "Termin beim Arzt = doctor's appointment."
+          }
+        ],
+        "summary_en": "Handle health appointments, describe your home and use everyday technology words.",
+        "summary_ur": "خلاصہ: صحت، رہائش اور ٹیکنالوجی۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

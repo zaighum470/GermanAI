@@ -1,0 +1,148 @@
+"""Curated A1 vocabulary (eight categories, ten words each)."""
+
+from __future__ import annotations
+
+from seed_content.base import vocabulary
+
+A1_VOCABULARY = [
+    *vocabulary(
+        "A1",
+        "Greetings & basics",
+        [
+            ("Hallo", None, None, "phrase", "hello", "ہیلو", "Hallo, ich heiße Ali.", "Hello, my name is Ali."),
+            ("Guten Morgen", None, None, "phrase", "good morning", "صبح بخیر", "Guten Morgen, Frau Weber.", "Good morning, Ms Weber."),
+            ("bitte", None, None, "adverb", "please / you're welcome", "براہِ کرم", "Ein Wasser, bitte.", "A water, please."),
+            ("danke", None, None, "phrase", "thank you", "شکریہ", "Danke für die Hilfe.", "Thank you for the help."),
+            ("ja", None, None, "adverb", "yes", "ہاں", "Ja, das ist richtig.", "Yes, that is correct."),
+            ("nein", None, None, "adverb", "no", "نہیں", "Nein, danke.", "No, thank you."),
+            ("Entschuldigung", None, None, "phrase", "excuse me / sorry", "معاف کیجیے", "Entschuldigung, wo ist der Bahnhof?", "Excuse me, where is the train station?"),
+            ("tschüss", None, None, "phrase", "bye", "الوداع", "Tschüss, bis morgen!", "Bye, see you tomorrow!"),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Family",
+        [
+            ("Mutter", "die", "Mütter", "noun", "mother", "والدہ", "Meine Mutter heißt Fatima.", "My mother is called Fatima."),
+            ("Vater", "der", "Väter", "noun", "father", "والد", "Mein Vater arbeitet in der Stadt.", "My father works in the city."),
+            ("Schwester", "die", "-n", "noun", "sister", "بہن", "Ich habe eine Schwester.", "I have a sister."),
+            ("Bruder", "der", "Brüder", "noun", "brother", "بھائی", "Mein Bruder ist zehn Jahre alt.", "My brother is ten years old."),
+            ("Familie", "die", "-n", "noun", "family", "خاندان", "Meine Familie ist klein.", "My family is small."),
+            ("Kind", "das", "-er", "noun", "child", "بچہ", "Das Kind spielt im Garten.", "The child is playing in the garden."),
+            ("Eltern", "die", "Eltern", "noun", "parents", "والدین", "Meine Eltern wohnen in Lahore.", "My parents live in Lahore."),
+            ("Sohn", "der", "Söhne", "noun", "son", "بیٹا", "Ihr Sohn lernt Deutsch.", "Her son is learning German."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Food & drink",
+        [
+            ("Brot", "das", "-e", "noun", "bread", "روٹی", "Ich esse Brot mit Käse.", "I eat bread with cheese."),
+            ("Käse", "der", None, "noun", "cheese", "پنیر", "Der Käse kostet drei Euro.", "The cheese costs three euros."),
+            ("Wasser", "das", None, "noun", "water", "پانی", "Ich trinke gern Wasser.", "I like drinking water."),
+            ("Kaffee", "der", "-s", "noun", "coffee", "کافی", "Möchtest du einen Kaffee?", "Would you like a coffee?"),
+            ("Apfel", "der", "Äpfel", "noun", "apple", "سیب", "Der Apfel ist rot.", "The apple is red."),
+            ("Milch", "die", None, "noun", "milk", "دودھ", "Die Milch ist im Kühlschrank.", "The milk is in the fridge."),
+            ("Ei", "das", "-er", "noun", "egg", "انڈا", "Zum Frühstück esse ich ein Ei.", "For breakfast I eat an egg."),
+            ("Tee", "der", "-s", "noun", "tea", "چائے", "Ich trinke Tee mit Zucker.", "I drink tea with sugar."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Home",
+        [
+            ("Haus", "das", "Häuser", "noun", "house", "گھر", "Das Haus ist sehr alt.", "The house is very old."),
+            ("Wohnung", "die", "-en", "noun", "flat / apartment", "اپارٹمنٹ", "Die Wohnung hat zwei Zimmer.", "The flat has two rooms."),
+            ("Zimmer", "das", "-", "noun", "room", "کمرہ", "Mein Zimmer ist klein.", "My room is small."),
+            ("Küche", "die", "-n", "noun", "kitchen", "باورچی خانہ", "Die Küche ist modern.", "The kitchen is modern."),
+            ("Tisch", "der", "-e", "noun", "table", "میز", "Das Buch liegt auf dem Tisch.", "The book is on the table."),
+            ("Stuhl", "der", "Stühle", "noun", "chair", "کرسی", "Der Stuhl ist bequem.", "The chair is comfortable."),
+            ("Bett", "das", "-en", "noun", "bed", "بستر", "Ich schlafe im Bett.", "I sleep in the bed."),
+            ("Fenster", "das", "-", "noun", "window", "کھڑکی", "Das Fenster ist offen.", "The window is open."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Time & days",
+        [
+            ("Tag", "der", "-e", "noun", "day", "دن", "Der Tag beginnt um sieben Uhr.", "The day starts at seven."),
+            ("Woche", "die", "-n", "noun", "week", "ہفتہ", "Nächste Woche beginnt der Kurs.", "The course starts next week."),
+            ("Monat", "der", "-e", "noun", "month", "مہینہ", "Der Monat hat dreißig Tage.", "The month has thirty days."),
+            ("Jahr", "das", "-e", "noun", "year", "سال", "Ich lerne seit einem Jahr Deutsch.", "I have been learning German for a year."),
+            ("heute", None, None, "adverb", "today", "آج", "Heute ist Montag.", "Today is Monday."),
+            ("morgen", None, None, "adverb", "tomorrow", "کل (آنے والا)", "Morgen fahre ich nach Berlin.", "Tomorrow I am going to Berlin."),
+            ("gestern", None, None, "adverb", "yesterday", "کل (گزرا ہوا)", "Gestern war ich zu Hause.", "Yesterday I was at home."),
+            ("Uhr", "die", "-en", "noun", "clock / o'clock", "گھڑی", "Es ist acht Uhr.", "It is eight o'clock."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Numbers",
+        [
+            ("eins", None, None, "number", "one", "ایک", "Ich habe eins, zwei, drei.", "I have one, two, three."),
+            ("zwei", None, None, "number", "two", "دو", "Zwei Kaffee, bitte.", "Two coffees, please."),
+            ("drei", None, None, "number", "three", "تین", "Drei Kinder spielen hier.", "Three children are playing here."),
+            ("vier", None, None, "number", "four", "چار", "Der Tisch hat vier Stühle.", "The table has four chairs."),
+            ("fünf", None, None, "number", "five", "پانچ", "Das kostet fünf Euro.", "That costs five euros."),
+            ("zehn", None, None, "number", "ten", "دس", "Ich wohne zehn Minuten entfernt.", "I live ten minutes away."),
+            ("zwanzig", None, None, "number", "twenty", "بیس", "Der Kurs beginnt um zwanzig Uhr.", "The course starts at eight pm."),
+            ("hundert", None, None, "number", "hundred", "سو", "Das kostet hundert Euro.", "That costs one hundred euros."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Travel & places",
+        [
+            ("Bahnhof", "der", "Bahnhöfe", "noun", "train station", "ریلوے اسٹیشن", "Der Bahnhof ist dort rechts.", "The train station is over there on the right."),
+            ("Zug", "der", "Züge", "noun", "train", "ٹرین", "Der Zug fährt um neun Uhr.", "The train leaves at nine."),
+            ("Straße", "die", "-n", "noun", "street", "سڑک", "Ich wohne in dieser Straße.", "I live on this street."),
+            ("Stadt", "die", "Städte", "noun", "city", "شہر", "München ist eine große Stadt.", "Munich is a big city."),
+            ("Hotel", "das", "-s", "noun", "hotel", "ہوٹل", "Das Hotel ist im Zentrum.", "The hotel is in the centre."),
+            ("Bus", "der", "-se", "noun", "bus", "بس", "Ich fahre mit dem Bus.", "I travel by bus."),
+            ("Apotheke", "die", "-n", "noun", "pharmacy", "فارمیسی", "Die Apotheke ist neben dem Supermarkt.", "The pharmacy is next to the supermarket."),
+            ("Supermarkt", "der", "Supermärkte", "noun", "supermarket", "سپر مارکیٹ", "Der Supermarkt ist heute offen.", "The supermarket is open today."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Body & health",
+        [
+            ("Kopf", "der", "Köpfe", "noun", "head", "سر", "Mein Kopf tut weh.", "My head hurts."),
+            ("Hand", "die", "Hände", "noun", "hand", "ہاتھ", "Wasch dir die Hände.", "Wash your hands."),
+            ("Auge", "das", "-n", "noun", "eye", "آنکھ", "Sie hat schöne Augen.", "She has beautiful eyes."),
+            ("Arzt", "der", "Ärzte", "noun", "doctor", "ڈاکٹر", "Ich gehe zum Arzt.", "I am going to the doctor."),
+            ("Ärztin", "die", "-nen", "noun", "female doctor", "خاتون ڈاکٹر", "Die Ärztin ist sehr freundlich.", "The doctor is very friendly."),
+            ("krank", None, None, "adjective", "ill", "بیمار", "Ich bin heute krank.", "I am ill today."),
+            ("gesund", None, None, "adjective", "healthy", "صحت مند", "Obst ist gesund.", "Fruit is healthy."),
+            ("Termin", "der", "-e", "noun", "appointment", "ملاقات کا وقت", "Ich habe morgen einen Termin.", "I have an appointment tomorrow."),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Common verbs",
+        [
+            ("sein", None, None, "verb", "to be", "ہونا", "Ich bin Student.", "I am a student."),
+            ("haben", None, None, "verb", "to have", "کے پاس ہونا", "Wir haben Zeit.", "We have time."),
+            ("gehen", None, None, "verb", "to go", "جانا", "Ich gehe nach Hause.", "I am going home."),
+            ("kommen", None, None, "verb", "to come", "آنا", "Woher kommst du?", "Where do you come from?"),
+            ("wohnen", None, None, "verb", "to live", "رہنا", "Ich wohne in Berlin.", "I live in Berlin."),
+            ("lernen", None, None, "verb", "to learn", "سیکھنا", "Wir lernen Deutsch.", "We are learning German."),
+            ("arbeiten", None, None, "verb", "to work", "کام کرنا", "Sie arbeitet im Büro.", "She works in an office."),
+            ("sprechen", None, None, "verb", "to speak", "بولنا", "Sprechen Sie Englisch?", "Do you speak English?"),
+        ],
+    ),
+    *vocabulary(
+        "A1",
+        "Adjectives",
+        [
+            ("gut", None, None, "adjective", "good", "اچھا", "Das Essen ist gut.", "The food is good."),
+            ("schlecht", None, None, "adjective", "bad", "برا", "Das Wetter ist schlecht.", "The weather is bad."),
+            ("groß", None, None, "adjective", "big / tall", "بڑا", "Die Stadt ist groß.", "The city is big."),
+            ("klein", None, None, "adjective", "small", "چھوٹا", "Die Wohnung ist klein.", "The flat is small."),
+            ("alt", None, None, "adjective", "old", "پرانا / بوڑھا", "Mein Handy ist alt.", "My phone is old."),
+            ("neu", None, None, "adjective", "new", "نیا", "Ich habe ein neues Buch.", "I have a new book."),
+            ("teuer", None, None, "adjective", "expensive", "مہنگا", "Das Hotel ist zu teuer.", "The hotel is too expensive."),
+            ("billig", None, None, "adjective", "cheap", "سستا", "Der Bus ist billig.", "The bus is cheap."),
+        ],
+    ),
+]

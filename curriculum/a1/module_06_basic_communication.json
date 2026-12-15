@@ -1,0 +1,388 @@
+{
+  "level_code": "A1",
+  "module_number": 6,
+  "title": "Basic Communication",
+  "description": "Real-life conversations: introductions, directions, restaurants and appointments.",
+  "focus": "Introductions, directions, restaurant, appointments",
+  "estimated_minutes": 48,
+  "sort_order": 6,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m6-introductions",
+      "title": "Introductions and small talk",
+      "lesson_type": "communication",
+      "summary": "Introduce yourself, ask simple questions and keep a short conversation going.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Give your name, origin and job.",
+          "Ask three follow-up questions.",
+          "End a conversation politely."
+        ],
+        "explanation": {
+          "en": "A good introduction has three parts: your name, where you are from and what you do. Then ask the same question back to keep the conversation going.",
+          "ur": "اس سبق میں آپ تعارف اور مختصر گفتگو سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich heiße … · Ich komme aus … · Ich arbeite als …",
+        "rules": [
+          {
+            "title": "Questions back",
+            "detail_en": "Und du? / Und Sie? is a natural way to return a question.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Jobs",
+            "detail_en": "Ich bin Lehrer / Lehrerin. Ich arbeite als Ingenieur / Ingenieurin.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Polite endings",
+            "detail_en": "Es war schön, Sie kennenzulernen. Bis bald!",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Hallo, ich heiße Nadia.",
+            "en": "Hello, my name is Nadia.",
+            "ur": "ہیلو، میرا نام نادیہ ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich komme aus Spanien und wohne jetzt in Bonn.",
+            "en": "I am from Spain and now live in Bonn.",
+            "ur": "میں سپین سے ہوں اور اب بون میں رہتی ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Was machst du beruflich?",
+            "en": "What do you do for a living?",
+            "ur": "تم پیشے کے لحاظ سے کیا کرتے ہو؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Und du? Woher kommst du?",
+            "en": "And you? Where are you from?",
+            "ur": "اور تم؟ کہاں سے ہو؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bin heiße Ali.",
+            "right": "Ich heiße Ali.",
+            "why_en": "Use either 'Ich bin Ali' or 'Ich heiße Ali', not both.",
+            "why_ur": "یا 'Ich bin' یا 'Ich heiße' استعمال کریں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which question asks about a job?",
+            "answer": "Was machst du beruflich?",
+            "explanation": "beruflich = professionally."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich komme ___ Pakistan.",
+            "answer": "aus",
+            "explanation": "kommen aus = come from."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Introduce yourself in one sentence.",
+            "answer": "Ich heiße … und komme aus …",
+            "explanation": "Name + origin."
+          }
+        ],
+        "summary_en": "Introduce yourself, ask simple questions and keep a short conversation going.",
+        "summary_ur": "خلاصہ: تعارف اور مختصر گفتگو۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m6-directions",
+      "title": "Asking for directions",
+      "lesson_type": "communication",
+      "summary": "Ask where a place is and understand simple directions.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Ask politely for a place.",
+          "Understand left, right, straight ahead and 'bei'.",
+          "Repeat directions to confirm."
+        ],
+        "explanation": {
+          "en": "Start with 'Entschuldigung' and ask 'Wo ist …?'. Directions use imperatives such as 'Gehen Sie geradeaus', 'Biegen Sie links ab'.",
+          "ur": "اس سبق میں آپ راستہ پوچھنا اور سمجھنا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Entschuldigung, wo ist …?",
+        "rules": [
+          {
+            "title": "Place words",
+            "detail_en": "der Bahnhof, die Apotheke, der Supermarkt, die Toilette, das Hotel, die Haltestelle.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Directions",
+            "detail_en": "links, rechts, geradeaus, die erste Straße links, neben, gegenüber, an der Ecke.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Confirm",
+            "detail_en": "Also, die erste Straße rechts? – Ja, genau.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Entschuldigung, wo ist der Bahnhof?",
+            "en": "Excuse me, where is the train station?",
+            "ur": "معاف کیجیے، ریلوے اسٹیشن کہاں ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Gehen Sie geradeaus und dann links.",
+            "en": "Go straight ahead and then left.",
+            "ur": "سیدھے جائیں اور پھر بائیں مڑیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Apotheke ist neben dem Supermarkt.",
+            "en": "The pharmacy is next to the supermarket.",
+            "ur": "فارمیسی سپر مارکیٹ کے ساتھ ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ist es weit von hier?",
+            "en": "Is it far from here?",
+            "ur": "کیا یہ یہاں سے دور ہے؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Wo ist der Toilette?",
+            "right": "Wo ist die Toilette?",
+            "why_en": "Toilette is feminine, so use die.",
+            "why_ur": "Toilette مونث ہے، اس لیے die آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What does 'geradeaus' mean?",
+            "answer": "straight ahead",
+            "explanation": "geradeaus = straight ahead."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Die Apotheke ist ___ dem Bahnhof. (next to)",
+            "answer": "neben",
+            "explanation": "neben + dative."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Ask politely where the toilet is.",
+            "answer": "Entschuldigung, wo ist die Toilette?",
+            "explanation": "Entschuldigung makes it polite."
+          }
+        ],
+        "summary_en": "Ask where a place is and understand simple directions.",
+        "summary_ur": "خلاصہ: راستہ پوچھنا اور سمجھنا۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m6-restaurant",
+      "title": "In a restaurant",
+      "lesson_type": "communication",
+      "summary": "Order a meal, ask for the bill and handle simple requests.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Ask for a table and a menu.",
+          "Order food and drinks politely.",
+          "Ask for the bill and pay."
+        ],
+        "explanation": {
+          "en": "In a restaurant, use 'Ich möchte …' or 'Ich nehme …'. The bill is 'die Rechnung'. 'Zusammen oder getrennt?' asks whether you pay together or separately.",
+          "ur": "اس سبق میں آپ ریستوران میں آرڈر اور بل سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich möchte/nehme + accusative · Die Rechnung, bitte.",
+        "rules": [
+          {
+            "title": "Opening",
+            "detail_en": "Einen Tisch für zwei, bitte. Die Speisekarte, bitte.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Ordering",
+            "detail_en": "Ich nehme die Suppe und ein Wasser. Was empfehlen Sie?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Paying",
+            "detail_en": "Die Rechnung, bitte. Zusammen, bitte. Kann ich mit Karte bezahlen?",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Einen Tisch für zwei, bitte.",
+            "en": "A table for two, please.",
+            "ur": "دو کے لیے میز، براہِ کرم۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich nehme die Suppe.",
+            "en": "I will have the soup.",
+            "ur": "میں سوپ لوں گا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Rechnung, bitte.",
+            "en": "The bill, please.",
+            "ur": "بل دیجیے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das war sehr lecker.",
+            "en": "That was very tasty.",
+            "ur": "یہ بہت مزیدار تھا۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich möchte der Suppe.",
+            "right": "Ich möchte die Suppe.",
+            "why_en": "The direct object is accusative; feminine stays die.",
+            "why_ur": "مفعول کے ساتھ مونث 'die' ہی رہتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "How do you ask for the bill?",
+            "answer": "Die Rechnung, bitte.",
+            "explanation": "Rechnung = bill."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich möchte ___ Wasser, bitte. (a)",
+            "answer": "ein",
+            "explanation": "Wasser is neuter."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: The food was very good.",
+            "answer": "Das Essen war sehr gut.",
+            "explanation": "Use war (Präteritum of sein)."
+          }
+        ],
+        "summary_en": "Order a meal, ask for the bill and handle simple requests.",
+        "summary_ur": "خلاصہ: ریستوران میں آرڈر اور بل۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m6-appointments",
+      "title": "Appointments and invitations",
+      "lesson_type": "communication",
+      "summary": "Make, accept and decline simple appointments.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Suggest a day and time.",
+          "Accept or decline politely.",
+          "Ask someone to repeat or confirm."
+        ],
+        "explanation": {
+          "en": "Use 'Hast du am … Zeit?' for friends and 'Haben Sie am … Zeit?' for formal situations. Decline with a reason: 'Leider habe ich keine Zeit, weil …'.",
+          "ur": "اس سبق میں آپ ملاقات طے کرنا اور دعوت دینا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Hast du am + day + Zeit?",
+        "rules": [
+          {
+            "title": "Days",
+            "detail_en": "am Montag, am Dienstag, am Mittwoch, am Donnerstag, am Freitag, am Samstag, am Sonntag.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Accepting",
+            "detail_en": "Ja, gern. Das passt gut. Um wie viel Uhr?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Declining",
+            "detail_en": "Leider nicht. Ich habe schon einen Termin. Wie wäre es am Freitag?",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Hast du am Freitag Zeit?",
+            "en": "Do you have time on Friday?",
+            "ur": "کیا تمہارے پاس جمعے کو وقت ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Ja, gern. Um wie viel Uhr?",
+            "en": "Yes, gladly. At what time?",
+            "ur": "ہاں، خوشی سے۔ کتنے بجے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Leider habe ich keine Zeit.",
+            "en": "Unfortunately I have no time.",
+            "ur": "بدقسمتی سے میرے پاس وقت نہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Passt es dir um sieben?",
+            "en": "Does seven work for you?",
+            "ur": "کیا سات بجے تمہارے لیے ٹھیک ہے؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe Zeit am Freitag?",
+            "right": "Hast du am Freitag Zeit?",
+            "why_en": "For a question, the verb comes first.",
+            "why_ur": "سوال میں فعل پہلے آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "How do you accept an invitation?",
+            "answer": "Ja, gern.",
+            "explanation": "gern expresses willingness."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Hast du ___ Samstag Zeit?",
+            "answer": "am",
+            "explanation": "Days use am."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Decline politely: I have no time on Monday.",
+            "answer": "Leider habe ich am Montag keine Zeit.",
+            "explanation": "Leider softens the refusal."
+          }
+        ],
+        "summary_en": "Make, accept and decline simple appointments.",
+        "summary_ur": "خلاصہ: ملاقات طے کرنا اور دعوت دینا۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "level_code": "A1",
+  "module_number": 3,
+  "title": "Nouns and Articles",
+  "description": "Gender, ein/eine, plurals, possessives and kein.",
+  "focus": "Gender, articles, plurals, possessives",
+  "estimated_minutes": 48,
+  "sort_order": 3,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m3-gender",
+      "title": "Gender and der, die, das",
+      "lesson_type": "grammar",
+      "summary": "Learn why every German noun has a gender and how to use the definite article.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name the three genders.",
+          "Use der, die and das correctly.",
+          "Recognise common gender patterns."
+        ],
+        "explanation": {
+          "en": "Every German noun is masculine, feminine or neuter. The article must be learned with the noun: der Tisch, die Lampe, das Fenster. There are patterns, but memorising noun + article together is the safest strategy.",
+          "ur": "اس سبق میں آپ جرمن اسم کی جنس اور der، die، das سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "der/die/das + noun",
+        "rules": [
+          {
+            "title": "Useful patterns",
+            "detail_en": "-er often masculine (der Lehrer), -ung/-heit/-keit usually feminine (die Zeitung), -chen/-lein neuter (das Mädchen).",
+            "detail_ur": ""
+          },
+          {
+            "title": "People and professions",
+            "detail_en": "Male people are usually masculine, female people feminine: der Arzt, die Ärztin.",
+            "detail_ur": ""
+          },
+          {
+            "title": "No perfect rule",
+            "detail_en": "Gender is grammatical, not logical: das Mädchen (girl) is neuter because of -chen.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "der Tisch",
+            "en": "the table",
+            "ur": "میز",
+            "kind": "positive"
+          },
+          {
+            "de": "die Lampe",
+            "en": "the lamp",
+            "ur": "چراغ",
+            "kind": "positive"
+          },
+          {
+            "de": "das Fenster",
+            "en": "the window",
+            "ur": "کھڑکی",
+            "kind": "positive"
+          },
+          {
+            "de": "die Zeitung",
+            "en": "the newspaper",
+            "ur": "اخبار",
+            "kind": "positive"
+          },
+          {
+            "de": "das Mädchen",
+            "en": "the girl",
+            "ur": "لڑکی",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "die Mädchen",
+            "right": "das Mädchen",
+            "why_en": "The diminutive -chen makes the noun neuter.",
+            "why_ur": "-chen والے اسم نپنس ہوتے ہیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which article fits 'Zeitung'?",
+            "answer": "die",
+            "explanation": "-ung is normally feminine."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ Fenster ist offen.",
+            "answer": "Das",
+            "explanation": "Fenster is neuter."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "What is the article for 'Lehrer'?",
+            "answer": "der",
+            "explanation": "Male professions are masculine."
+          }
+        ],
+        "summary_en": "Learn why every German noun has a gender and how to use the definite article.",
+        "summary_ur": "خلاصہ: جرمن اسم کی جنس اور der، die، das۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m3-ein-eine",
+      "title": "Indefinite articles: ein and eine",
+      "lesson_type": "grammar",
+      "summary": "Say 'a' or 'an' and talk about one person or thing.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use ein with masculine and neuter nouns.",
+          "Use eine with feminine nouns.",
+          "Use the negative form kein/keine."
+        ],
+        "explanation": {
+          "en": "The indefinite article has only two forms in the nominative: ein for masculine and neuter, eine for feminine. There is no plural form; use no article or 'keine'.",
+          "ur": "اس سبق میں آپ غیر معینہ حروف ein اور eine سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "ein + masculine/neuter · eine + feminine",
+        "rules": [
+          {
+            "title": "Nominative",
+            "detail_en": "der → ein, das → ein, die → eine.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Negation",
+            "detail_en": "der/das → kein, die → keine: Das ist kein Problem. Ich habe keine Frage.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Plural",
+            "detail_en": "Ein has no plural: Das sind Bücher. Not 'eins Bücher'.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das ist ein Stift.",
+            "en": "That is a pen.",
+            "ur": "یہ ایک قلم ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich habe eine Frage.",
+            "en": "I have a question.",
+            "ur": "میرا ایک سوال ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das ist kein Problem.",
+            "en": "That is not a problem.",
+            "ur": "یہ کوئی مسئلہ نہیں ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe ein Schwester.",
+            "right": "Ich habe eine Schwester.",
+            "why_en": "Schwester is feminine, so use eine.",
+            "why_ur": "Schwester مونث ہے، اس لیے eine آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Das ist ___ Buch.",
+            "answer": "ein",
+            "explanation": "Buch is neuter, so ein."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich habe ___ Idee.",
+            "answer": "eine",
+            "explanation": "Idee is feminine."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Make it negative: Das ist ein Problem.",
+            "answer": "Das ist kein Problem.",
+            "explanation": "Neuter noun → kein."
+          }
+        ],
+        "summary_en": "Say 'a' or 'an' and talk about one person or thing.",
+        "summary_ur": "خلاصہ: غیر معینہ حروف ein اور eine۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m3-plurals",
+      "title": "Plural forms",
+      "lesson_type": "grammar",
+      "summary": "Form and recognise the most common German plural patterns.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Recognise common plural endings.",
+          "Use the plural definite article 'die'.",
+          "Match adjectives and verbs with plural nouns."
+        ],
+        "explanation": {
+          "en": "All plural nouns use 'die' in the nominative. The noun itself changes in different ways: -e, -er, -n/-en, -s, or no ending with an umlaut.",
+          "ur": "اس سبق میں آپ جرمن اسم کی جمع سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "die + plural noun",
+        "rules": [
+          {
+            "title": "Common endings",
+            "detail_en": "der Tisch → die Tische, das Kind → die Kinder, die Frau → die Frauen, das Auto → die Autos.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Umlaut plurals",
+            "detail_en": "Some add an umlaut and -e or -er: der Stuhl → die Stühle, das Haus → die Häuser.",
+            "detail_ur": ""
+          },
+          {
+            "title": "No plural",
+            "detail_en": "Some nouns have no plural: die Milch, das Wasser, die Zeit.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "die Kinder",
+            "en": "the children",
+            "ur": "بچے",
+            "kind": "positive"
+          },
+          {
+            "de": "die Frauen",
+            "en": "the women",
+            "ur": "عورتیں",
+            "kind": "positive"
+          },
+          {
+            "de": "die Autos",
+            "en": "the cars",
+            "ur": "کاریں",
+            "kind": "positive"
+          },
+          {
+            "de": "die Stühle",
+            "en": "the chairs",
+            "ur": "کرسیاں",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "die Kinders",
+            "right": "die Kinder",
+            "why_en": "Kind takes -er in the plural, not -s.",
+            "why_ur": "Kind کی جمع Kinder ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the plural of 'das Haus'?",
+            "answer": "die Häuser",
+            "explanation": "Haus takes an umlaut and -er."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Die ___ (woman) sprechen Deutsch.",
+            "answer": "Frauen",
+            "explanation": "Frau → Frauen."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "What is the plural article for all nouns?",
+            "answer": "die",
+            "explanation": "All nominative plurals use die."
+          }
+        ],
+        "summary_en": "Form and recognise the most common German plural patterns.",
+        "summary_ur": "خلاصہ: جرمن اسم کی جمع۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m3-possessives",
+      "title": "Possessives and kein",
+      "lesson_type": "grammar",
+      "summary": "Say my, your, his and her, and negate nouns correctly.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use mein/meine and dein/deine.",
+          "Match possessives to the noun's gender.",
+          "Use kein/keine to negate nouns."
+        ],
+        "explanation": {
+          "en": "Possessive words take the same endings as ein/eine: mein Bruder, meine Schwester, mein Kind. The ending depends on the noun that follows, not on the owner.",
+          "ur": "اس سبق میں آپ ملکیت کے الفاظ اور kein سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "mein/dein/sein/ihr + noun",
+        "rules": [
+          {
+            "title": "Forms",
+            "detail_en": "ich → mein, du → dein, er → sein, sie → ihr, wir → unser, ihr → euer, sie/Sie → ihr/Ihr.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Endings",
+            "detail_en": "Masculine/neuter: -; feminine/plural: -e. mein Vater, meine Mutter, meine Eltern.",
+            "detail_ur": ""
+          },
+          {
+            "title": "kein",
+            "detail_en": "kein follows the same pattern: kein Bruder, keine Schwester, keine Kinder.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mein Vater heißt Ali.",
+            "en": "My father is called Ali.",
+            "ur": "میرے والد کا نام علی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Meine Mutter kommt aus Lahore.",
+            "en": "My mother comes from Lahore.",
+            "ur": "میری والدہ لاہور سے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ist das dein Handy?",
+            "en": "Is that your phone?",
+            "ur": "کیا یہ تمہارا فون ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich habe keine Geschwister.",
+            "en": "I have no siblings.",
+            "ur": "میرے کوئی بہن بھائی نہیں ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Mein Schwester ist Ärztin.",
+            "right": "Meine Schwester ist Ärztin.",
+            "why_en": "Schwester is feminine, so mein becomes meine.",
+            "why_ur": "مونث اسم کے ساتھ meine آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: ___ Mutter ist Lehrerin.",
+            "answer": "Meine",
+            "explanation": "Mutter is feminine."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ist das ___ Buch? (your, neuter)",
+            "answer": "dein",
+            "explanation": "Neuter noun takes dein without an ending."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: I have no car.",
+            "answer": "Ich habe kein Auto.",
+            "explanation": "Auto is neuter → kein."
+          }
+        ],
+        "summary_en": "Say my, your, his and her, and negate nouns correctly.",
+        "summary_ur": "خلاصہ: ملکیت کے الفاظ اور kein۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

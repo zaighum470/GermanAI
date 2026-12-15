@@ -1,0 +1,364 @@
+{
+  "level_code": "A2",
+  "module_number": 6,
+  "title": "Communication Skills",
+  "description": "Longer conversations: experiences, plans, health, housing and work.",
+  "focus": "Past experiences, plans, appointments, emails",
+  "estimated_minutes": 48,
+  "sort_order": 6,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m6-experiences",
+      "title": "Talking about experiences",
+      "lesson_type": "communication",
+      "summary": "Tell a short story about a past experience and react to someone else's story.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Structure a story with time connectors.",
+          "Use the Perfekt consistently.",
+          "React with 'Das klingt …' and follow-up questions."
+        ],
+        "explanation": {
+          "en": "A good A2 story has a setting, two or three events and a reaction. Use zuerst, dann, danach, am Ende. Keep the Perfekt for the events.",
+          "ur": "اس سبق میں آپ ماضی کے تجربات بیان کرنا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "zuerst … dann … danach … am Ende",
+        "rules": [
+          {
+            "title": "Opening",
+            "detail_en": "Letztes Jahr bin ich … gefahren. / Am Wochenende habe ich …",
+            "detail_ur": ""
+          },
+          {
+            "title": "Events",
+            "detail_en": "Zuerst habe ich …, dann sind wir …, danach habe ich …",
+            "detail_ur": ""
+          },
+          {
+            "title": "Reactions",
+            "detail_en": "Das klingt toll! Wie war das? Das hätte ich nicht gedacht.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Letzten Sommer bin ich nach Österreich gefahren.",
+            "en": "Last summer I went to Austria.",
+            "ur": "پچھلی گرمیوں میں میں آسٹریا گیا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Zuerst haben wir die Altstadt besucht, danach sind wir wandern gegangen.",
+            "en": "First we visited the old town, then we went hiking.",
+            "ur": "پہلے ہم پرانے شہر گئے، پھر ہم پیدل سیر پر گئے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Am Ende war ich sehr müde, aber glücklich.",
+            "en": "In the end I was very tired but happy.",
+            "ur": "آخر میں میں بہت تھکا مگر خوش تھا۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Zuerst ich habe gefrühstückt.",
+            "right": "Zuerst habe ich gefrühstückt.",
+            "why_en": "After a fronted time word, the verb comes second.",
+            "why_ur": "پہلے وقت کے لفظ کے بعد فعل دوسری جگہ آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which connector shows the end of a story?",
+            "answer": "am Ende",
+            "explanation": "am Ende = in the end."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ habe ich die Tickets gekauft. (first)",
+            "answer": "Zuerst",
+            "explanation": "Zuerst = first."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Tell one sentence about last weekend in the Perfekt.",
+            "answer": "Am Wochenende habe ich …",
+            "explanation": "Use haben/sein + participle."
+          }
+        ],
+        "summary_en": "Tell a short story about a past experience and react to someone else's story.",
+        "summary_ur": "خلاصہ: ماضی کے تجربات بیان کرنا۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m6-plans",
+      "title": "Plans and invitations",
+      "lesson_type": "communication",
+      "summary": "Invite someone, make arrangements and react to a change of plan.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Invite someone with a concrete suggestion.",
+          "Negotiate a time and place.",
+          "React politely when plans change."
+        ],
+        "explanation": {
+          "en": "A2 invitations are concrete: 'Hast du Lust, am Samstag ins Kino zu gehen?'. Suggest alternatives with 'Wie wäre es mit …?' and react flexibly.",
+          "ur": "اس سبق میں آپ منصوبے اور دعوتیں سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Hast du Lust, … zu …? · Wie wäre es mit …?",
+        "rules": [
+          {
+            "title": "Inviting",
+            "detail_en": "Hast du Lust, …? / Ich möchte dich einladen. / Kommst du mit?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Suggesting",
+            "detail_en": "Wie wäre es am Freitag um sieben? / Wir könnten uns im Café treffen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Changing",
+            "detail_en": "Das passt leider nicht. Können wir es verschieben? Mir ist etwas dazwischengekommen.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Hast du Lust, am Samstag ins Kino zu gehen?",
+            "en": "Do you feel like going to the cinema on Saturday?",
+            "ur": "کیا تم ہفتے کو سنیما جانا چاہو گے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Wie wäre es mit einem Kaffee am Nachmittag?",
+            "en": "How about a coffee in the afternoon?",
+            "ur": "دوپہر میں کافی کیسا رہے گا؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Mir ist etwas dazwischengekommen. Können wir es verschieben?",
+            "en": "Something came up. Can we postpone it?",
+            "ur": "کچھ درمیان میں آ گیا۔ کیا ہم اسے مؤخر کر سکتے ہیں؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Hast du Lust ins Kino gehen?",
+            "right": "Hast du Lust, ins Kino zu gehen?",
+            "why_en": "Lust haben needs zu + infinitive.",
+            "why_ur": "Lust haben کے بعد zu + مصدر آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which phrase suggests an alternative?",
+            "answer": "Wie wäre es mit …?",
+            "explanation": "Wie wäre es mit = how about."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Hast du Lust, ins Kino ___.",
+            "answer": "zu gehen",
+            "explanation": "zu + infinitive."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Postpone politely: Can we move it to Sunday?",
+            "answer": "Können wir es auf Sonntag verschieben?",
+            "explanation": "verschieben = to postpone."
+          }
+        ],
+        "summary_en": "Invite someone, make arrangements and react to a change of plan.",
+        "summary_ur": "خلاصہ: منصوبے اور دعوتیں۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m6-doctor",
+      "title": "At the doctor's",
+      "lesson_type": "communication",
+      "summary": "Describe symptoms, answer questions and understand medical advice.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Describe what hurts and for how long.",
+          "Answer questions about allergies and medication.",
+          "Understand instructions for taking medicine."
+        ],
+        "explanation": {
+          "en": "At the doctor's, be specific: where it hurts, since when and how strong. Use 'Es tut weh' for pain and 'Ich bin allergisch gegen …' for allergies.",
+          "ur": "اس سبق میں آپ ڈاکٹر کے پاس سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich habe … seit … · Es tut weh.",
+        "rules": [
+          {
+            "title": "Symptoms",
+            "detail_en": "Ich habe Halsschmerzen. Mir ist schlecht. Ich fühle mich schwach. Es tut hier weh.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Questions",
+            "detail_en": "Seit wann haben Sie das? Haben Sie Fieber? Sind Sie allergisch gegen etwas?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Advice",
+            "detail_en": "Nehmen Sie die Tabletten zweimal täglich. Bleiben Sie im Bett. Kommen Sie in drei Tagen wieder.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mir ist schlecht und ich habe Fieber.",
+            "en": "I feel sick and I have a fever.",
+            "ur": "میں بیمار محسوس کر رہا ہوں اور مجھے بخار ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Es tut hier weh, besonders beim Schlucken.",
+            "en": "It hurts here, especially when swallowing.",
+            "ur": "یہاں درد ہے، خاص طور پر نگلتے وقت۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Nehmen Sie die Tablette nach dem Essen.",
+            "en": "Take the tablet after the meal.",
+            "ur": "کھانے کے بعد گولی لیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bin schlecht.",
+            "right": "Mir ist schlecht.",
+            "why_en": "Use the dative 'mir ist schlecht' for nausea.",
+            "why_ur": "متلی کے لیے 'mir ist schlecht' کہتے ہیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "The doctor asks 'Seit wann?' What do you answer?",
+            "answer": "Seit drei Tagen.",
+            "explanation": "Seit + duration."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich bin allergisch ___ Penicillin.",
+            "answer": "gegen",
+            "explanation": "allergisch gegen + accusative."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I have a sore throat.",
+            "answer": "Ich habe Halsschmerzen.",
+            "explanation": "Halsschmerzen = sore throat."
+          }
+        ],
+        "summary_en": "Describe symptoms, answer questions and understand medical advice.",
+        "summary_ur": "خلاصہ: ڈاکٹر کے پاس۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m6-emails",
+      "title": "Formal emails and phone calls",
+      "lesson_type": "communication",
+      "summary": "Write a formal email or make a call about housing, work or an appointment.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use a formal greeting and closing.",
+          "State your request clearly.",
+          "Ask for confirmation and provide contact details."
+        ],
+        "explanation": {
+          "en": "Formal German uses Sie, a clear subject line and a polite request. End with 'Mit freundlichen Grüßen'. On the phone, say who you are and why you are calling.",
+          "ur": "اس سبق میں آپ رسمی ای میل اور فون کال سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Betreff: … · Sehr geehrte … · Mit freundlichen Grüßen",
+        "rules": [
+          {
+            "title": "Opening",
+            "detail_en": "Sehr geehrte Frau Weber, / Sehr geehrter Herr Klein,",
+            "detail_ur": ""
+          },
+          {
+            "title": "Request",
+            "detail_en": "Ich schreibe Ihnen wegen … / Ich möchte gerne wissen, ob … / Könnten Sie mir bitte …?",
+            "detail_ur": ""
+          },
+          {
+            "title": "Closing",
+            "detail_en": "Vielen Dank im Voraus. Mit freundlichen Grüßen, Ali Khan",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Sehr geehrte Frau Weber, ich interessiere mich für die Wohnung.",
+            "en": "Dear Ms Weber, I am interested in the flat.",
+            "ur": "محترمہ ویبر، مجھے اس اپارٹمنٹ میں دلچسپی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Könnten Sie mir bitte die Miete und die Nebenkosten mitteilen?",
+            "en": "Could you please tell me the rent and additional costs?",
+            "ur": "کیا آپ مجھے کرایہ اور اضافی اخراجات بتا سکتی ہیں؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Vielen Dank im Voraus. Mit freundlichen Grüßen, Ali Khan",
+            "en": "Thank you in advance. Kind regards, Ali Khan",
+            "ur": "پیشگی شکریہ۔ نیک تمناؤں کے ساتھ، علی خان",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Hallo Frau Weber, ich will die Wohnung.",
+            "right": "Sehr geehrte Frau Weber, ich interessiere mich für die Wohnung.",
+            "why_en": "Formal emails avoid 'wollen' and use a polite request.",
+            "why_ur": "رسمی ای میل میں شائستہ الفاظ استعمال کریں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which closing is formal?",
+            "answer": "Mit freundlichen Grüßen",
+            "explanation": "This is the standard formal closing."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ geehrte Frau Weber,",
+            "answer": "Sehr",
+            "explanation": "Sehr geehrte …"
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Ask politely for information about the course.",
+            "answer": "Könnten Sie mir bitte Informationen über den Kurs schicken?",
+            "explanation": "Könnten Sie … is polite."
+          }
+        ],
+        "summary_en": "Write a formal email or make a call about housing, work or an appointment.",
+        "summary_ur": "خلاصہ: رسمی ای میل اور فون کال۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

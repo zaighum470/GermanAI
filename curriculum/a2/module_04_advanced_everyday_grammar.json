@@ -1,0 +1,375 @@
+{
+  "level_code": "A2",
+  "module_number": 4,
+  "title": "Advanced Everyday Grammar",
+  "description": "Comparatives, adjective endings, the imperative and prepositions.",
+  "focus": "Comparison, adjectives, imperative, prepositions",
+  "estimated_minutes": 48,
+  "sort_order": 4,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m4-comparison",
+      "title": "Comparative and superlative",
+      "lesson_type": "grammar",
+      "summary": "Compare people and things and express the highest degree.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Form comparatives with -er and superlatives with am -sten.",
+          "Use als and wie correctly.",
+          "Recognise irregular forms."
+        ],
+        "explanation": {
+          "en": "Add -er for the comparative and 'am …-sten' for the superlative: schnell → schneller → am schnellsten. Use 'als' after a comparative and 'wie' for equality.",
+          "ur": "اس سبق میں آپ تقابلی اور اعلیٰ درجہ سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "adjective + -er + als · am + adjective + -sten",
+        "rules": [
+          {
+            "title": "Regular",
+            "detail_en": "billig → billiger → am billigsten, schön → schöner → am schönsten.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Irregular",
+            "detail_en": "gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten.",
+            "detail_ur": ""
+          },
+          {
+            "title": "als vs wie",
+            "detail_en": "Berlin ist größer als Bonn. Bonn ist nicht so groß wie Berlin.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Zug ist schneller als der Bus.",
+            "en": "The train is faster than the bus.",
+            "ur": "ٹرین بس سے تیز ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das ist das beste Restaurant in der Stadt.",
+            "en": "That is the best restaurant in the city.",
+            "ur": "یہ شہر کا بہترین ریستوران ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich trinke lieber Tee als Kaffee.",
+            "en": "I prefer tea to coffee.",
+            "ur": "مجھے کافی سے زیادہ چائے پسند ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Berlin ist größer wie Bonn.",
+            "right": "Berlin ist größer als Bonn.",
+            "why_en": "Use als after a comparative.",
+            "why_ur": "تقابلی درجے کے بعد als آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the comparative of 'gut'?",
+            "answer": "besser",
+            "explanation": "Irregular: gut → besser."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Mein Bruder ist ___ als ich. (alt)",
+            "answer": "älter",
+            "explanation": "alt → älter."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: This book is as interesting as that one.",
+            "answer": "Dieses Buch ist so interessant wie das.",
+            "explanation": "Equality: so … wie."
+          }
+        ],
+        "summary_en": "Compare people and things and express the highest degree.",
+        "summary_ur": "خلاصہ: تقابلی اور اعلیٰ درجہ۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m4-adjectives",
+      "title": "Adjective endings",
+      "lesson_type": "grammar",
+      "summary": "Put the right ending on adjectives before a noun.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use -e and -en in the most common patterns.",
+          "Understand the role of the article.",
+          "Apply endings in the nominative and accusative."
+        ],
+        "explanation": {
+          "en": "An adjective before a noun needs an ending. With der/die/das: nominative -e for all genders, accusative masculine -en, others -e. With ein/eine: masculine/neuter nominative -er/-es, feminine -e.",
+          "ur": "اس سبق میں آپ اسم سے پہلے صفت کی گردان سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "article + adjective + ending + noun",
+        "rules": [
+          {
+            "title": "With definite article",
+            "detail_en": "der gute Wein, die gute Suppe, das gute Brot; den guten Wein, die gute Suppe, das gute Brot.",
+            "detail_ur": ""
+          },
+          {
+            "title": "With ein",
+            "detail_en": "ein guter Wein, eine gute Suppe, ein gutes Brot; einen guten Wein.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Plural",
+            "detail_en": "die guten Weine; gute Weine (without article).",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das ist ein guter Plan.",
+            "en": "That is a good plan.",
+            "ur": "یہ ایک اچھا منصوبہ ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich trinke den kalten Kaffee.",
+            "en": "I am drinking the cold coffee.",
+            "ur": "میں ٹھنڈی کافی پی رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir haben eine kleine Wohnung.",
+            "en": "We have a small flat.",
+            "ur": "ہمارے پاس ایک چھوٹا اپارٹمنٹ ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Das ist ein gute Plan.",
+            "right": "Das ist ein guter Plan.",
+            "why_en": "Masculine nominative after ein takes -er.",
+            "why_ur": "ein کے بعد مذکر میں -er لگتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich habe ein ___ Auto. (neu)",
+            "answer": "neues",
+            "explanation": "Neuter nominative after ein → -es."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Der ___ Film war toll. (neu)",
+            "answer": "neue",
+            "explanation": "Definite masculine nominative → -e."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Complete: Ich sehe den ___ Mann. (alt)",
+            "answer": "alten",
+            "explanation": "Accusative masculine definite → -en."
+          }
+        ],
+        "summary_en": "Put the right ending on adjectives before a noun.",
+        "summary_ur": "خلاصہ: اسم سے پہلے صفت کی گردان۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m4-imperative",
+      "title": "The imperative",
+      "lesson_type": "grammar",
+      "summary": "Give instructions, advice and requests in the du, ihr and Sie forms.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Form the du, ihr and Sie imperative.",
+          "Use the right tone in different situations.",
+          "Add bitte or mal to soften requests."
+        ],
+        "explanation": {
+          "en": "The imperative changes with the person you address. For du, drop the -st ending: 'Komm!' For Sie, use the infinitive + Sie: 'Kommen Sie!'. Add bitte to be polite.",
+          "ur": "اس سبق میں آپ حکم یا درخواست کا صیغہ سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "verb stem (+ e) · verb + ihr · verb + Sie",
+        "rules": [
+          {
+            "title": "du",
+            "detail_en": "Komm her! Warte mal! Öffne die Tür! (verbs in -t/-d add -e)",
+            "detail_ur": ""
+          },
+          {
+            "title": "ihr",
+            "detail_en": "Kommt her! Wartet mal! Öffnet die Tür!",
+            "detail_ur": ""
+          },
+          {
+            "title": "Sie",
+            "detail_en": "Kommen Sie her! Warten Sie mal! Öffnen Sie die Tür!",
+            "detail_ur": ""
+          },
+          {
+            "title": "Separable",
+            "detail_en": "Steh auf! / Steht auf! / Stehen Sie auf!",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Komm bitte herein!",
+            "en": "Please come in! (du)",
+            "ur": "براہِ کرم اندر آئیں!",
+            "kind": "positive"
+          },
+          {
+            "de": "Warten Sie bitte einen Moment.",
+            "en": "Please wait a moment. (formal)",
+            "ur": "براہِ کرم ایک لمحہ انتظار کریں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Macht bitte die Bücher auf.",
+            "en": "Please open your books. (ihr)",
+            "ur": "براہِ کرم کتابیں کھولیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Kommen du hier!",
+            "right": "Komm hier!",
+            "why_en": "du imperative drops the ending and the pronoun.",
+            "why_ur": "du کے ساتھ ضمیر نہیں آتی۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Formal imperative of 'warten':",
+            "answer": "Warten Sie",
+            "explanation": "Sie imperative = infinitive + Sie."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ bitte langsam! (sprechen, du)",
+            "answer": "Sprich",
+            "explanation": "sprechen → sprich (vowel change)."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: Open the window, please. (du)",
+            "answer": "Öffne bitte das Fenster.",
+            "explanation": "du imperative."
+          }
+        ],
+        "summary_en": "Give instructions, advice and requests in the du, ihr and Sie forms.",
+        "summary_ur": "خلاصہ: حکم یا درخواست کا صیغہ۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m4-prepositions",
+      "title": "Prepositions and cases",
+      "lesson_type": "grammar",
+      "summary": "Choose the right preposition and case for time and place.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Group prepositions by case.",
+          "Use time prepositions correctly.",
+          "Avoid common case mistakes."
+        ],
+        "explanation": {
+          "en": "Prepositions control the case: mit, nach, bei, seit, von, zu, aus take dative; durch, für, gegen, ohne, um take accusative. Two-way prepositions depend on movement or position.",
+          "ur": "اس سبق میں آپ حروفِ جار اور کیس سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "preposition + correct case",
+        "rules": [
+          {
+            "title": "Dative",
+            "detail_en": "mit dem Auto, nach dem Essen, seit einem Jahr, zu Hause, aus der Schweiz.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Accusative",
+            "detail_en": "für den Kurs, durch den Park, ohne mich, gegen die Wand, um die Ecke.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Time",
+            "detail_en": "am Montag, im Januar, um sieben Uhr, seit 2020, vor dem Essen, nach der Arbeit.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich fahre mit dem Fahrrad.",
+            "en": "I go by bicycle.",
+            "ur": "میں سائیکل سے جاتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das Geschenk ist für meinen Bruder.",
+            "en": "The present is for my brother.",
+            "ur": "تحفہ میرے بھائی کے لیے ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Seit einem Jahr lerne ich Deutsch.",
+            "en": "I have been learning German for a year.",
+            "ur": "میں ایک سال سے جرمن سیکھ رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir treffen uns um sieben Uhr.",
+            "en": "We meet at seven o'clock.",
+            "ur": "ہم سات بجے ملتے ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich fahre mit der Fahrrad.",
+            "right": "Ich fahre mit dem Fahrrad.",
+            "why_en": "Fahrrad is neuter; mit takes the dative → dem.",
+            "why_ur": "Fahrrad نپنس ہے، داتیو میں dem۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Das ist für ___ Frau. (die)",
+            "answer": "die",
+            "explanation": "für + accusative; feminine stays die."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich wohne seit ___ Jahr in Berlin. (ein)",
+            "answer": "einem",
+            "explanation": "seit + dative; neuter → einem."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: without me",
+            "answer": "ohne mich",
+            "explanation": "ohne + accusative."
+          }
+        ],
+        "summary_en": "Choose the right preposition and case for time and place.",
+        "summary_ur": "خلاصہ: حروفِ جار اور کیس۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

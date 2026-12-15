@@ -1,0 +1,86 @@
+{
+  "A1": [
+    {
+      "slug": "about_me",
+      "type": "short_message",
+      "title": "About me",
+      "prompt": "Write 4–6 short sentences about yourself: name, age, country, city, job or studies and one hobby.",
+      "min_words": 20,
+      "checklist": ["Use 'ich' correctly", "Include one hobby with 'gern'", "Use the present tense"]
+    },
+    {
+      "slug": "my_family",
+      "type": "description",
+      "title": "My family",
+      "prompt": "Describe your family in 5–7 sentences. Say how many people there are, their names and one thing you do together.",
+      "min_words": 25,
+      "checklist": ["Use mein/meine correctly", "Use 'ich habe'", "Connect sentences with und, aber, dann"]
+    },
+    {
+      "slug": "my_flat",
+      "type": "description",
+      "title": "My home",
+      "prompt": "Describe your home in 5–7 sentences: the rooms, your favourite room and why you like it.",
+      "min_words": 25,
+      "checklist": ["Use 'es gibt'", "Use prepositions like in, auf, neben", "Give one reason with 'weil'"]
+    },
+    {
+      "slug": "a_postcard",
+      "type": "postcard",
+      "title": "A postcard from Germany",
+      "prompt": "Write a short postcard to a friend from a German city. Greet them, say where you are, what you did today and when you come home.",
+      "min_words": 25,
+      "checklist": ["Use a greeting and a closing", "Use time words", "Keep sentences short"]
+    },
+    {
+      "slug": "my_daily_routine",
+      "type": "short_text",
+      "title": "My daily routine",
+      "prompt": "Describe a normal weekday in 5–8 sentences. Include the morning, work or school, and the evening.",
+      "min_words": 30,
+      "checklist": ["Use separable verbs", "Use time expressions", "Use the present tense"]
+    }
+  ],
+  "A2": [
+    {
+      "slug": "last_weekend",
+      "type": "experience",
+      "title": "My last weekend",
+      "prompt": "Write 6–9 sentences about your last weekend. Use the Perfekt and say what you liked or did not like.",
+      "min_words": 40,
+      "checklist": ["Use haben/sein correctly in the Perfekt", "Include one opinion", "Use time connectors: zuerst, dann, danach"]
+    },
+    {
+      "slug": "formal_email",
+      "type": "email",
+      "title": "An email to a language school",
+      "prompt": "Write a formal email to a language school. Ask about an A2 course, the price, the times and how to register. Use 'Sie'.",
+      "min_words": 45,
+      "checklist": ["Use a formal greeting and closing", "Ask three clear questions", "Use 'Sie' consistently"]
+    },
+    {
+      "slug": "my_plans",
+      "type": "plans",
+      "title": "Plans for next year",
+      "prompt": "Write 6–9 sentences about your plans for next year: work, study, travel and German. Give reasons.",
+      "min_words": 40,
+      "checklist": ["Use 'werden' or present tense with a time word", "Give reasons with weil/darum", "Use 'ich möchte' and 'ich will' correctly"]
+    },
+    {
+      "slug": "a_problem",
+      "type": "complaint",
+      "title": "A polite complaint",
+      "prompt": "Write a short message to a landlord about a problem in the flat. Describe the problem, say what you need and ask for a quick answer.",
+      "min_words": 40,
+      "checklist": ["Stay polite", "Describe the problem clearly", "Ask a direct question"]
+    },
+    {
+      "slug": "city_comparison",
+      "type": "opinion",
+      "title": "Two cities",
+      "prompt": "Compare two cities you know in 6–9 sentences. Use comparatives and give your opinion about where you prefer to live.",
+      "min_words": 40,
+      "checklist": ["Use comparative forms", "Use 'als' and 'wie' correctly", "Give reasons for your opinion"]
+    }
+  ]
+}

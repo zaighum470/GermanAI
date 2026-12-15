@@ -1,0 +1,90 @@
+{
+  "A1": [
+    {
+      "slug": "introduce_yourself",
+      "type": "guided",
+      "prompt": "Introduce yourself in German: name, country, city and one hobby.",
+      "expected": "Hallo, ich heiße Ali. Ich komme aus Pakistan und wohne in Lahore. Ich spiele gern Fußball.",
+      "tips": ["Use 'ich heiße …' for your name.", "Use 'ich komme aus …' for your country."]
+    },
+    {
+      "slug": "order_breakfast",
+      "type": "guided",
+      "prompt": "Order breakfast in a café: a coffee, a bread roll and some water.",
+      "expected": "Guten Morgen. Ich möchte einen Kaffee, ein Brötchen und ein Wasser, bitte.",
+      "tips": ["Use 'ich möchte …' to order politely.", "Remember 'einen' with masculine nouns in the accusative."]
+    },
+    {
+      "slug": "my_family",
+      "type": "guided",
+      "prompt": "Say three sentences about your family.",
+      "expected": "Ich habe eine kleine Familie. Meine Mutter heißt Sara und mein Vater heißt Ahmed. Ich habe einen Bruder.",
+      "tips": ["Use possessive words: mein, meine.", "Use 'ich habe' for brothers and sisters."]
+    },
+    {
+      "slug": "ask_directions",
+      "type": "roleplay",
+      "prompt": "Ask politely where the nearest pharmacy is and thank the person.",
+      "expected": "Entschuldigung, wo ist die nächste Apotheke, bitte? Vielen Dank!",
+      "tips": ["Start with 'Entschuldigung' to be polite.", "Ask 'Wo ist …?' for a place."]
+    },
+    {
+      "slug": "my_day",
+      "type": "guided",
+      "prompt": "Describe your morning routine in four short sentences.",
+      "expected": "Ich stehe um sieben Uhr auf. Dann frühstücke ich. Ich fahre mit dem Bus zur Arbeit. Am Abend koche ich.",
+      "tips": ["Separable verbs: ich stehe … auf.", "Use time expressions: um sieben Uhr, dann, am Abend."]
+    },
+    {
+      "slug": "shopping_prices",
+      "type": "guided",
+      "prompt": "Ask for the price of two items and say that you would like to buy them.",
+      "expected": "Was kostet der Apfel? Und was kostet das Brot? Ich möchte beide kaufen, bitte.",
+      "tips": ["Use 'Was kostet …?' for one item.", "Use 'Ich möchte … kaufen' to say you want to buy."]
+    }
+  ],
+  "A2": [
+    {
+      "slug": "last_holiday",
+      "type": "guided",
+      "prompt": "Talk about your last holiday in five sentences using the Perfekt.",
+      "expected": "Letzten Sommer bin ich nach Berlin gefahren. Ich habe dort Freunde besucht. Wir haben viele Museen gesehen. Das Wetter war schön. Am Ende habe ich Souvenirs gekauft.",
+      "tips": ["Movement verbs use 'sein': ich bin gefahren.", "Most verbs use 'haben': ich habe gesehen."]
+    },
+    {
+      "slug": "describe_problem",
+      "type": "roleplay",
+      "prompt": "Tell a doctor that you have a headache, a sore throat and a fever since yesterday.",
+      "expected": "Guten Tag. Ich habe seit gestern Kopfschmerzen und Halsschmerzen. Ich habe auch Fieber.",
+      "tips": ["Use 'seit' with the dative: seit gestern.", "Say 'Ich habe …schmerzen' for pain."]
+    },
+    {
+      "slug": "make_appointment",
+      "type": "roleplay",
+      "prompt": "Call a practice and ask for an appointment next week. Say when you are free.",
+      "expected": "Guten Tag. Ich möchte einen Termin machen. Nächste Woche habe ich am Dienstag und am Freitag Zeit. Passt das?",
+      "tips": ["'einen Termin machen' means to make an appointment.", "Use 'am' with days: am Dienstag."]
+    },
+    {
+      "slug": "comparison",
+      "type": "guided",
+      "prompt": "Compare two cities or two restaurants using the comparative.",
+      "expected": "Berlin ist größer als meine Stadt, aber meine Stadt ist ruhiger. Das Restaurant am Markt ist billiger als das Restaurant im Zentrum.",
+      "tips": ["Comparative: -er + als.", "Irregular: groß → größer, gern → lieber."]
+    },
+    {
+      "slug": "give_opinion",
+      "type": "guided",
+      "prompt": "Give your opinion about learning German and explain why, with two reasons.",
+      "expected": "Meiner Meinung nach ist Deutsch eine wichtige Sprache. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. Außerdem macht mir die Sprache Spaß.",
+      "tips": ["Use 'Meiner Meinung nach …'.", "Use 'weil' and put the verb at the end."]
+    },
+    {
+      "slug": "workplace_update",
+      "type": "roleplay",
+      "prompt": "Tell a colleague that you finished a report, sent the email and will call the customer tomorrow.",
+      "expected": "Ich habe den Bericht schon fertig. Ich habe die E-Mail heute Morgen geschickt. Morgen rufe ich den Kunden an.",
+      "tips": ["Perfekt for completed actions.", "Future with present tense + time word: morgen."]
+    }
+  ]
+}

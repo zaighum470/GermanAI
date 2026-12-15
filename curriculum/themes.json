@@ -1,0 +1,46 @@
+{
+  "A1": {
+    "reading": [
+      "Mein Tag",
+      "Meine Familie",
+      "Einkaufen in Deutschland",
+      "Eine Reise nach Berlin",
+      "Im Restaurant",
+      "Meine Wohnung",
+      "Freizeit und Hobbys",
+      "Beim Arzt"
+    ],
+    "listening": [
+      "Eine Nachricht auf dem Handy",
+      "Am Bahnhof",
+      "Im Café",
+      "Eine kurze Ansage im Supermarkt",
+      "Ein Gespräch über das Wochenende",
+      "Beim Arzt",
+      "Eine Einladung",
+      "Im Büro"
+    ]
+  },
+  "A2": {
+    "reading": [
+      "Ein Wochenende in Hamburg",
+      "Die neue Wohnung",
+      "Ein Bewerbungsgespräch",
+      "Urlaub mit dem Zug",
+      "Gesund leben",
+      "Ein Fest in der Nachbarschaft",
+      "Arbeiten im Homeoffice",
+      "Deutsch lernen als Erwachsener"
+    ],
+    "listening": [
+      "Eine Voicemail von der Arbeit",
+      "Eine Durchsage am Flughafen",
+      "Ein Gespräch über Pläne",
+      "Im Mietbüro",
+      "Ein Termin beim Arzt",
+      "Eine Einladung zum Essen",
+      "Ein Gespräch über den Urlaub",
+      "Eine Nachricht von der Schule"
+    ]
+  }
+}

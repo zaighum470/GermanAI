@@ -1,0 +1,388 @@
+{
+  "level_code": "A1",
+  "module_number": 5,
+  "title": "Everyday German",
+  "description": "Family, food, shopping, time and weather — the vocabulary of daily life.",
+  "focus": "Family, food, shopping, routine, weather",
+  "estimated_minutes": 48,
+  "sort_order": 5,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m5-family",
+      "title": "Family and people",
+      "lesson_type": "vocabulary",
+      "summary": "Talk about your family, ages and relationships.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name close family members.",
+          "Say how old someone is.",
+          "Use 'mein/meine' with family words."
+        ],
+        "explanation": {
+          "en": "Family words are some of the first nouns you need. Learn each word with its article: der Vater, die Mutter, die Eltern (plural).",
+          "ur": "اس سبق میں آپ خاندان اور لوگ سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "mein/meine + family noun",
+        "rules": [
+          {
+            "title": "Close family",
+            "detail_en": "der Vater, die Mutter, der Sohn, die Tochter, der Bruder, die Schwester, die Eltern, die Geschwister.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Extended family",
+            "detail_en": "der Großvater, die Großmutter, der Onkel, die Tante, der Cousin, die Cousine.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Age",
+            "detail_en": "Ich bin 25 Jahre alt. Mein Bruder ist zehn. Use 'Jahre alt' after a number.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Meine Familie ist klein.",
+            "en": "My family is small.",
+            "ur": "میرا خاندان چھوٹا ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich habe zwei Schwestern.",
+            "en": "I have two sisters.",
+            "ur": "میری دو بہنیں ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Mein Vater ist 55 Jahre alt.",
+            "en": "My father is 55 years old.",
+            "ur": "میرے والد 55 سال کے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Meine Großmutter wohnt bei uns.",
+            "en": "My grandmother lives with us.",
+            "ur": "میری دادی ہمارے ساتھ رہتی ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bin 25 Jahre.",
+            "right": "Ich bin 25 Jahre alt.",
+            "why_en": "Add 'alt' when giving an age.",
+            "why_ur": "عمر بتاتے وقت 'alt' لگائیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which word means 'parents'?",
+            "answer": "die Eltern",
+            "explanation": "Eltern is plural: parents."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Meine ___ heißt Fatima. (mother)",
+            "answer": "Mutter",
+            "explanation": "die Mutter = mother."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I have one brother.",
+            "answer": "Ich habe einen Bruder.",
+            "explanation": "Bruder is masculine accusative → einen."
+          }
+        ],
+        "summary_en": "Talk about your family, ages and relationships.",
+        "summary_ur": "خلاصہ: خاندان اور لوگ۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m5-food",
+      "title": "Food and drink",
+      "lesson_type": "vocabulary",
+      "summary": "Order and talk about everyday food, drinks and meals.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name common foods and drinks.",
+          "Use 'ich esse' and 'ich trinke'.",
+          "Say what you like and dislike."
+        ],
+        "explanation": {
+          "en": "Food vocabulary is best learned in pairs: das Brot, der Käse, das Wasser. Use 'Ich esse gern …' for things you like eating and 'Ich trinke gern …' for drinks.",
+          "ur": "اس سبق میں آپ کھانا، پینا اور کھانے کے اوقات سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich esse/trinke gern + noun",
+        "rules": [
+          {
+            "title": "Meals",
+            "detail_en": "das Frühstück, das Mittagessen, das Abendessen. 'Zum Frühstück esse ich …' = For breakfast I eat …",
+            "detail_ur": ""
+          },
+          {
+            "title": "Likes",
+            "detail_en": "gern = gladly. Ich mag … = I like … Use 'nicht gern' for dislike.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Container words",
+            "detail_en": "ein Glas Wasser, eine Tasse Kaffee, eine Flasche Milch.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich trinke gern Tee.",
+            "en": "I like drinking tea.",
+            "ur": "مجھے چائے پینا پسند ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Zum Frühstück esse ich Brot mit Käse.",
+            "en": "For breakfast I eat bread with cheese.",
+            "ur": "ناشتے میں میں پنیر کے ساتھ روٹی کھاتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich mag keinen Kaffee.",
+            "en": "I do not like coffee.",
+            "ur": "مجھے کافی پسند نہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Rechnung, bitte.",
+            "en": "The bill, please.",
+            "ur": "بل دیجیے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich esse gern Wasser.",
+            "right": "Ich trinke gern Wasser.",
+            "why_en": "Use trinken for drinks, essen for food.",
+            "why_ur": "پانی کے لیے trinken استعمال کریں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which sentence is correct?",
+            "answer": "Ich trinke gern Milch.",
+            "explanation": "Milk is drunk, not eaten."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Zum ___ esse ich ein Ei. (breakfast)",
+            "answer": "Frühstück",
+            "explanation": "das Frühstück = breakfast."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I would like a coffee, please.",
+            "answer": "Ich möchte einen Kaffee, bitte.",
+            "explanation": "möchten + accusative."
+          }
+        ],
+        "summary_en": "Order and talk about everyday food, drinks and meals.",
+        "summary_ur": "خلاصہ: کھانا، پینا اور کھانے کے اوقات۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m5-shopping",
+      "title": "Shopping and prices",
+      "lesson_type": "communication",
+      "summary": "Ask for products, quantities and prices in a shop.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Ask where a product is.",
+          "Say how much you want.",
+          "Understand and ask about the price."
+        ],
+        "explanation": {
+          "en": "In a German shop, start with 'Entschuldigung' and ask a short question. Quantities use units such as ein Kilo, ein Liter, eine Flasche and ein Stück.",
+          "ur": "اس سبق میں آپ خریداری اور قیمتیں سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich möchte + quantity + product",
+        "rules": [
+          {
+            "title": "Quantities",
+            "detail_en": "ein Kilo Tomaten, 500 Gramm Käse, ein Liter Milch, eine Flasche Wasser, ein Stück Kuchen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Prices",
+            "detail_en": "Was kostet das? Wie viel kostet das? Das kostet 2,50 Euro.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Politeness",
+            "detail_en": "Use 'Ich möchte …' and 'bitte'. 'Ich will' can sound blunt.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Entschuldigung, wo ist das Brot?",
+            "en": "Excuse me, where is the bread?",
+            "ur": "معاف کیجیے، روٹی کہاں ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich möchte ein Kilo Äpfel, bitte.",
+            "en": "I would like a kilo of apples, please.",
+            "ur": "مجھے ایک کلو سیب چاہیے، براہِ کرم۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Was kostet die Milch?",
+            "en": "How much does the milk cost?",
+            "ur": "دودھ کی قیمت کتنی ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Kann ich mit Karte bezahlen?",
+            "en": "Can I pay by card?",
+            "ur": "کیا میں کارڈ سے ادائیگی کر سکتا ہوں؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich will ein Kilo Äpfel.",
+            "right": "Ich möchte ein Kilo Äpfel, bitte.",
+            "why_en": "möchten + bitte is much more polite in a shop.",
+            "why_ur": "دکان میں möchten اور bitte زیادہ شائستہ ہیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "How do you ask the price?",
+            "answer": "Was kostet das?",
+            "explanation": "Was kostet = how much does it cost."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich möchte ___ Flasche Wasser. (a)",
+            "answer": "eine",
+            "explanation": "Flasche is feminine."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I would like 500 grams of cheese.",
+            "answer": "Ich möchte 500 Gramm Käse.",
+            "explanation": "Use the quantity before the product."
+          }
+        ],
+        "summary_en": "Ask for products, quantities and prices in a shop.",
+        "summary_ur": "خلاصہ: خریداری اور قیمتیں۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m5-routine",
+      "title": "Time, routine and weather",
+      "lesson_type": "communication",
+      "summary": "Tell the time, describe your day and talk about the weather.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Ask and tell the time.",
+          "Describe a weekday with time expressions.",
+          "Talk about the weather with 'es ist'."
+        ],
+        "explanation": {
+          "en": "Use 'Um wie viel Uhr …?' to ask the time of an action. The weather is impersonal: 'Es ist kalt', 'Es regnet', 'Die Sonne scheint'.",
+          "ur": "اس سبق میں آپ وقت، روزمرہ اور موسم سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Um + time + verb + …",
+        "rules": [
+          {
+            "title": "Clock time",
+            "detail_en": "Es ist sieben Uhr. Es ist halb acht = 7:30 (half TO eight). Es ist Viertel nach sieben = 7:15.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Daily routine",
+            "detail_en": "Ich stehe auf, frühstücke, fahre zur Arbeit, arbeite, komme nach Hause, koche und schlafe.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Weather",
+            "detail_en": "Es ist sonnig, bewölkt, windig, kalt, warm. Es regnet. Es schneit.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Es ist halb acht.",
+            "en": "It is 7:30.",
+            "ur": "ساڑھے سات بجے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich stehe um sechs Uhr auf.",
+            "en": "I get up at six o'clock.",
+            "ur": "میں چھ بجے اٹھتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Am Nachmittag regnet es oft.",
+            "en": "In the afternoon it often rains.",
+            "ur": "دوپہر کے بعد اکثر بارش ہوتی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Heute ist es sehr warm.",
+            "en": "Today it is very warm.",
+            "ur": "آج بہت گرمی ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Es ist halb sieben means 6:30.",
+            "right": "Es ist halb sieben = 6:30.",
+            "why_en": "German 'halb' points to the next hour: half way TO seven.",
+            "why_ur": "جرمن میں 'halb sieben' کا مطلب ساڑھے چھ ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What time is 'halb neun'?",
+            "answer": "8:30",
+            "explanation": "halb + next hour = half way to nine."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Es ___ heute. (rain)",
+            "answer": "regnet",
+            "explanation": "Weather verb: es regnet."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say: I get up at 6:30.",
+            "answer": "Ich stehe um halb sieben auf.",
+            "explanation": "halb sieben = 6:30."
+          }
+        ],
+        "summary_en": "Tell the time, describe your day and talk about the weather.",
+        "summary_ur": "خلاصہ: وقت، روزمرہ اور موسم۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

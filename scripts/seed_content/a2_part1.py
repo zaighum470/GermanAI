@@ -1,0 +1,565 @@
+"""A2 modules 1-4."""
+
+from __future__ import annotations
+
+from seed_content.base import lesson, module
+
+A2_PART1_MODULES = [
+    module(
+        "A2",
+        1,
+        "Grammar Development",
+        "The dative case, two-way prepositions and reflexive verbs.",
+        "Dative, case contrast, two-way prepositions, reflexives",
+        [
+            lesson(
+                "a2-m1-dative",
+                "The dative case",
+                "grammar",
+                "Use the dative for indirect objects and after common dative verbs and prepositions.",
+                "داتیو کیس اور اس کا استعمال",
+                [
+                    "Form the dative articles.",
+                    "Use dative pronouns.",
+                    "Recognise verbs and prepositions that take the dative.",
+                ],
+                "The dative marks the receiver of something: 'Ich gebe dem Mann das Buch'. Masculine and neuter articles change to dem/einem, feminine stays der/einer, plural becomes den + -n on the noun.",
+                "subject + verb + dative person + accusative thing",
+                [
+                    ("Articles", "der → dem, das → dem, die → der, die (pl) → den + noun -n. ein → einem, eine → einer, keine → keinen + noun -n."),
+                    ("Pronouns", "mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen."),
+                    ("Dative verbs", "helfen, danken, gefallen, gehören, passen, schmecken, antworten, folgen."),
+                    ("Dative prepositions", "aus, bei, mit, nach, seit, von, zu, gegenüber."),
+                ],
+                [
+                    ("Ich helfe meinem Bruder.", "I help my brother.", "میں اپنے بھائی کی مدد کرتا ہوں۔"),
+                    ("Das Buch gehört der Lehrerin.", "The book belongs to the teacher.", "کتاب ٹیچر کی ہے۔"),
+                    ("Wir fahren mit dem Bus.", "We travel by bus.", "ہم بس سے سفر کرتے ہیں۔"),
+                    ("Kannst du mir bitte helfen?", "Can you please help me?", "کیا آپ میری مدد کر سکتے ہیں؟"),
+                ],
+                [
+                    ("Ich helfe mein Bruder.", "Ich helfe meinem Bruder.", "helfen takes the dative; mein becomes meinem.", "helfen کے بعد داتیو آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich danke ___ Frau. (die)", "der", "Feminine dative = der."),
+                    ("fill_blank", "Wir fahren mit ___ Zug. (der)", "dem", "mit + dative; der → dem."),
+                    ("short_answer", "Rewrite in the dative: Ich helfe mein Vater.", "Ich helfe meinem Vater.", "Vater is masculine dative."),
+                ],
+            ),
+            lesson(
+                "a2-m1-acc-dative",
+                "Accusative vs dative",
+                "grammar",
+                "Choose the right case for direct and indirect objects.",
+                "اکیوزیٹیو اور داتیو میں فرق",
+                [
+                    "Identify the direct and indirect object.",
+                    "Use dative for the receiver and accusative for the thing.",
+                    "Apply the pattern to common verbs.",
+                ],
+                "Many verbs take two objects: a person (dative) and a thing (accusative). Word order is usually dative person before accusative thing, but a pronoun comes first.",
+                "verb + dative person + accusative thing",
+                [
+                    ("Two-object verbs", "geben, schenken, zeigen, bringen, schicken, erklären, empfehlen."),
+                    ("Pronoun order", "Ich gebe es ihm (accusative pronoun before dative pronoun)."),
+                    ("Only one object", "Some verbs take only dative (helfen) or only accusative (sehen)."),
+                ],
+                [
+                    ("Ich gebe dem Kind einen Apfel.", "I give the child an apple.", "میں بچے کو سیب دیتا ہوں۔"),
+                    ("Sie zeigt mir die Fotos.", "She shows me the photos.", "وہ مجھے تصویریں دکھاتی ہے۔"),
+                    ("Wir schenken ihr ein Buch.", "We give her a book.", "ہم اسے ایک کتاب تحفے میں دیتے ہیں۔"),
+                ],
+                [
+                    ("Ich gebe das Kind einen Apfel.", "Ich gebe dem Kind einen Apfel.", "The child receives the apple, so it is dative.", "بچہ وصول کرنے والا ہے، اس لیے داتیو۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich zeige ___ Mann das Foto. (der)", "dem", "The man receives the photo → dative."),
+                    ("fill_blank", "Sie bringt ___ Kind ein Geschenk. (das)", "dem", "Neuter dative = dem."),
+                    ("short_answer", "Rewrite with a pronoun: Ich gebe dem Mann das Buch.", "Ich gebe es ihm.", "Accusative pronoun es before dative ihm."),
+                ],
+            ),
+            lesson(
+                "a2-m1-two-way",
+                "Two-way prepositions",
+                "grammar",
+                "Choose accusative for movement and dative for position with the nine two-way prepositions.",
+                "دو کیس والے حروفِ جار",
+                [
+                    "Name the two-way prepositions.",
+                    "Use accusative after 'wohin' (movement).",
+                    "Use dative after 'wo' (position).",
+                ],
+                "The prepositions an, auf, hinter, in, neben, über, unter, vor and zwischen take the accusative when there is movement towards a destination, and the dative when something is already in a position.",
+                "wohin? → accusative · wo? → dative",
+                [
+                    ("Movement", "Ich gehe in die Küche. Ich lege das Buch auf den Tisch."),
+                    ("Position", "Ich bin in der Küche. Das Buch liegt auf dem Tisch."),
+                    ("Contractions", "in + dem = im, in + das = ins, an + dem = am, an + das = ans."),
+                ],
+                [
+                    ("Ich gehe ins Kino.", "I am going to the cinema.", "میں سنیما جا رہا ہوں۔"),
+                    ("Ich bin im Kino.", "I am at the cinema.", "میں سنیما میں ہوں۔"),
+                    ("Die Katze schläft unter dem Tisch.", "The cat is sleeping under the table.", "بلی میز کے نیچے سو رہی ہے۔"),
+                    ("Stell die Flasche auf den Tisch.", "Put the bottle on the table.", "بوتل میز پر رکھیں۔"),
+                ],
+                [
+                    ("Ich bin in die Küche.", "Ich bin in der Küche.", "Position uses the dative.", "جگہ بتانے کے لیے داتیو آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich gehe ___ Schule. (die)", "in die", "Movement → accusative."),
+                    ("fill_blank", "Das Buch liegt auf ___ Tisch. (der)", "dem", "Position → dative."),
+                    ("short_answer", "Translate: I am going to the station.", "Ich gehe zum Bahnhof.", "zu + dative contracts to zum."),
+                ],
+            ),
+            lesson(
+                "a2-m1-reflexive",
+                "Reflexive verbs",
+                "grammar",
+                "Talk about routines, feelings and relationships with reflexive verbs.",
+                "ریفلکسیو فعل",
+                [
+                    "Use reflexive pronouns in the accusative and dative.",
+                    "Conjugate common reflexive verbs.",
+                    "Place the reflexive pronoun correctly.",
+                ],
+                "Reflexive verbs refer back to the subject: 'Ich freue mich'. The reflexive pronoun is mich, dich, sich, uns, euch, sich. Some verbs use a dative reflexive pronoun when there is another object.",
+                "subject + verb + reflexive pronoun",
+                [
+                    ("Accusative reflexive", "sich freuen, sich waschen, sich anziehen, sich interessieren für, sich erinnern an."),
+                    ("Dative reflexive", "sich die Zähne putzen, sich die Haare waschen, sich etwas wünschen."),
+                    ("Word order", "In a main clause the pronoun follows the verb: Ich freue mich. With a modal: Ich muss mich beeilen."),
+                ],
+                [
+                    ("Ich freue mich auf das Wochenende.", "I am looking forward to the weekend.", "میں ہفتے کے آخر کا منتظر ہوں۔"),
+                    ("Er interessiert sich für Musik.", "He is interested in music.", "وہ موسیقی میں دلچسپی رکھتا ہے۔"),
+                    ("Wir treffen uns um acht Uhr.", "We meet at eight o'clock.", "ہم آٹھ بجے ملتے ہیں۔"),
+                    ("Ich putze mir die Zähne.", "I brush my teeth.", "میں اپنے دانت صاف کرتا ہوں۔"),
+                ],
+                [
+                    ("Ich freue auf das Wochenende.", "Ich freue mich auf das Wochenende.", "The reflexive pronoun is required.", "ریفلکسیو ضمیر لازمی ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Wir treffen ___ morgen.", "uns", "wir → uns."),
+                    ("fill_blank", "Er interessiert ___ für Sport.", "sich", "er → sich."),
+                    ("short_answer", "Translate: I am looking forward to the holiday.", "Ich freue mich auf den Urlaub.", "sich freuen auf + accusative."),
+                ],
+            ),
+        ],
+    ),
+    module(
+        "A2",
+        2,
+        "Verb Tenses",
+        "Perfekt, Präteritum and the future — talking about past and future.",
+        "Perfekt, Präteritum, future",
+        [
+            lesson(
+                "a2-m2-perfekt-haben",
+                "Perfekt with haben",
+                "grammar",
+                "Talk about completed actions using haben + past participle.",
+                "haben کے ساتھ ماضی قریب",
+                [
+                    "Form regular past participles.",
+                    "Use haben with most verbs.",
+                    "Place the participle at the end.",
+                ],
+                "The Perfekt is the normal spoken past. Most verbs use haben + participle: 'Ich habe gearbeitet'. Regular participles start with ge- and end in -t.",
+                "haben + … + ge-…-t",
+                [
+                    ("Regular participles", "machen → gemacht, lernen → gelernt, arbeiten → gearbeitet, kaufen → gekauft."),
+                    ("Irregular participles", "sehen → gesehen, essen → gegessen, trinken → getrunken, schreiben → geschrieben."),
+                    ("Word order", "The participle goes to the end: Ich habe gestern einen Film gesehen."),
+                ],
+                [
+                    ("Ich habe gestern gearbeitet.", "I worked yesterday.", "میں نے کل کام کیا۔"),
+                    ("Wir haben einen Film gesehen.", "We watched a film.", "ہم نے ایک فلم دیکھی۔"),
+                    ("Hast du schon gegessen?", "Have you already eaten?", "کیا تم کھانا کھا چکے ہو؟"),
+                ],
+                [
+                    ("Ich habe gestern gearbeitet nicht.", "Ich habe gestern nicht gearbeitet.", "nicht comes before the participle.", "نفی کرنے والا لفظ participle سے پہلے آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "What is the participle of 'kaufen'?", "gekauft", "Regular: ge- + kauf + -t."),
+                    ("fill_blank", "Ich habe Deutsch ___. (lernen)", "gelernt", "Regular participle."),
+                    ("short_answer", "Translate: I have eaten.", "Ich habe gegessen.", "essen → gegessen."),
+                ],
+            ),
+            lesson(
+                "a2-m2-perfekt-sein",
+                "Perfekt with sein and participles",
+                "grammar",
+                "Use sein with movement and change-of-state verbs, and master irregular participles.",
+                "sein کے ساتھ ماضی اور غیر باقاعدہ اسمِ مفعول",
+                [
+                    "Choose haben or sein correctly.",
+                    "Recognise movement and change-of-state verbs.",
+                    "Use common irregular participles.",
+                ],
+                "Use sein with verbs of movement from A to B (gehen, fahren, fliegen, kommen) and change of state (aufstehen, einschlafen, werden, bleiben). Most other verbs use haben.",
+                "sein + … + participle",
+                [
+                    ("sein verbs", "gehen → ist gegangen, fahren → ist gefahren, kommen → ist gekommen, bleiben → ist geblieben, werden → ist geworden."),
+                    ("Irregular participles", "gehen → gegangen, fahren → gefahren, trinken → getrunken, sprechen → gesprochen, nehmen → genommen."),
+                    ("No ge-", "Verbs with inseparable prefixes keep no ge-: besuchen → besucht, verstehen → verstanden."),
+                ],
+                [
+                    ("Ich bin nach Berlin gefahren.", "I travelled to Berlin.", "میں برلن گیا۔"),
+                    ("Sie ist um sieben Uhr aufgestanden.", "She got up at seven.", "وہ سات بجے اٹھی۔"),
+                    ("Wir sind zu Hause geblieben.", "We stayed at home.", "ہم گھر پر رہے۔"),
+                    ("Er hat mir geholfen.", "He helped me.", "اس نے میری مدد کی۔"),
+                ],
+                [
+                    ("Ich habe nach Berlin gefahren.", "Ich bin nach Berlin gefahren.", "Movement from A to B takes sein.", "ایک جگہ سے دوسری جگہ جانے پر sein آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Wir ___ gestern ins Kino gegangen.", "sind", "gehen is a movement verb → sein."),
+                    ("fill_blank", "Ich bin zu Hause ___. (bleiben)", "geblieben", "bleiben → geblieben."),
+                    ("short_answer", "Translate: She has spoken German.", "Sie hat Deutsch gesprochen.", "sprechen takes haben."),
+                ],
+            ),
+            lesson(
+                "a2-m2-praeteritum",
+                "Präteritum: written past",
+                "grammar",
+                "Use the simple past of sein, haben and modal verbs, and recognise narrative past forms.",
+                "ماضی سادہ (Präteritum)",
+                [
+                    "Conjugate sein and haben in the Präteritum.",
+                    "Use modal verbs in the Präteritum.",
+                    "Recognise regular -te forms in stories.",
+                ],
+                "The Präteritum is common in writing and with sein, haben and modal verbs even in speech: 'Ich war müde', 'Ich hatte keine Zeit', 'Ich musste arbeiten'.",
+                "verb stem + -te / irregular forms",
+                [
+                    ("sein / haben", "ich war, du warst, er war, wir waren, ihr wart, sie waren. ich hatte, du hattest, er hatte, wir hatten."),
+                    ("Modals", "können → konnte, müssen → musste, wollen → wollte, dürfen → durfte, sollen → sollte, mögen → mochte."),
+                    ("Regular", "machen → machte, lernen → lernte, wohnen → wohnte."),
+                ],
+                [
+                    ("Ich war gestern müde.", "I was tired yesterday.", "میں کل تھکا ہوا تھا۔"),
+                    ("Wir hatten keine Zeit.", "We had no time.", "ہمارے پاس وقت نہیں تھا۔"),
+                    ("Sie musste früh aufstehen.", "She had to get up early.", "اسے جلدی اٹھنا پڑا۔"),
+                    ("Er wohnte damals in München.", "He lived in Munich at that time.", "وہ اس وقت میونخ میں رہتا تھا۔"),
+                ],
+                [
+                    ("Ich habe gestern müde gewesen.", "Ich war gestern müde.", "sein is normally used in the Präteritum, not the Perfekt.", "sein عام طور پر Präteritum میں استعمال ہوتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich ___ keine Zeit. (haben, Präteritum)", "hatte", "haben → hatte."),
+                    ("fill_blank", "Er ___ nach Hause gehen. (müssen, Präteritum)", "musste", "müssen → musste."),
+                    ("short_answer", "Translate in the Präteritum: We were in Berlin.", "Wir waren in Berlin.", "sein → waren."),
+                ],
+            ),
+            lesson(
+                "a2-m2-future",
+                "Talking about the future",
+                "grammar",
+                "Express plans and predictions with werden + infinitive and the present tense.",
+                "مستقبل کا اظہار",
+                [
+                    "Use werden + infinitive for plans and predictions.",
+                    "Use the present tense with a future time word.",
+                    "Distinguish intention from prediction.",
+                ],
+                "German often uses the present tense plus a time word for the future: 'Morgen fahre ich nach Berlin'. Use 'werden + infinitive' for predictions, promises and formal plans.",
+                "werden + … + infinitive",
+                [
+                    ("werden forms", "ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden."),
+                    ("Present + time", "Nächste Woche beginne ich den Kurs. (very common)"),
+                    ("Predictions", "Es wird morgen regnen. Das wird teuer."),
+                ],
+                [
+                    ("Ich werde nächstes Jahr Deutsch lernen.", "I will learn German next year.", "میں اگلے سال جرمن سیکھوں گا۔"),
+                    ("Morgen fahre ich nach Hamburg.", "Tomorrow I am going to Hamburg.", "کل میں ہیمبرگ جا رہا ہوں۔"),
+                    ("Es wird wahrscheinlich regnen.", "It will probably rain.", "غالباً بارش ہوگی۔"),
+                ],
+                [
+                    ("Ich werde nach Hamburg fahren morgen.", "Ich werde morgen nach Hamburg fahren.", "The time word goes before the infinitive at the end.", "وقت کا لفظ آخر میں آنے والے فعل سے پہلے آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Wir ___ dich besuchen.", "werden", "wir werden."),
+                    ("fill_blank", "Es ___ morgen kalt. (werden)", "wird", "er/sie/es wird."),
+                    ("short_answer", "Say: Next week I will start the course.", "Nächste Woche beginne ich den Kurs.", "Present + future time word is natural."),
+                ],
+            ),
+        ],
+    ),
+    module(
+        "A2",
+        3,
+        "Sentence Structures",
+        "Subordinate clauses, connectors and complex sentences.",
+        "Subordinate clauses, connectors, relative clauses",
+        [
+            lesson(
+                "a2-m3-subordinate",
+                "Subordinate clauses with weil, dass and wenn",
+                "grammar",
+                "Give reasons, report thoughts and describe conditions with verb-final clauses.",
+                "بنیادی جملے کے ساتھ ذیلی جملے",
+                [
+                    "Put the conjugated verb at the end of a subordinate clause.",
+                    "Use weil, dass and wenn correctly.",
+                    "Combine main and subordinate clauses.",
+                ],
+                "After weil (because), dass (that) and wenn (when/if), the conjugated verb moves to the end: 'Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.'",
+                "main clause + conjunction + … + verb",
+                [
+                    ("weil", "Answers 'warum?': Ich bleibe zu Hause, weil ich krank bin."),
+                    ("dass", "Reports thoughts and facts: Ich glaube, dass er Recht hat."),
+                    ("wenn", "Condition or repeated time: Wenn es regnet, bleibe ich zu Hause."),
+                ],
+                [
+                    ("Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.", "I learn German because I want to work in Germany.", "میں جرمن سیکھتا ہوں کیونکہ میں جرمنی میں کام کرنا چاہتا ہوں۔"),
+                    ("Ich glaube, dass du Recht hast.", "I think that you are right.", "مجھے لگتا ہے کہ تم ٹھیک ہو۔"),
+                    ("Wenn ich Zeit habe, gehe ich schwimmen.", "If I have time, I go swimming.", "اگر وقت ہو تو میں تیراکی کرنے جاتا ہوں۔"),
+                ],
+                [
+                    ("Ich lerne Deutsch, weil ich möchte in Deutschland arbeiten.", "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.", "The conjugated verb goes to the end after weil.", "weil کے بعد فعل آخر میں آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich bleibe zu Hause, weil ich krank ___.", "bin", "verb final after weil."),
+                    ("fill_blank", "Ich glaube, ___ das richtig ist.", "dass", "dass introduces a reported clause."),
+                    ("short_answer", "Combine: Ich habe keine Zeit. Ich komme nicht. (weil)", "Ich komme nicht, weil ich keine Zeit habe.", "Verb final."),
+                ],
+            ),
+            lesson(
+                "a2-m3-connectors",
+                "Connectors: deshalb, trotzdem, außerdem",
+                "grammar",
+                "Link ideas and show contrast or addition without losing verb-second order.",
+                "جملوں کو جوڑنے والے الفاظ",
+                [
+                    "Use deshalb, trotzdem and außerdem in position one.",
+                    "Keep the verb in second position after them.",
+                    "Choose the right logical connection.",
+                ],
+                "Conjunctions like deshalb (therefore), trotzdem (nevertheless) and außerdem (besides) take position one, so the verb comes immediately after them and the subject follows: 'Ich war krank, deshalb bin ich zu Hause geblieben.'",
+                "connector + verb + subject + …",
+                [
+                    ("deshalb / darum", "Shows a result: Ich habe gelernt, deshalb habe ich bestanden."),
+                    ("trotzdem", "Shows contrast: Es regnet, trotzdem gehen wir spazieren."),
+                    ("außerdem", "Adds a point: Ich spreche Englisch, außerdem lerne ich Deutsch."),
+                ],
+                [
+                    ("Es regnet, trotzdem gehen wir spazieren.", "It is raining; nevertheless we are going for a walk.", "بارش ہو رہی ہے، پھر بھی ہم سیر پر جا رہے ہیں۔"),
+                    ("Ich war krank, deshalb bin ich zu Hause geblieben.", "I was ill, so I stayed at home.", "میں بیمار تھا، اسی لیے گھر رہا۔"),
+                    ("Sie arbeitet viel, außerdem hat sie zwei Kinder.", "She works a lot; besides, she has two children.", "وہ بہت کام کرتی ہے، اس کے علاوہ اس کے دو بچے ہیں۔"),
+                ],
+                [
+                    ("Es regnet, trotzdem wir gehen spazieren.", "Es regnet, trotzdem gehen wir spazieren.", "After trotzdem the verb comes second.", "trotzdem کے بعد فعل دوسری جگہ آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Which connector shows a result?", "deshalb", "deshalb = therefore."),
+                    ("fill_blank", "Ich habe kein Geld, ___ bleibe ich zu Hause.", "deshalb", "Result → deshalb."),
+                    ("short_answer", "Rewrite: Ich bin müde. Ich arbeite weiter. (trotzdem)", "Ich bin müde, trotzdem arbeite ich weiter.", "Verb second after trotzdem."),
+                ],
+            ),
+            lesson(
+                "a2-m3-relative",
+                "Introduction to relative clauses",
+                "grammar",
+                "Give extra information about a person or thing with der, die, das.",
+                "رشتہ دار جملے (relative clauses)",
+                [
+                    "Use der, die, das as relative pronouns.",
+                    "Match the pronoun to the noun it describes.",
+                    "Put the verb at the end of the clause.",
+                ],
+                "A relative clause describes a noun and is introduced by a relative pronoun that matches the noun's gender and number. The verb goes to the end: 'Der Mann, der dort steht, ist mein Lehrer.'",
+                "noun + , + relative pronoun + … + verb",
+                [
+                    ("Pronouns", "der (m), die (f), das (n), die (pl). Their case depends on their role in the relative clause."),
+                    ("Punctuation", "A comma separates the relative clause from the main clause."),
+                    ("Position", "Relative clause directly follows the noun it describes."),
+                ],
+                [
+                    ("Der Mann, der dort steht, ist mein Lehrer.", "The man who is standing there is my teacher.", "جو آدمی وہاں کھڑا ہے وہ میرا ٹیچر ہے۔"),
+                    ("Das Buch, das ich lese, ist interessant.", "The book that I am reading is interesting.", "جو کتاب میں پڑھ رہا ہوں وہ دلچسپ ہے۔"),
+                    ("Die Frau, die hier arbeitet, heißt Anna.", "The woman who works here is called Anna.", "جو عورت یہاں کام کرتی ہے اس کا نام انا ہے۔"),
+                ],
+                [
+                    ("Der Mann, der steht dort, ist mein Lehrer.", "Der Mann, der dort steht, ist mein Lehrer.", "The verb goes to the end of the relative clause.", "رشتہ دار جملے میں فعل آخر میں آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Das Buch, ___ ich lese, ist gut.", "das", "Buch is neuter → das."),
+                    ("fill_blank", "Die Frau, ___ dort wohnt, ist Ärztin.", "die", "Frau is feminine → die."),
+                    ("short_answer", "Combine: Der Film ist lustig. Ich sehe den Film.", "Der Film, den ich sehe, ist lustig.", "Accusative masculine pronoun: den."),
+                ],
+            ),
+            lesson(
+                "a2-m3-zu",
+                "Infinitive with zu",
+                "grammar",
+                "Express intentions, hopes and duties with zu + infinitive.",
+                "zu کے ساتھ مصدر",
+                [
+                    "Use zu + infinitive after expressions like 'Ich habe Lust …'.",
+                    "Place zu correctly with separable verbs.",
+                    "Use um … zu for purpose.",
+                ],
+                "Many expressions are followed by zu + infinitive: 'Ich habe Lust, ins Kino zu gehen'. With separable verbs, zu goes between the prefix and the verb: 'Ich versuche, früher aufzustehen'.",
+                "expression + , + … zu + infinitive",
+                [
+                    ("Common triggers", "Ich habe Lust, Ich habe keine Zeit, Ich versuche, Es ist wichtig, Ich hoffe."),
+                    ("Separable verbs", "aufstehen → aufzustehen, einkaufen → einzukaufen, anrufen → anzurufen."),
+                    ("Purpose", "um … zu = in order to: Ich lerne Deutsch, um in Deutschland zu arbeiten."),
+                ],
+                [
+                    ("Ich habe Lust, ins Kino zu gehen.", "I feel like going to the cinema.", "میں سنیما جانا چاہتا ہوں۔"),
+                    ("Es ist wichtig, jeden Tag zu üben.", "It is important to practise every day.", "ہر روز مشق کرنا ضروری ہے۔"),
+                    ("Ich versuche, früher aufzustehen.", "I am trying to get up earlier.", "میں جلدی اٹھنے کی کوشش کر رہا ہوں۔"),
+                    ("Ich lerne Deutsch, um in Deutschland zu arbeiten.", "I am learning German in order to work in Germany.", "میں جرمنی میں کام کرنے کے لیے جرمن سیکھ رہا ہوں۔"),
+                ],
+                [
+                    ("Ich versuche aufzustehen früher.", "Ich versuche, früher aufzustehen.", "zu stays with the infinitive at the end.", "zu مصدر کے ساتھ آخر میں آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich habe Lust, schwimmen ___.", "zu gehen", "Lust haben + zu + infinitive."),
+                    ("fill_blank", "Ich versuche, früher ___. (aufstehen)", "aufzustehen", "Separable: auf + zu + stehen."),
+                    ("short_answer", "Translate: It is important to learn vocabulary.", "Es ist wichtig, Vokabeln zu lernen.", "Es ist wichtig + zu + infinitive."),
+                ],
+            ),
+        ],
+    ),
+    module(
+        "A2",
+        4,
+        "Advanced Everyday Grammar",
+        "Comparatives, adjective endings, the imperative and prepositions.",
+        "Comparison, adjectives, imperative, prepositions",
+        [
+            lesson(
+                "a2-m4-comparison",
+                "Comparative and superlative",
+                "grammar",
+                "Compare people and things and express the highest degree.",
+                "تقابلی اور اعلیٰ درجہ",
+                [
+                    "Form comparatives with -er and superlatives with am -sten.",
+                    "Use als and wie correctly.",
+                    "Recognise irregular forms.",
+                ],
+                "Add -er for the comparative and 'am …-sten' for the superlative: schnell → schneller → am schnellsten. Use 'als' after a comparative and 'wie' for equality.",
+                "adjective + -er + als · am + adjective + -sten",
+                [
+                    ("Regular", "billig → billiger → am billigsten, schön → schöner → am schönsten."),
+                    ("Irregular", "gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten."),
+                    ("als vs wie", "Berlin ist größer als Bonn. Bonn ist nicht so groß wie Berlin."),
+                ],
+                [
+                    ("Der Zug ist schneller als der Bus.", "The train is faster than the bus.", "ٹرین بس سے تیز ہے۔"),
+                    ("Das ist das beste Restaurant in der Stadt.", "That is the best restaurant in the city.", "یہ شہر کا بہترین ریستوران ہے۔"),
+                    ("Ich trinke lieber Tee als Kaffee.", "I prefer tea to coffee.", "مجھے کافی سے زیادہ چائے پسند ہے۔"),
+                ],
+                [
+                    ("Berlin ist größer wie Bonn.", "Berlin ist größer als Bonn.", "Use als after a comparative.", "تقابلی درجے کے بعد als آتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "What is the comparative of 'gut'?", "besser", "Irregular: gut → besser."),
+                    ("fill_blank", "Mein Bruder ist ___ als ich. (alt)", "älter", "alt → älter."),
+                    ("short_answer", "Translate: This book is as interesting as that one.", "Dieses Buch ist so interessant wie das.", "Equality: so … wie."),
+                ],
+            ),
+            lesson(
+                "a2-m4-adjectives",
+                "Adjective endings",
+                "grammar",
+                "Put the right ending on adjectives before a noun.",
+                "اسم سے پہلے صفت کی گردان",
+                [
+                    "Use -e and -en in the most common patterns.",
+                    "Understand the role of the article.",
+                    "Apply endings in the nominative and accusative.",
+                ],
+                "An adjective before a noun needs an ending. With der/die/das: nominative -e for all genders, accusative masculine -en, others -e. With ein/eine: masculine/neuter nominative -er/-es, feminine -e.",
+                "article + adjective + ending + noun",
+                [
+                    ("With definite article", "der gute Wein, die gute Suppe, das gute Brot; den guten Wein, die gute Suppe, das gute Brot."),
+                    ("With ein", "ein guter Wein, eine gute Suppe, ein gutes Brot; einen guten Wein."),
+                    ("Plural", "die guten Weine; gute Weine (without article)."),
+                ],
+                [
+                    ("Das ist ein guter Plan.", "That is a good plan.", "یہ ایک اچھا منصوبہ ہے۔"),
+                    ("Ich trinke den kalten Kaffee.", "I am drinking the cold coffee.", "میں ٹھنڈی کافی پی رہا ہوں۔"),
+                    ("Wir haben eine kleine Wohnung.", "We have a small flat.", "ہمارے پاس ایک چھوٹا اپارٹمنٹ ہے۔"),
+                ],
+                [
+                    ("Das ist ein gute Plan.", "Das ist ein guter Plan.", "Masculine nominative after ein takes -er.", "ein کے بعد مذکر میں -er لگتا ہے۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Ich habe ein ___ Auto. (neu)", "neues", "Neuter nominative after ein → -es."),
+                    ("fill_blank", "Der ___ Film war toll. (neu)", "neue", "Definite masculine nominative → -e."),
+                    ("short_answer", "Complete: Ich sehe den ___ Mann. (alt)", "alten", "Accusative masculine definite → -en."),
+                ],
+            ),
+            lesson(
+                "a2-m4-imperative",
+                "The imperative",
+                "grammar",
+                "Give instructions, advice and requests in the du, ihr and Sie forms.",
+                "حکم یا درخواست کا صیغہ",
+                [
+                    "Form the du, ihr and Sie imperative.",
+                    "Use the right tone in different situations.",
+                    "Add bitte or mal to soften requests.",
+                ],
+                "The imperative changes with the person you address. For du, drop the -st ending: 'Komm!' For Sie, use the infinitive + Sie: 'Kommen Sie!'. Add bitte to be polite.",
+                "verb stem (+ e) · verb + ihr · verb + Sie",
+                [
+                    ("du", "Komm her! Warte mal! Öffne die Tür! (verbs in -t/-d add -e)"),
+                    ("ihr", "Kommt her! Wartet mal! Öffnet die Tür!"),
+                    ("Sie", "Kommen Sie her! Warten Sie mal! Öffnen Sie die Tür!"),
+                    ("Separable", "Steh auf! / Steht auf! / Stehen Sie auf!"),
+                ],
+                [
+                    ("Komm bitte herein!", "Please come in! (du)", "براہِ کرم اندر آئیں!"),
+                    ("Warten Sie bitte einen Moment.", "Please wait a moment. (formal)", "براہِ کرم ایک لمحہ انتظار کریں۔"),
+                    ("Macht bitte die Bücher auf.", "Please open your books. (ihr)", "براہِ کرم کتابیں کھولیں۔"),
+                ],
+                [
+                    ("Kommen du hier!", "Komm hier!", "du imperative drops the ending and the pronoun.", "du کے ساتھ ضمیر نہیں آتی۔"),
+                ],
+                [
+                    ("multiple_choice", "Formal imperative of 'warten':", "Warten Sie", "Sie imperative = infinitive + Sie."),
+                    ("fill_blank", "___ bitte langsam! (sprechen, du)", "Sprich", "sprechen → sprich (vowel change)."),
+                    ("short_answer", "Say: Open the window, please. (du)", "Öffne bitte das Fenster.", "du imperative."),
+                ],
+            ),
+            lesson(
+                "a2-m4-prepositions",
+                "Prepositions and cases",
+                "grammar",
+                "Choose the right preposition and case for time and place.",
+                "حروفِ جار اور کیس",
+                [
+                    "Group prepositions by case.",
+                    "Use time prepositions correctly.",
+                    "Avoid common case mistakes.",
+                ],
+                "Prepositions control the case: mit, nach, bei, seit, von, zu, aus take dative; durch, für, gegen, ohne, um take accusative. Two-way prepositions depend on movement or position.",
+                "preposition + correct case",
+                [
+                    ("Dative", "mit dem Auto, nach dem Essen, seit einem Jahr, zu Hause, aus der Schweiz."),
+                    ("Accusative", "für den Kurs, durch den Park, ohne mich, gegen die Wand, um die Ecke."),
+                    ("Time", "am Montag, im Januar, um sieben Uhr, seit 2020, vor dem Essen, nach der Arbeit."),
+                ],
+                [
+                    ("Ich fahre mit dem Fahrrad.", "I go by bicycle.", "میں سائیکل سے جاتا ہوں۔"),
+                    ("Das Geschenk ist für meinen Bruder.", "The present is for my brother.", "تحفہ میرے بھائی کے لیے ہے۔"),
+                    ("Seit einem Jahr lerne ich Deutsch.", "I have been learning German for a year.", "میں ایک سال سے جرمن سیکھ رہا ہوں۔"),
+                    ("Wir treffen uns um sieben Uhr.", "We meet at seven o'clock.", "ہم سات بجے ملتے ہیں۔"),
+                ],
+                [
+                    ("Ich fahre mit der Fahrrad.", "Ich fahre mit dem Fahrrad.", "Fahrrad is neuter; mit takes the dative → dem.", "Fahrrad نپنس ہے، داتیو میں dem۔"),
+                ],
+                [
+                    ("multiple_choice", "Complete: Das ist für ___ Frau. (die)", "die", "für + accusative; feminine stays die."),
+                    ("fill_blank", "Ich wohne seit ___ Jahr in Berlin. (ein)", "einem", "seit + dative; neuter → einem."),
+                    ("short_answer", "Translate: without me", "ohne mich", "ohne + accusative."),
+                ],
+            ),
+        ],
+    ),
+]

@@ -1,0 +1,572 @@
+/* GermanAI — global theme
+   Loaded once per rerun via backend/ui/theme.py. */
+
+:root {
+  --ga-ink: #10243a;
+  --ga-ink-soft: #35506b;
+  --ga-muted: #5b7186;
+  --ga-surface: #ffffff;
+  --ga-canvas: #f4f7fb;
+  --ga-line: #e0e8f1;
+  --ga-accent: #d7263d;
+  --ga-gold: #f2b134;
+  --ga-success: #1f7a5c;
+  --ga-warning: #b26a00;
+  --ga-radius: 16px;
+  --ga-shadow: 0 14px 38px rgba(16, 36, 58, 0.09);
+}
+
+html, body, .stApp {
+  background: var(--ga-canvas);
+  color: var(--ga-ink);
+}
+
+.stApp {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.block-container {
+  padding-top: 2.2rem;
+  padding-bottom: 3rem;
+  max-width: 1180px;
+}
+
+h1, h2, h3, h4 {
+  color: var(--ga-ink);
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------------- sidebar */
+[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, #0d2236 0%, #123552 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] .stCaption {
+  color: #c3d3e2;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+  padding-top: 1.4rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.6rem;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1b1b1b 0%, #d7263d 52%, #f2b134 100%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+}
+
+.brand strong {
+  display: block;
+  color: #ffffff;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.brand-sub {
+  display: block;
+  color: #9fb6cb;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.phase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.phase {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.83rem;
+  color: #8fa8bf;
+  padding: 0.32rem 0.45rem;
+  border-radius: 8px;
+}
+
+.phase span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 22px;
+  padding: 0 0.3rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #a9c0d5 !important;
+}
+
+.phase.done { color: #eaf3fb; }
+.phase.done span { background: var(--ga-success); color: #fff !important; }
+.phase.next { color: #f4d692; }
+.phase.next span { background: rgba(242, 177, 52, 0.22); color: var(--ga-gold) !important; }
+
+/* ------------------------------------------------------------------- hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: 24px;
+  padding: 2.6rem 2.8rem;
+  margin-bottom: 1.9rem;
+  box-shadow: var(--ga-shadow);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -90px;
+  top: -110px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(242, 177, 52, 0.2), transparent 62%),
+              radial-gradient(circle at 70% 70%, rgba(215, 38, 61, 0.14), transparent 60%);
+}
+
+.hero h1 {
+  font-size: clamp(2.3rem, 4.4vw, 3.4rem);
+  margin: 0.25rem 0 0.5rem;
+  line-height: 1.02;
+}
+
+.hero-accent { color: var(--ga-accent); }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ga-accent);
+  background: rgba(215, 38, 61, 0.08);
+  border-radius: 999px;
+  padding: 0.28rem 0.7rem;
+}
+
+.hero-sub {
+  max-width: 44rem;
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: var(--ga-ink-soft);
+  margin-bottom: 1.1rem;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.pill {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ga-ink-soft);
+  background: #f2f6fb;
+  border: 1px solid var(--ga-line);
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+}
+
+/* ----------------------------------------------------------- status cards */
+.status-card {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: var(--ga-radius);
+  padding: 0.95rem 1.1rem;
+  margin-bottom: 0.6rem;
+  min-height: 76px;
+}
+
+.status-card .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-card.ok .dot {
+  background: var(--ga-success);
+  box-shadow: 0 0 0 4px rgba(31, 122, 92, 0.12);
+}
+
+.status-card.warn .dot {
+  background: var(--ga-warning);
+  box-shadow: 0 0 0 4px rgba(178, 106, 0, 0.12);
+}
+
+.status-card strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--ga-ink);
+}
+
+.status-card span:last-child {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ga-muted);
+  line-height: 1.35;
+}
+
+/* -------------------------------------------------------------- features */
+.feature-card {
+  height: 100%;
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-left: 4px solid var(--ga-gold);
+  border-radius: 14px;
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--ga-ink);
+  margin-bottom: 0.35rem;
+}
+
+.feature-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ga-muted);
+}
+
+.footnote {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: var(--ga-muted);
+}
+
+/* ---------------------------------------------------------------- widgets */
+.stButton > button {
+  border-radius: 10px;
+  font-weight: 600;
+  border: 1px solid var(--ga-line);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.stButton > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(16, 36, 58, 0.12);
+}
+
+.stButton > button[kind="primary"] {
+  background: var(--ga-ink);
+  border-color: var(--ga-ink);
+}
+
+[data-testid="stExpander"] {
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: var(--ga-radius);
+}
+
+div[data-testid="stAlert"] {
+  border-radius: 12px;
+}
+
+/* ------------------------------------------------------------- page header */
+.page-head {
+  margin-bottom: 1.4rem;
+}
+
+.page-head h1 {
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  margin: 0.45rem 0 0.35rem;
+}
+
+.page-sub {
+  max-width: 52rem;
+  color: var(--ga-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------ metric cards */
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  height: 100%;
+  min-height: 104px;
+  padding: 1rem 1.1rem;
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: var(--ga-radius);
+  box-shadow: 0 6px 18px rgba(16, 36, 58, 0.05);
+}
+
+.metric-card.ok { border-top: 3px solid var(--ga-success); }
+.metric-card.warn { border-top: 3px solid var(--ga-warning); }
+
+.metric-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ga-muted);
+}
+
+.metric-value {
+  font-size: 1.75rem;
+  font-weight: 750;
+  line-height: 1.15;
+  color: var(--ga-ink);
+}
+
+.metric-hint {
+  font-size: 0.78rem;
+  color: var(--ga-muted);
+  line-height: 1.35;
+}
+
+/* -------------------------------------------------------------- progress */
+.progress-block {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.2rem 0.7rem;
+  margin: 0.5rem 0 0.9rem;
+}
+
+.progress-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ga-ink-soft);
+}
+
+.progress-value {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ga-ink);
+}
+
+.progress-track {
+  grid-column: 1;
+  height: 9px;
+  border-radius: 999px;
+  background: #e7eef7;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ga-gold), var(--ga-accent));
+  transition: width 0.4s ease;
+}
+
+/* ------------------------------------------------------------------ chips */
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.3rem 0 0.8rem;
+}
+
+.chip {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ga-ink-soft);
+  background: #eef4fb;
+  border: 1px solid var(--ga-line);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  margin-right: 0.25rem;
+}
+
+.chip.ok { color: #145c45; background: #e7f5ef; border-color: #bfe5d6; }
+.chip.warn { color: #8a5300; background: #fdf2dc; border-color: #f2ddb0; }
+.chip.bad { color: #9c1d31; background: #fdecef; border-color: #f5c8d1; }
+
+/* ------------------------------------------------------------ empty/info */
+.empty-state,
+.info-card {
+  background: var(--ga-surface);
+  border: 1px dashed var(--ga-line);
+  border-radius: var(--ga-radius);
+  padding: 1.5rem 1.6rem;
+  margin: 0.6rem 0 1rem;
+  color: var(--ga-muted);
+}
+
+.empty-state {
+  text-align: center;
+}
+
+.empty-icon {
+  display: block;
+  font-size: 1.6rem;
+  margin-bottom: 0.4rem;
+}
+
+.empty-state strong,
+.info-card strong {
+  display: block;
+  color: var(--ga-ink);
+  margin-bottom: 0.3rem;
+}
+
+.empty-state p,
+.info-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------ Urdu */
+.urdu-text {
+  direction: rtl;
+  text-align: right;
+  font-size: 1.02rem;
+  line-height: 2;
+  color: var(--ga-ink-soft);
+  background: #f7fafd;
+  border-right: 3px solid var(--ga-gold);
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  margin: 0.35rem 0 0.7rem;
+}
+
+/* --------------------------------------------------------- mistakes */
+.mistake-card {
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.55rem;
+}
+
+.mistake-card .wrong {
+  display: block;
+  color: var(--ga-accent);
+  font-size: 0.92rem;
+}
+
+.mistake-card .right {
+  display: block;
+  color: var(--ga-success);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.mistake-card p {
+  margin: 0.35rem 0 0;
+  font-size: 0.86rem;
+  color: var(--ga-muted);
+}
+
+/* ---------------------------------------------------------- sidebar bits */
+.sidebar-streak {
+  font-size: 0.8rem;
+  color: #f4d692;
+  background: rgba(242, 177, 52, 0.12);
+  border: 1px solid rgba(242, 177, 52, 0.25);
+  border-radius: 10px;
+  padding: 0.5rem 0.65rem;
+  margin: 0.2rem 0 0.9rem;
+}
+
+.brand-auth {
+  margin-bottom: 1rem;
+}
+
+.hero-auth {
+  margin-bottom: 1.4rem;
+}
+
+/* --------------------------------------------------------------- word card */
+.word-card {
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.6rem;
+  height: 100%;
+}
+
+.word-card .word {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ga-ink);
+}
+
+.word-card .meta {
+  font-size: 0.78rem;
+  color: var(--ga-muted);
+}
+
+.word-card .meaning {
+  font-size: 0.9rem;
+  color: var(--ga-ink-soft);
+  margin-top: 0.35rem;
+}
+
+.review-card {
+  background: var(--ga-surface);
+  border: 1px solid var(--ga-line);
+  border-radius: 18px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: var(--ga-shadow);
+  margin-bottom: 1rem;
+}
+
+.review-card .german {
+  font-size: 2rem;
+  font-weight: 750;
+  color: var(--ga-ink);
+}
+
+/* --------------------------------------------------------------- chat */
+.chat-note {
+  font-size: 0.82rem;
+  color: var(--ga-muted);
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 760px) {
+  .hero { padding: 1.8rem 1.4rem; border-radius: 18px; }
+  .block-container { padding-top: 1.2rem; }
+}

@@ -1,0 +1,395 @@
+{
+  "level_code": "A1",
+  "module_number": 1,
+  "title": "German Fundamentals",
+  "description": "Sounds, greetings, numbers and the first sentences about where you come from.",
+  "focus": "Alphabet, greetings, numbers, countries",
+  "estimated_minutes": 48,
+  "sort_order": 1,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a1-m1-alphabet",
+      "title": "Alphabet and sounds",
+      "lesson_type": "communication",
+      "summary": "Learn the German alphabet and the letter combinations that sound different from English.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Say the German alphabet.",
+          "Pronounce ä, ö, ü and ß.",
+          "Read common letter combinations like ei, ie, ch and sch."
+        ],
+        "explanation": {
+          "en": "German spelling is friendly: once you know the sounds, you can pronounce almost any word. The umlauts change the vowel, and ß is simply a sharp 's'.",
+          "ur": "اس سبق میں آپ جرمن حروف تہجی اور آوازیں سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Letter + sound → word",
+        "rules": [
+          {
+            "title": "Vowels with umlauts",
+            "detail_en": "ä sounds like 'e' in bed, ö like the 'u' in French 'tu', ü like 'ee' with rounded lips.",
+            "detail_ur": ""
+          },
+          {
+            "title": "ei and ie",
+            "detail_en": "'ei' sounds like 'eye' (Wein), 'ie' sounds like 'ee' (sieben).",
+            "detail_ur": ""
+          },
+          {
+            "title": "Special consonants",
+            "detail_en": "w sounds like English 'v', v like 'f', z like 'ts', and ß like a sharp 's'.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Straße",
+            "en": "street",
+            "ur": "سڑک",
+            "kind": "positive"
+          },
+          {
+            "de": "schön",
+            "en": "beautiful / nice",
+            "ur": "خوبصورت",
+            "kind": "positive"
+          },
+          {
+            "de": "Wein",
+            "en": "wine",
+            "ur": "شراب",
+            "kind": "positive"
+          },
+          {
+            "de": "sieben",
+            "en": "seven",
+            "ur": "سات",
+            "kind": "positive"
+          },
+          {
+            "de": "Zug",
+            "en": "train",
+            "ur": "ٹرین",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich heiße Zara.",
+            "right": "In German, 'z' is pronounced 'ts', so 'Zara' starts with a 'ts' sound.",
+            "why_en": "جرمن میں z کا تلفظ 'تس' ہوتا ہے۔",
+            "why_ur": ""
+          },
+          {
+            "wrong": "Die Straße ist lang.",
+            "right": "Use ß for a sharp s; the vowel before it is usually long.",
+            "why_en": "ß تیز 'س' کی آواز دیتا ہے۔",
+            "why_ur": ""
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which word contains the sound 'eye'?",
+            "answer": "Wein",
+            "explanation": "'ei' is pronounced like 'eye'."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Complete: Ich wohne in einer großen ___ (street).",
+            "answer": "Straße",
+            "explanation": "Straße is written with ß after a long vowel."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "How do you pronounce the letter 'z' in German?",
+            "answer": "ts",
+            "explanation": "German z is an affricate, like 'ts' in cats."
+          }
+        ],
+        "summary_en": "Learn the German alphabet and the letter combinations that sound different from English.",
+        "summary_ur": "خلاصہ: جرمن حروف تہجی اور آوازیں۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m1-greetings",
+      "title": "Greetings and farewells",
+      "lesson_type": "communication",
+      "summary": "Greet people formally and informally at the right time of day.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use 'Hallo', 'Guten Morgen', 'Guten Tag' and 'Guten Abend'.",
+          "Choose between du and Sie.",
+          "Say goodbye in formal and informal situations."
+        ],
+        "explanation": {
+          "en": "A greeting depends on the time of day and on how well you know the person. In shops and offices, use the formal form with Sie.",
+          "ur": "اس سبق میں آپ جرمن میں سلام اور الوداع سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Guten + time of day / Hallo + first name",
+        "rules": [
+          {
+            "title": "Formal vs informal",
+            "detail_en": "Use 'Sie' with strangers, officials and older people. Use 'du' with friends, family and children.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Time of day",
+            "detail_en": "Morgen until about 11:00, Tag until about 18:00, Abend after that. 'Gute Nacht' is only for bedtime.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Guten Morgen, Frau Weber.",
+            "en": "Good morning, Ms Weber.",
+            "ur": "صبح بخیر، محترمہ ویبر۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Hallo Ben, wie geht's?",
+            "en": "Hi Ben, how are you? (informal)",
+            "ur": "ہیلو بین، کیسے ہو؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Auf Wiedersehen!",
+            "en": "Goodbye! (formal)",
+            "ur": "خدا حافظ!",
+            "kind": "positive"
+          },
+          {
+            "de": "Tschüss, bis morgen!",
+            "en": "Bye, see you tomorrow! (informal)",
+            "ur": "الوداع، کل ملتے ہیں!",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Gute Nacht, Herr Klein!",
+            "right": "Guten Tag, Herr Klein!",
+            "why_en": "'Gute Nacht' is only used before sleeping, not when leaving an office.",
+            "why_ur": "رات کو سوتے وقت 'Gute Nacht' کہتے ہیں، دن میں نہیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "It is 09:00. Which greeting fits a shop assistant?",
+            "answer": "Guten Morgen",
+            "explanation": "Before about 11:00, use Guten Morgen."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Formal goodbye: Auf ___!",
+            "answer": "Wiedersehen",
+            "explanation": "Auf Wiedersehen is the standard formal goodbye."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Which pronoun do you use with a stranger: du or Sie?",
+            "answer": "Sie",
+            "explanation": "Strangers are addressed formally with Sie."
+          }
+        ],
+        "summary_en": "Greet people formally and informally at the right time of day.",
+        "summary_ur": "خلاصہ: جرمن میں سلام اور الوداع۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m1-numbers",
+      "title": "Numbers and prices",
+      "lesson_type": "vocabulary",
+      "summary": "Count from 0 to 100 and understand prices in a shop.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Count from 0 to 20.",
+          "Build numbers like 21 and 47.",
+          "Ask and understand how much something costs."
+        ],
+        "explanation": {
+          "en": "German numbers above 20 put the small number first: 21 is 'einundzwanzig' (one-and-twenty). Prices use 'Euro' and 'Cent'.",
+          "ur": "اس سبق میں آپ جرمن گنتی اور قیمتیں سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "unit + und + ten",
+        "rules": [
+          {
+            "title": "Teens",
+            "detail_en": "13 to 19 end in -zehn: dreizehn, vierzehn, fünfzehn.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Tens",
+            "detail_en": "20 zwanzig, 30 dreißig, 40 vierzig, 50 fünfzig, 60 sechzig, 70 siebzig, 80 achtzig, 90 neunzig, 100 hundert.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Prices",
+            "detail_en": "Say 'drei Euro fünfzig'. In writing: 3,50 €.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "einundzwanzig",
+            "en": "twenty-one",
+            "ur": "اکیس",
+            "kind": "positive"
+          },
+          {
+            "de": "siebenundvierzig",
+            "en": "forty-seven",
+            "ur": "سینتالیس",
+            "kind": "positive"
+          },
+          {
+            "de": "Was kostet das Brot?",
+            "en": "How much does the bread cost?",
+            "ur": "روٹی کی قیمت کتنی ہے؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Das kostet drei Euro fünfzig.",
+            "en": "That costs three euros fifty.",
+            "ur": "اس کی قیمت ساڑھے تین یورو ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe zwanzigundfünf.",
+            "right": "Ich habe fünfundzwanzig.",
+            "why_en": "Above 20, the unit comes first: fünf + und + zwanzig.",
+            "why_ur": "بیس کے بعد چھوٹا عدد پہلے آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which number is 34?",
+            "answer": "vierunddreißig",
+            "explanation": "34 = vier + und + dreißig."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Write 67 in German: ___",
+            "answer": "siebenundsechzig",
+            "explanation": "7 + und + 60."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "How do you say 12?",
+            "answer": "zwölf",
+            "explanation": "12 is irregular: zwölf."
+          }
+        ],
+        "summary_en": "Count from 0 to 100 and understand prices in a shop.",
+        "summary_ur": "خلاصہ: جرمن گنتی اور قیمتیں۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a1-m1-countries",
+      "title": "Countries, languages and origin",
+      "lesson_type": "communication",
+      "summary": "Say where you come from, where you live and which languages you speak.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Ask 'Woher kommst du?' and answer.",
+          "Say where you live with 'in'.",
+          "Name languages with 'Ich spreche …'."
+        ],
+        "explanation": {
+          "en": "Use 'Ich komme aus …' for your origin and 'Ich wohne in …' for your home. Most country names need no article; a few do, such as die Türkei and die Schweiz.",
+          "ur": "اس سبق میں آپ ملک، زبان اور تعلق سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "Ich komme aus + country · Ich wohne in + city",
+        "rules": [
+          {
+            "title": "Origin",
+            "detail_en": "'aus' is always followed by the dative, but country names usually show no ending.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Languages",
+            "detail_en": "Languages are neuter nouns: Deutsch, Englisch, Urdu. 'Ich spreche Deutsch' needs no article.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Country names with articles",
+            "detail_en": "die Schweiz, die Türkei, die USA, der Iran. Use 'in der Schweiz', 'in der Türkei'.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich komme aus Pakistan.",
+            "en": "I come from Pakistan.",
+            "ur": "میں پاکستان سے ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich wohne in Berlin.",
+            "en": "I live in Berlin.",
+            "ur": "میں برلن میں رہتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sprichst du Englisch?",
+            "en": "Do you speak English?",
+            "ur": "کیا تم انگریزی بولتے ہو؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Meine Freundin kommt aus der Türkei.",
+            "en": "My friend comes from Turkey.",
+            "ur": "میری دوست ترکی سے ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bin aus Pakistan gekommen.",
+            "right": "Ich komme aus Pakistan.",
+            "why_en": "For origin, the simple present is normal; the Perfekt sounds like a one-off trip.",
+            "why_ur": "اپنے ملک کے بارے میں سادہ حال استعمال کریں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which sentence asks about origin?",
+            "answer": "Woher kommst du?",
+            "explanation": "Woher = from where."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich wohne ___ Hamburg.",
+            "answer": "in",
+            "explanation": "Use 'in' with cities."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Say in German: I speak Urdu.",
+            "answer": "Ich spreche Urdu.",
+            "explanation": "Use sprechen + language without an article."
+          }
+        ],
+        "summary_en": "Say where you come from, where you live and which languages you speak.",
+        "summary_ur": "خلاصہ: ملک، زبان اور تعلق۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

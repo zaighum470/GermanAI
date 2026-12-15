@@ -1,0 +1,148 @@
+"""Curated A2 vocabulary (eight categories, ten words each)."""
+
+from __future__ import annotations
+
+from seed_content.base import vocabulary
+
+A2_VOCABULARY = [
+    *vocabulary(
+        "A2",
+        "Work & education",
+        [
+            ("Arbeit", "die", "-en", "noun", "work / job", "کام / نوکری", "Die Arbeit macht mir Spaß.", "I enjoy the work."),
+            ("Beruf", "der", "-e", "noun", "profession", "پیشہ", "Was ist Ihr Beruf?", "What is your profession?"),
+            ("Stelle", "die", "-n", "noun", "position / job", "آسامی", "Ich suche eine neue Stelle.", "I am looking for a new job."),
+            ("Gehalt", "das", "Gehälter", "noun", "salary", "تنخواہ", "Das Gehalt ist fair.", "The salary is fair."),
+            ("Bewerbung", "die", "-en", "noun", "application", "درخواست", "Ich schreibe eine Bewerbung.", "I am writing an application."),
+            ("Kurs", "der", "-e", "noun", "course", "کورس", "Der Kurs beginnt im September.", "The course starts in September."),
+            ("Prüfung", "die", "-en", "noun", "exam", "امتحان", "Die Prüfung war schwer.", "The exam was difficult."),
+            ("Zertifikat", "das", "-e", "noun", "certificate", "سرٹیفکیٹ", "Ich möchte das A2-Zertifikat machen.", "I would like to take the A2 certificate."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Travel",
+        [
+            ("Reise", "die", "-n", "noun", "trip / journey", "سفر", "Die Reise war sehr schön.", "The trip was very nice."),
+            ("Fahrkarte", "die", "-n", "noun", "ticket", "ٹکٹ", "Ich kaufe eine Fahrkarte nach Köln.", "I am buying a ticket to Cologne."),
+            ("Flughafen", "der", "Flughäfen", "noun", "airport", "ہوائی اڈہ", "Der Flughafen ist weit von der Stadt.", "The airport is far from the city."),
+            ("Verspätung", "die", "-en", "noun", "delay", "تاخیر", "Der Zug hat zwanzig Minuten Verspätung.", "The train is twenty minutes late."),
+            ("Unterkunft", "die", "Unterkünfte", "noun", "accommodation", "رہائش", "Wir suchen eine günstige Unterkunft.", "We are looking for affordable accommodation."),
+            ("buchen", None, None, "verb", "to book", "بک کرنا", "Ich möchte ein Hotel buchen.", "I would like to book a hotel."),
+            ("verpassen", None, None, "verb", "to miss", "چھوڑ دینا", "Ich habe den Bus verpasst.", "I missed the bus."),
+            ("Koffer", "der", "-", "noun", "suitcase", "سوٹ کیس", "Mein Koffer ist zu schwer.", "My suitcase is too heavy."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Health",
+        [
+            ("Kopfschmerzen", "die", "Kopfschmerzen", "noun", "headache", "سر درد", "Ich habe seit gestern Kopfschmerzen.", "I have had a headache since yesterday."),
+            ("Fieber", "das", None, "noun", "fever", "بخار", "Er hat hohes Fieber.", "He has a high fever."),
+            ("Husten", "der", None, "noun", "cough", "کھانسی", "Der Husten ist noch nicht besser.", "The cough is not better yet."),
+            ("Erkältung", "die", "-en", "noun", "cold", "نزلہ زکام", "Ich habe eine Erkältung.", "I have a cold."),
+            ("Tablette", "die", "-n", "noun", "tablet / pill", "گولی", "Nehmen Sie die Tablette nach dem Essen.", "Take the tablet after the meal."),
+            ("Rezept", "das", "-e", "noun", "prescription / recipe", "نسخہ", "Der Arzt schreibt ein Rezept.", "The doctor writes a prescription."),
+            ("sich fühlen", None, None, "verb", "to feel", "محسوس کرنا", "Ich fühle mich heute besser.", "I feel better today."),
+            ("Behandlung", "die", "-en", "noun", "treatment", "علاج", "Die Behandlung dauert zwei Wochen.", "The treatment lasts two weeks."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Housing",
+        [
+            ("Miete", "die", "-n", "noun", "rent", "کرایہ", "Die Miete ist zu hoch.", "The rent is too high."),
+            ("Nebenkosten", "die", "Nebenkosten", "noun", "additional costs", "اضافی اخراجات", "Die Nebenkosten sind im Preis enthalten.", "Additional costs are included in the price."),
+            ("Vermieter", "der", "-", "noun", "landlord", "مالک مکان", "Der Vermieter wohnt im Erdgeschoss.", "The landlord lives on the ground floor."),
+            ("Heizung", "die", "-en", "noun", "heating", "حرارت کا نظام", "Die Heizung funktioniert nicht.", "The heating is not working."),
+            ("Balkon", "der", "-e", "noun", "balcony", "بالکن", "Die Wohnung hat einen Balkon.", "The flat has a balcony."),
+            ("Umzug", "der", "Umzüge", "noun", "move / relocation", "شفٹنگ", "Der Umzug ist nächste Woche.", "The move is next week."),
+            ("Kaution", "die", "-en", "noun", "deposit", "ضمانت", "Die Kaution beträgt zwei Monatsmieten.", "The deposit is two months' rent."),
+            ("Hausordnung", "die", "-en", "noun", "house rules", "گھر کے قواعد", "Bitte lesen Sie die Hausordnung.", "Please read the house rules."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Technology",
+        [
+            ("Handy", "das", "-s", "noun", "mobile phone", "موبائل فون", "Mein Handy ist kaputt.", "My phone is broken."),
+            ("Laptop", "der", "-s", "noun", "laptop", "لیپ ٹاپ", "Ich arbeite am Laptop.", "I work on the laptop."),
+            ("WLAN", "das", "-s", "noun", "Wi-Fi", "وائی فائی", "Das WLAN funktioniert nicht.", "The Wi-Fi is not working."),
+            ("Passwort", "das", "Passwörter", "noun", "password", "پاس ورڈ", "Ich habe mein Passwort vergessen.", "I forgot my password."),
+            ("Bildschirm", "der", "-e", "noun", "screen", "اسکرین", "Der Bildschirm ist zu klein.", "The screen is too small."),
+            ("App", "die", "-s", "noun", "app", "ایپ", "Diese App ist sehr nützlich.", "This app is very useful."),
+            ("funktionieren", None, None, "verb", "to work / function", "کام کرنا", "Der Drucker funktioniert wieder.", "The printer is working again."),
+            ("herunterladen", None, None, "verb", "to download", "ڈاؤن لوڈ کرنا", "Laden Sie die Datei herunter.", "Download the file."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Shopping & services",
+        [
+            ("Rechnung", "die", "-en", "noun", "bill / invoice", "بل", "Die Rechnung, bitte.", "The bill, please."),
+            ("Quittung", "die", "-en", "noun", "receipt", "رسید", "Kann ich eine Quittung bekommen?", "Can I get a receipt?"),
+            ("Rabatt", "der", "-e", "noun", "discount", "رعایت", "Heute gibt es zehn Prozent Rabatt.", "There is a ten percent discount today."),
+            ("umtauschen", None, None, "verb", "to exchange", "تبدیل کرنا", "Kann ich die Jacke umtauschen?", "Can I exchange the jacket?"),
+            ("Öffnungszeiten", "die", "Öffnungszeiten", "noun", "opening hours", "کھلنے کے اوقات", "Die Öffnungszeiten sind auf der Website.", "The opening hours are on the website."),
+            ("Kundenservice", "der", None, "noun", "customer service", "کسٹمر سروس", "Der Kundenservice hat mir geholfen.", "Customer service helped me."),
+            ("Lieferung", "die", "-en", "noun", "delivery", "ڈیلیوری", "Die Lieferung kommt am Freitag.", "The delivery arrives on Friday."),
+            ("Bestellung", "die", "-en", "noun", "order", "آرڈر", "Meine Bestellung ist noch nicht da.", "My order is not here yet."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Feelings & opinions",
+        [
+            ("Meinung", "die", "-en", "noun", "opinion", "رائے", "Meiner Meinung nach ist das richtig.", "In my opinion that is correct."),
+            ("zufrieden", None, None, "adjective", "satisfied", "مطمئن", "Ich bin mit dem Ergebnis zufrieden.", "I am satisfied with the result."),
+            ("enttäuscht", None, None, "adjective", "disappointed", "مایوس", "Sie war von dem Film enttäuscht.", "She was disappointed by the film."),
+            ("sich freuen", None, None, "verb", "to be glad", "خوش ہونا", "Ich freue mich auf den Urlaub.", "I am looking forward to the holiday."),
+            ("Angst", "die", "Ängste", "noun", "fear", "خوف", "Ich habe Angst vor Prüfungen.", "I am afraid of exams."),
+            ("hoffen", None, None, "verb", "to hope", "امید کرنا", "Ich hoffe, dass du kommst.", "I hope that you come."),
+            ("nervös", None, None, "adjective", "nervous", "گھبرایا ہوا", "Vor der Prüfung bin ich nervös.", "I am nervous before the exam."),
+            ("überzeugt", None, None, "adjective", "convinced", "قائل", "Ich bin überzeugt, dass das klappt.", "I am convinced that it will work."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Environment & society",
+        [
+            ("Umwelt", "die", None, "noun", "environment", "ماحول", "Wir müssen die Umwelt schützen.", "We must protect the environment."),
+            ("Müll", "der", None, "noun", "rubbish", "کچرا", "Der Müll wird am Dienstag abgeholt.", "The rubbish is collected on Tuesday."),
+            ("Energie", "die", "-n", "noun", "energy", "توانائی", "Wir sparen Energie im Haushalt.", "We save energy at home."),
+            ("Verkehr", "der", None, "noun", "traffic", "ٹریفک", "Der Verkehr ist heute schlimm.", "The traffic is bad today."),
+            ("Nachbarschaft", "die", "-en", "noun", "neighbourhood", "پڑوس", "Die Nachbarschaft ist sehr freundlich.", "The neighbourhood is very friendly."),
+            ("Gemeinde", "die", "-n", "noun", "community / municipality", "کمیونٹی", "Die Gemeinde organisiert ein Fest.", "The community is organising a festival."),
+            ("sparen", None, None, "verb", "to save", "بچانا", "Ich möchte Geld sparen.", "I would like to save money."),
+            ("schützen", None, None, "verb", "to protect", "تحفظ دینا", "Wir schützen die Natur.", "We protect nature."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Connectors",
+        [
+            ("weil", None, None, "conjunction", "because", "کیونکہ", "Ich bleibe zu Hause, weil ich krank bin.", "I am staying home because I am ill."),
+            ("dass", None, None, "conjunction", "that", "کہ", "Ich glaube, dass er Recht hat.", "I think that he is right."),
+            ("wenn", None, None, "conjunction", "if / when", "اگر / جب", "Wenn ich Zeit habe, gehe ich schwimmen.", "If I have time, I go swimming."),
+            ("trotzdem", None, None, "adverb", "nevertheless", "پھر بھی", "Es regnet, trotzdem gehen wir spazieren.", "It is raining; nevertheless we are going for a walk."),
+            ("deshalb", None, None, "adverb", "therefore", "اسی لیے", "Ich war krank, deshalb bin ich zu Hause geblieben.", "I was ill, so I stayed at home."),
+            ("außerdem", None, None, "adverb", "besides", "اس کے علاوہ", "Sie arbeitet viel, außerdem hat sie zwei Kinder.", "She works a lot; besides, she has two children."),
+            ("obwohl", None, None, "conjunction", "although", "اگرچہ", "Obwohl es regnet, gehen wir raus.", "Although it is raining, we are going out."),
+            ("während", None, None, "conjunction", "while / during", "دوران", "Während ich koche, höre ich Musik.", "While I cook, I listen to music."),
+        ],
+    ),
+    *vocabulary(
+        "A2",
+        "Common verbs",
+        [
+            ("empfehlen", None, None, "verb", "to recommend", "تجویز کرنا", "Können Sie ein Restaurant empfehlen?", "Can you recommend a restaurant?"),
+            ("vereinbaren", None, None, "verb", "to arrange", "طے کرنا", "Wir vereinbaren einen Termin.", "We are arranging an appointment."),
+            ("verschieben", None, None, "verb", "to postpone", "مؤخر کرنا", "Können wir das Treffen verschieben?", "Can we postpone the meeting?"),
+            ("sich bewerben", None, None, "verb", "to apply", "درخواست دینا", "Ich bewerbe mich um die Stelle.", "I am applying for the position."),
+            ("teilnehmen", None, None, "verb", "to take part", "حصہ لینا", "Ich nehme am Kurs teil.", "I am taking part in the course."),
+            ("sich anmelden", None, None, "verb", "to register", "رجسٹر ہونا", "Ich melde mich für die Prüfung an.", "I am registering for the exam."),
+            ("sich erinnern", None, None, "verb", "to remember", "یاد کرنا", "Ich erinnere mich an den Namen.", "I remember the name."),
+            ("besprechen", None, None, "verb", "to discuss", "گفتگو کرنا", "Wir besprechen das Problem morgen.", "We will discuss the problem tomorrow."),
+        ],
+    ),
+]

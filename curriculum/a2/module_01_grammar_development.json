@@ -1,0 +1,387 @@
+{
+  "level_code": "A2",
+  "module_number": 1,
+  "title": "Grammar Development",
+  "description": "The dative case, two-way prepositions and reflexive verbs.",
+  "focus": "Dative, case contrast, two-way prepositions, reflexives",
+  "estimated_minutes": 48,
+  "sort_order": 1,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m1-dative",
+      "title": "The dative case",
+      "lesson_type": "grammar",
+      "summary": "Use the dative for indirect objects and after common dative verbs and prepositions.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Form the dative articles.",
+          "Use dative pronouns.",
+          "Recognise verbs and prepositions that take the dative."
+        ],
+        "explanation": {
+          "en": "The dative marks the receiver of something: 'Ich gebe dem Mann das Buch'. Masculine and neuter articles change to dem/einem, feminine stays der/einer, plural becomes den + -n on the noun.",
+          "ur": "اس سبق میں آپ داتیو کیس اور اس کا استعمال سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "subject + verb + dative person + accusative thing",
+        "rules": [
+          {
+            "title": "Articles",
+            "detail_en": "der → dem, das → dem, die → der, die (pl) → den + noun -n. ein → einem, eine → einer, keine → keinen + noun -n.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Pronouns",
+            "detail_en": "mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Dative verbs",
+            "detail_en": "helfen, danken, gefallen, gehören, passen, schmecken, antworten, folgen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Dative prepositions",
+            "detail_en": "aus, bei, mit, nach, seit, von, zu, gegenüber.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich helfe meinem Bruder.",
+            "en": "I help my brother.",
+            "ur": "میں اپنے بھائی کی مدد کرتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das Buch gehört der Lehrerin.",
+            "en": "The book belongs to the teacher.",
+            "ur": "کتاب ٹیچر کی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir fahren mit dem Bus.",
+            "en": "We travel by bus.",
+            "ur": "ہم بس سے سفر کرتے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Kannst du mir bitte helfen?",
+            "en": "Can you please help me?",
+            "ur": "کیا آپ میری مدد کر سکتے ہیں؟",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich helfe mein Bruder.",
+            "right": "Ich helfe meinem Bruder.",
+            "why_en": "helfen takes the dative; mein becomes meinem.",
+            "why_ur": "helfen کے بعد داتیو آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich danke ___ Frau. (die)",
+            "answer": "der",
+            "explanation": "Feminine dative = der."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Wir fahren mit ___ Zug. (der)",
+            "answer": "dem",
+            "explanation": "mit + dative; der → dem."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Rewrite in the dative: Ich helfe mein Vater.",
+            "answer": "Ich helfe meinem Vater.",
+            "explanation": "Vater is masculine dative."
+          }
+        ],
+        "summary_en": "Use the dative for indirect objects and after common dative verbs and prepositions.",
+        "summary_ur": "خلاصہ: داتیو کیس اور اس کا استعمال۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m1-acc-dative",
+      "title": "Accusative vs dative",
+      "lesson_type": "grammar",
+      "summary": "Choose the right case for direct and indirect objects.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Identify the direct and indirect object.",
+          "Use dative for the receiver and accusative for the thing.",
+          "Apply the pattern to common verbs."
+        ],
+        "explanation": {
+          "en": "Many verbs take two objects: a person (dative) and a thing (accusative). Word order is usually dative person before accusative thing, but a pronoun comes first.",
+          "ur": "اس سبق میں آپ اکیوزیٹیو اور داتیو میں فرق سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "verb + dative person + accusative thing",
+        "rules": [
+          {
+            "title": "Two-object verbs",
+            "detail_en": "geben, schenken, zeigen, bringen, schicken, erklären, empfehlen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Pronoun order",
+            "detail_en": "Ich gebe es ihm (accusative pronoun before dative pronoun).",
+            "detail_ur": ""
+          },
+          {
+            "title": "Only one object",
+            "detail_en": "Some verbs take only dative (helfen) or only accusative (sehen).",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich gebe dem Kind einen Apfel.",
+            "en": "I give the child an apple.",
+            "ur": "میں بچے کو سیب دیتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sie zeigt mir die Fotos.",
+            "en": "She shows me the photos.",
+            "ur": "وہ مجھے تصویریں دکھاتی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir schenken ihr ein Buch.",
+            "en": "We give her a book.",
+            "ur": "ہم اسے ایک کتاب تحفے میں دیتے ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich gebe das Kind einen Apfel.",
+            "right": "Ich gebe dem Kind einen Apfel.",
+            "why_en": "The child receives the apple, so it is dative.",
+            "why_ur": "بچہ وصول کرنے والا ہے، اس لیے داتیو۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich zeige ___ Mann das Foto. (der)",
+            "answer": "dem",
+            "explanation": "The man receives the photo → dative."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Sie bringt ___ Kind ein Geschenk. (das)",
+            "answer": "dem",
+            "explanation": "Neuter dative = dem."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Rewrite with a pronoun: Ich gebe dem Mann das Buch.",
+            "answer": "Ich gebe es ihm.",
+            "explanation": "Accusative pronoun es before dative ihm."
+          }
+        ],
+        "summary_en": "Choose the right case for direct and indirect objects.",
+        "summary_ur": "خلاصہ: اکیوزیٹیو اور داتیو میں فرق۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m1-two-way",
+      "title": "Two-way prepositions",
+      "lesson_type": "grammar",
+      "summary": "Choose accusative for movement and dative for position with the nine two-way prepositions.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Name the two-way prepositions.",
+          "Use accusative after 'wohin' (movement).",
+          "Use dative after 'wo' (position)."
+        ],
+        "explanation": {
+          "en": "The prepositions an, auf, hinter, in, neben, über, unter, vor and zwischen take the accusative when there is movement towards a destination, and the dative when something is already in a position.",
+          "ur": "اس سبق میں آپ دو کیس والے حروفِ جار سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "wohin? → accusative · wo? → dative",
+        "rules": [
+          {
+            "title": "Movement",
+            "detail_en": "Ich gehe in die Küche. Ich lege das Buch auf den Tisch.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Position",
+            "detail_en": "Ich bin in der Küche. Das Buch liegt auf dem Tisch.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Contractions",
+            "detail_en": "in + dem = im, in + das = ins, an + dem = am, an + das = ans.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich gehe ins Kino.",
+            "en": "I am going to the cinema.",
+            "ur": "میں سنیما جا رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich bin im Kino.",
+            "en": "I am at the cinema.",
+            "ur": "میں سنیما میں ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Katze schläft unter dem Tisch.",
+            "en": "The cat is sleeping under the table.",
+            "ur": "بلی میز کے نیچے سو رہی ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Stell die Flasche auf den Tisch.",
+            "en": "Put the bottle on the table.",
+            "ur": "بوتل میز پر رکھیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich bin in die Küche.",
+            "right": "Ich bin in der Küche.",
+            "why_en": "Position uses the dative.",
+            "why_ur": "جگہ بتانے کے لیے داتیو آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich gehe ___ Schule. (die)",
+            "answer": "in die",
+            "explanation": "Movement → accusative."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Das Buch liegt auf ___ Tisch. (der)",
+            "answer": "dem",
+            "explanation": "Position → dative."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: I am going to the station.",
+            "answer": "Ich gehe zum Bahnhof.",
+            "explanation": "zu + dative contracts to zum."
+          }
+        ],
+        "summary_en": "Choose accusative for movement and dative for position with the nine two-way prepositions.",
+        "summary_ur": "خلاصہ: دو کیس والے حروفِ جار۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m1-reflexive",
+      "title": "Reflexive verbs",
+      "lesson_type": "grammar",
+      "summary": "Talk about routines, feelings and relationships with reflexive verbs.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use reflexive pronouns in the accusative and dative.",
+          "Conjugate common reflexive verbs.",
+          "Place the reflexive pronoun correctly."
+        ],
+        "explanation": {
+          "en": "Reflexive verbs refer back to the subject: 'Ich freue mich'. The reflexive pronoun is mich, dich, sich, uns, euch, sich. Some verbs use a dative reflexive pronoun when there is another object.",
+          "ur": "اس سبق میں آپ ریفلکسیو فعل سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "subject + verb + reflexive pronoun",
+        "rules": [
+          {
+            "title": "Accusative reflexive",
+            "detail_en": "sich freuen, sich waschen, sich anziehen, sich interessieren für, sich erinnern an.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Dative reflexive",
+            "detail_en": "sich die Zähne putzen, sich die Haare waschen, sich etwas wünschen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Word order",
+            "detail_en": "In a main clause the pronoun follows the verb: Ich freue mich. With a modal: Ich muss mich beeilen.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich freue mich auf das Wochenende.",
+            "en": "I am looking forward to the weekend.",
+            "ur": "میں ہفتے کے آخر کا منتظر ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Er interessiert sich für Musik.",
+            "en": "He is interested in music.",
+            "ur": "وہ موسیقی میں دلچسپی رکھتا ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wir treffen uns um acht Uhr.",
+            "en": "We meet at eight o'clock.",
+            "ur": "ہم آٹھ بجے ملتے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich putze mir die Zähne.",
+            "en": "I brush my teeth.",
+            "ur": "میں اپنے دانت صاف کرتا ہوں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich freue auf das Wochenende.",
+            "right": "Ich freue mich auf das Wochenende.",
+            "why_en": "The reflexive pronoun is required.",
+            "why_ur": "ریفلکسیو ضمیر لازمی ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Wir treffen ___ morgen.",
+            "answer": "uns",
+            "explanation": "wir → uns."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Er interessiert ___ für Sport.",
+            "answer": "sich",
+            "explanation": "er → sich."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: I am looking forward to the holiday.",
+            "answer": "Ich freue mich auf den Urlaub.",
+            "explanation": "sich freuen auf + accusative."
+          }
+        ],
+        "summary_en": "Talk about routines, feelings and relationships with reflexive verbs.",
+        "summary_ur": "خلاصہ: ریفلکسیو فعل۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

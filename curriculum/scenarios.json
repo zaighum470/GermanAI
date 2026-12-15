@@ -1,0 +1,102 @@
+{
+  "A1": [
+    {
+      "slug": "cafe_berlin",
+      "title": "In a Berlin café",
+      "description": "Order a drink and a snack, ask for the bill, and handle a small problem with your order.",
+      "setting": "You are a friendly café server in Berlin. The student is a customer. It is a quiet afternoon.",
+      "goals": ["Greet the server politely", "Order a drink and something to eat", "Ask how much it costs", "Ask for the bill"],
+      "starter": "Guten Tag! Willkommen im Café Sonne. Was möchten Sie trinken?"
+    },
+    {
+      "slug": "supermarket",
+      "title": "At the supermarket",
+      "description": "Find products, ask where something is, and pay at the till.",
+      "setting": "You are a helpful supermarket assistant in a small German town. The student is shopping for the week.",
+      "goals": ["Ask where a product is", "Say how much you need", "Understand the price", "Pay and say goodbye"],
+      "starter": "Guten Tag! Kann ich Ihnen helfen? Suchen Sie etwas?"
+    },
+    {
+      "slug": "first_meeting",
+      "title": "Meeting a neighbour",
+      "description": "Introduce yourself to a new neighbour and talk about where you come from.",
+      "setting": "You are a friendly neighbour in the hallway of an apartment building. You have just met the student.",
+      "goals": ["Say your name", "Say where you come from", "Ask simple questions", "Say goodbye politely"],
+      "starter": "Hallo! Ich glaube, wir sind neue Nachbarn. Ich heiße Anna. Und du?"
+    },
+    {
+      "slug": "train_station",
+      "title": "At the train station",
+      "description": "Buy a ticket, ask for the platform and understand the departure time.",
+      "setting": "You are a clerk at a German train station ticket counter. The student wants to travel to Munich.",
+      "goals": ["Ask for a ticket", "Say where you want to go", "Ask for the platform", "Understand the time"],
+      "starter": "Guten Morgen! Wohin möchten Sie fahren?"
+    },
+    {
+      "slug": "doctor",
+      "title": "At the doctor's practice",
+      "description": "Describe a simple health problem and understand the doctor's advice.",
+      "setting": "You are a patient and friendly general practitioner. The student has a headache and a sore throat.",
+      "goals": ["Say what hurts", "Answer simple questions", "Understand advice", "Ask when to take the medicine"],
+      "starter": "Guten Tag, nehmen Sie bitte Platz. Was fehlt Ihnen?"
+    },
+    {
+      "slug": "weekend_plans",
+      "title": "Talking about the weekend",
+      "description": "Talk about free time, hobbies and simple weekend plans.",
+      "setting": "You are a German-speaking friend chatting with the student on a Friday afternoon.",
+      "goals": ["Talk about hobbies", "Make a simple suggestion", "Accept or decline politely", "Ask a question back"],
+      "starter": "Hallo! Das Wochenende ist fast da. Was machst du gern in deiner Freizeit?"
+    }
+  ],
+  "A2": [
+    {
+      "slug": "apartment_viewing",
+      "title": "An apartment viewing",
+      "description": "Ask about rent, size, neighbours and the move-in date.",
+      "setting": "You are a landlord showing a two-room apartment in Leipzig. The student is a possible tenant.",
+      "goals": ["Ask about the rent and extra costs", "Ask about the size and location", "Explain your situation", "Arrange a next step"],
+      "starter": "Guten Tag! Schön, dass Sie da sind. Hier ist die Wohnung. Haben Sie schon Fragen?"
+    },
+    {
+      "slug": "job_interview",
+      "title": "A small job interview",
+      "description": "Talk about experience, availability and why you want the job.",
+      "setting": "You are a friendly manager at a small German company interviewing the student for a part-time job.",
+      "goals": ["Introduce yourself professionally", "Talk about experience in the Perfekt", "Ask about working hours", "Close the conversation politely"],
+      "starter": "Guten Tag, vielen Dank für Ihr Kommen. Erzählen Sie mir bitte kurz von sich."
+    },
+    {
+      "slug": "holiday_stories",
+      "title": "Telling a holiday story",
+      "description": "Talk about a past trip using the Perfekt and simple connectors.",
+      "setting": "You are a friend who has just come back from a holiday. You ask the student about their last trip.",
+      "goals": ["Say where you went", "Describe what you did", "Give a simple opinion", "Ask your friend about their trip"],
+      "starter": "Hey! Ich bin gerade aus Italien zurück. Wo warst du in deinem letzten Urlaub?"
+    },
+    {
+      "slug": "restaurant_problem",
+      "title": "Solving a restaurant problem",
+      "description": "Explain a problem with an order, ask for a change and respond politely.",
+      "setting": "You are a polite restaurant manager in Hamburg. The student's dish was not what they ordered.",
+      "goals": ["Explain the problem clearly", "Ask for a solution", "Understand the offer", "Respond politely"],
+      "starter": "Guten Abend. Ist alles in Ordnung mit Ihrem Essen?"
+    },
+    {
+      "slug": "phone_appointment",
+      "title": "Making an appointment by phone",
+      "description": "Book an appointment, give personal details and change the time if necessary.",
+      "setting": "You are a receptionist at a doctor's practice answering the phone. The student wants an appointment.",
+      "goals": ["Say why you are calling", "Offer and compare times", "Give your name and date of birth", "Confirm the appointment"],
+      "starter": "Praxis Dr. Weber, guten Tag. Was kann ich für Sie tun?"
+    },
+    {
+      "slug": "workplace_smalltalk",
+      "title": "Small talk at work",
+      "description": "Chat with a colleague about the day, the weather and weekend plans.",
+      "setting": "You are a friendly colleague in the kitchen of a German office at lunchtime.",
+      "goals": ["Greet a colleague", "Talk about your day", "Make plans for the weekend", "Use polite informal language"],
+      "starter": "Hallo! Auch schon Mittagspause? Wie war dein Morgen?"
+    }
+  ]
+}

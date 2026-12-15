@@ -1,0 +1,364 @@
+{
+  "level_code": "A2",
+  "module_number": 7,
+  "title": "A2 Examination Preparation",
+  "description": "Exam strategy and integrated practice for grammar, vocabulary, skills and the mock exam.",
+  "focus": "Exam practice and strategy",
+  "estimated_minutes": 48,
+  "sort_order": 7,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m7-grammar-test",
+      "title": "Grammar and vocabulary test",
+      "lesson_type": "assessment",
+      "summary": "Practise typical A2 grammar and vocabulary exam tasks.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Complete gaps with the correct form.",
+          "Choose the right word or preposition.",
+          "Manage time across mixed tasks."
+        ],
+        "explanation": {
+          "en": "A2 grammar tasks test cases, tenses, connectors and prepositions in short contexts. Read the whole sentence before choosing an answer, and check the verb ending.",
+          "ur": "اس سبق میں آپ گرامر اور الفاظ کا امتحانی مشق سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "context → form → check",
+        "rules": [
+          {
+            "title": "Typical tasks",
+            "detail_en": "Fill in the correct article, verb form, preposition or connector.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Tenses",
+            "detail_en": "Decide between present, Perfekt and Präteritum from time words.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Checking",
+            "detail_en": "Re-read the sentence: does the verb agree with the subject? Is the case correct?",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe gestern einen Freund getroffen.",
+            "en": "I met a friend yesterday.",
+            "ur": "میں کل ایک دوست سے ملا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wenn ich Zeit habe, gehe ich ins Fitnessstudio.",
+            "en": "When I have time, I go to the gym.",
+            "ur": "جب وقت ہوتا ہے تو میں جم جاتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sie fährt mit dem Fahrrad zur Arbeit.",
+            "en": "She cycles to work.",
+            "ur": "وہ سائیکل سے کام جاتی ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich habe gestern einen Freund getroffen gehabt.",
+            "right": "Ich habe gestern einen Freund getroffen.",
+            "why_en": "One helping verb is enough.",
+            "why_ur": "ایک ہی معاون فعل کافی ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich interessiere mich ___ Musik.",
+            "answer": "für",
+            "explanation": "sich interessieren für + accusative."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Er ___ gestern zu Hause geblieben. (sein)",
+            "answer": "ist",
+            "explanation": "bleiben takes sein in the Perfekt."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Complete: Ich lerne Deutsch, ___ ich in Berlin arbeiten will.",
+            "answer": "weil",
+            "explanation": "Reason → weil with verb final."
+          }
+        ],
+        "summary_en": "Practise typical A2 grammar and vocabulary exam tasks.",
+        "summary_ur": "خلاصہ: گرامر اور الفاظ کا امتحانی مشق۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m7-reading-listening",
+      "title": "Reading and listening under time pressure",
+      "lesson_type": "practice",
+      "summary": "Apply skimming, scanning and prediction strategies to A2 texts and audio.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Skim a text for the main idea.",
+          "Scan for specific details.",
+          "Predict answers before listening."
+        ],
+        "explanation": {
+          "en": "A2 texts are longer but still structured. Read the questions first, underline key words and find the matching paragraph. In listening, the answer often comes after a small pause or a repeated word.",
+          "ur": "اس سبق میں آپ وقت کی قید میں پڑھنا اور سننا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "question → key words → evidence",
+        "rules": [
+          {
+            "title": "True/false tasks",
+            "detail_en": "Look for the exact detail. A text can mention a word but say the opposite.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Matching tasks",
+            "detail_en": "Match meaning, not just one shared word.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Listening",
+            "detail_en": "Do not stop at an unknown word; keep listening for the answer.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Anmeldung ist bis Freitag möglich.",
+            "en": "Registration is possible until Friday.",
+            "ur": "رجسٹریشن جمعے تک ممکن ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Der Kurs findet zweimal pro Woche statt.",
+            "en": "The course takes place twice a week.",
+            "ur": "کورس ہفتے میں دو بار ہوتا ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Leider ist der Aufzug kaputt.",
+            "en": "Unfortunately the lift is broken.",
+            "ur": "بدقسمتی سے لفٹ خراب ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "A word appears in the text, so the answer must be true.",
+            "right": "Check what the sentence actually says about that word.",
+            "why_en": "Shared vocabulary is not proof; read the full statement.",
+            "why_ur": "مشترک لفظ ثبوت نہیں؛ پورا جملہ پڑھیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What should you read first in a reading task?",
+            "answer": "The questions",
+            "explanation": "Questions guide your reading."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "A text says 'Der Kurs ist ausgebucht'. Is there a place?",
+            "answer": "No",
+            "explanation": "ausgebucht = fully booked."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Name one listening strategy.",
+            "answer": "Predict answers / listen for key words.",
+            "explanation": "Both are effective."
+          }
+        ],
+        "summary_en": "Apply skimming, scanning and prediction strategies to A2 texts and audio.",
+        "summary_ur": "خلاصہ: وقت کی قید میں پڑھنا اور سننا۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m7-writing",
+      "title": "Writing an exam message",
+      "lesson_type": "practice",
+      "summary": "Write a complete A2 message that covers all required points.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Cover every bullet point in the task.",
+          "Use appropriate formal or informal language.",
+          "Check grammar and spelling before submitting."
+        ],
+        "explanation": {
+          "en": "In an A2 writing task, every bullet point must appear. Plan for one or two sentences per point, use connectors, and reserve two minutes to check verb endings and capital letters.",
+          "ur": "اس سبق میں آپ امتحانی پیغام لکھنا سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "greeting + point 1 + point 2 + point 3 + closing",
+        "rules": [
+          {
+            "title": "Planning",
+            "detail_en": "Underline the three or four content points. Number them in your plan.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Language",
+            "detail_en": "Use weil, deshalb, trotzdem and time connectors to link sentences.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Checking",
+            "detail_en": "Check: verb second, verb final after weil, capitalised nouns, correct greeting.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich schreibe Ihnen, weil ich einen Termin brauche.",
+            "en": "I am writing because I need an appointment.",
+            "ur": "میں لکھ رہا ہوں کیونکہ مجھے ملاقات چاہیے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Außerdem möchte ich wissen, wie lange der Kurs dauert.",
+            "en": "I would also like to know how long the course lasts.",
+            "ur": "میں یہ بھی جاننا چاہتا ہوں کہ کورس کتنا لمبا ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Bitte antworten Sie mir bis Freitag.",
+            "en": "Please reply to me by Friday.",
+            "ur": "براہِ کرم جمعے تک جواب دیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "I will write one sentence for all points.",
+            "right": "Write one or two sentences per content point.",
+            "why_en": "Examiners award points for each covered content point.",
+            "why_ur": "ہر نکات کے لیے الگ جملہ لکھیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What happens if you miss a bullet point?",
+            "answer": "You lose content marks.",
+            "explanation": "Content points are marked separately."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Link a reason with ___.",
+            "answer": "weil",
+            "explanation": "weil gives a reason."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Name one thing to check before submitting.",
+            "answer": "Verb endings / capital letters / all points covered.",
+            "explanation": "Any of these checks."
+          }
+        ],
+        "summary_en": "Write a complete A2 message that covers all required points.",
+        "summary_ur": "خلاصہ: امتحانی پیغام لکھنا۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m7-speaking-mock",
+      "title": "Speaking and the A2 mock exam",
+      "lesson_type": "assessment",
+      "summary": "Practise the speaking tasks and complete a full mock exam.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Introduce yourself and ask questions.",
+          "Describe a picture or a topic.",
+          "Plan and complete a mock exam."
+        ],
+        "explanation": {
+          "en": "The A2 speaking exam usually includes introductions, questions about a topic and planning something together. Speak in full sentences, ask a question back and use polite forms.",
+          "ur": "اس سبق میں آپ بولنے کی مشق اور A2 ماک امتحان سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "introduce → ask → describe → plan",
+        "rules": [
+          {
+            "title": "Part 1",
+            "detail_en": "Introduce yourself: name, origin, job, hobby, German course.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Part 2",
+            "detail_en": "Ask and answer questions about a everyday topic: shopping, travel, health, work.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Part 3",
+            "detail_en": "Plan something together: a trip, a party, a visit. Suggest, accept and decline.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich würde gern am Wochenende einen Ausflug machen.",
+            "en": "I would like to go on a trip at the weekend.",
+            "ur": "میں ہفتے کے آخر میں سیر پر جانا چاہوں گا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Was hältst du davon, wenn wir uns um zehn Uhr treffen?",
+            "en": "What do you think about meeting at ten?",
+            "ur": "کیا خیال ہے کہ ہم دس بجے ملیں؟",
+            "kind": "positive"
+          },
+          {
+            "de": "Das ist eine gute Idee. Ich bringe etwas zu essen mit.",
+            "en": "That is a good idea. I will bring some food.",
+            "ur": "یہ اچھا خیال ہے۔ میں کھانا لاؤں گا۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "I will only answer with one word.",
+            "right": "Answer in full sentences and add one detail.",
+            "why_en": "Full sentences demonstrate grammar and vocabulary.",
+            "why_ur": "مکمل جملوں میں جواب دیں۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What should you do in a planning task?",
+            "answer": "Make suggestions and react to your partner.",
+            "explanation": "Planning is interactive."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "___ hältst du davon? (What do you think?)",
+            "answer": "Was",
+            "explanation": "Was hältst du davon?"
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Invite your partner to meet on Saturday.",
+            "answer": "Wollen wir uns am Samstag treffen?",
+            "explanation": "A natural invitation."
+          }
+        ],
+        "summary_en": "Practise the speaking tasks and complete a full mock exam.",
+        "summary_ur": "خلاصہ: بولنے کی مشق اور A2 ماک امتحان۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# GermanAI — runtime dependencies (Streamlit Community Cloud compatible)
+# Pinned to the versions verified in Phase 1.
+
+# UI
+streamlit==1.68.0
+
+# Config / validation
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+email-validator==2.4.0
+
+# Database + auth
+supabase==2.34.1
+
+# LLM orchestration
+langchain-core==1.9.4
+langchain-groq==1.2.1
+groq==1.7.0
+
+# Audio (TTS). STT uses Groq Whisper through the `groq` SDK.
+edge-tts==7.4.2
+gTTS==2.5.4

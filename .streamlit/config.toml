@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#10243a"
+backgroundColor = "#f4f7fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#10243a"
+
+[server]
+headless = true
+runOnSave = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+# Keep the st.navigation menu visible. The entrypoint gates every page behind
+# auth, so the menu is safe; turning this off hides all navigation.
+showSidebarNavigation = true

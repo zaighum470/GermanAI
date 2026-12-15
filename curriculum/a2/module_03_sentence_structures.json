@@ -1,0 +1,370 @@
+{
+  "level_code": "A2",
+  "module_number": 3,
+  "title": "Sentence Structures",
+  "description": "Subordinate clauses, connectors and complex sentences.",
+  "focus": "Subordinate clauses, connectors, relative clauses",
+  "estimated_minutes": 48,
+  "sort_order": 3,
+  "is_published": true,
+  "lessons": [
+    {
+      "slug": "a2-m3-subordinate",
+      "title": "Subordinate clauses with weil, dass and wenn",
+      "lesson_type": "grammar",
+      "summary": "Give reasons, report thoughts and describe conditions with verb-final clauses.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Put the conjugated verb at the end of a subordinate clause.",
+          "Use weil, dass and wenn correctly.",
+          "Combine main and subordinate clauses."
+        ],
+        "explanation": {
+          "en": "After weil (because), dass (that) and wenn (when/if), the conjugated verb moves to the end: 'Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.'",
+          "ur": "اس سبق میں آپ بنیادی جملے کے ساتھ ذیلی جملے سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "main clause + conjunction + … + verb",
+        "rules": [
+          {
+            "title": "weil",
+            "detail_en": "Answers 'warum?': Ich bleibe zu Hause, weil ich krank bin.",
+            "detail_ur": ""
+          },
+          {
+            "title": "dass",
+            "detail_en": "Reports thoughts and facts: Ich glaube, dass er Recht hat.",
+            "detail_ur": ""
+          },
+          {
+            "title": "wenn",
+            "detail_en": "Condition or repeated time: Wenn es regnet, bleibe ich zu Hause.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+            "en": "I learn German because I want to work in Germany.",
+            "ur": "میں جرمن سیکھتا ہوں کیونکہ میں جرمنی میں کام کرنا چاہتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich glaube, dass du Recht hast.",
+            "en": "I think that you are right.",
+            "ur": "مجھے لگتا ہے کہ تم ٹھیک ہو۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Wenn ich Zeit habe, gehe ich schwimmen.",
+            "en": "If I have time, I go swimming.",
+            "ur": "اگر وقت ہو تو میں تیراکی کرنے جاتا ہوں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich lerne Deutsch, weil ich möchte in Deutschland arbeiten.",
+            "right": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+            "why_en": "The conjugated verb goes to the end after weil.",
+            "why_ur": "weil کے بعد فعل آخر میں آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich bleibe zu Hause, weil ich krank ___.",
+            "answer": "bin",
+            "explanation": "verb final after weil."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich glaube, ___ das richtig ist.",
+            "answer": "dass",
+            "explanation": "dass introduces a reported clause."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Combine: Ich habe keine Zeit. Ich komme nicht. (weil)",
+            "answer": "Ich komme nicht, weil ich keine Zeit habe.",
+            "explanation": "Verb final."
+          }
+        ],
+        "summary_en": "Give reasons, report thoughts and describe conditions with verb-final clauses.",
+        "summary_ur": "خلاصہ: بنیادی جملے کے ساتھ ذیلی جملے۔"
+      },
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m3-connectors",
+      "title": "Connectors: deshalb, trotzdem, außerdem",
+      "lesson_type": "grammar",
+      "summary": "Link ideas and show contrast or addition without losing verb-second order.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use deshalb, trotzdem and außerdem in position one.",
+          "Keep the verb in second position after them.",
+          "Choose the right logical connection."
+        ],
+        "explanation": {
+          "en": "Conjunctions like deshalb (therefore), trotzdem (nevertheless) and außerdem (besides) take position one, so the verb comes immediately after them and the subject follows: 'Ich war krank, deshalb bin ich zu Hause geblieben.'",
+          "ur": "اس سبق میں آپ جملوں کو جوڑنے والے الفاظ سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "connector + verb + subject + …",
+        "rules": [
+          {
+            "title": "deshalb / darum",
+            "detail_en": "Shows a result: Ich habe gelernt, deshalb habe ich bestanden.",
+            "detail_ur": ""
+          },
+          {
+            "title": "trotzdem",
+            "detail_en": "Shows contrast: Es regnet, trotzdem gehen wir spazieren.",
+            "detail_ur": ""
+          },
+          {
+            "title": "außerdem",
+            "detail_en": "Adds a point: Ich spreche Englisch, außerdem lerne ich Deutsch.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Es regnet, trotzdem gehen wir spazieren.",
+            "en": "It is raining; nevertheless we are going for a walk.",
+            "ur": "بارش ہو رہی ہے، پھر بھی ہم سیر پر جا رہے ہیں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich war krank, deshalb bin ich zu Hause geblieben.",
+            "en": "I was ill, so I stayed at home.",
+            "ur": "میں بیمار تھا، اسی لیے گھر رہا۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Sie arbeitet viel, außerdem hat sie zwei Kinder.",
+            "en": "She works a lot; besides, she has two children.",
+            "ur": "وہ بہت کام کرتی ہے، اس کے علاوہ اس کے دو بچے ہیں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Es regnet, trotzdem wir gehen spazieren.",
+            "right": "Es regnet, trotzdem gehen wir spazieren.",
+            "why_en": "After trotzdem the verb comes second.",
+            "why_ur": "trotzdem کے بعد فعل دوسری جگہ آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which connector shows a result?",
+            "answer": "deshalb",
+            "explanation": "deshalb = therefore."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich habe kein Geld, ___ bleibe ich zu Hause.",
+            "answer": "deshalb",
+            "explanation": "Result → deshalb."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Rewrite: Ich bin müde. Ich arbeite weiter. (trotzdem)",
+            "answer": "Ich bin müde, trotzdem arbeite ich weiter.",
+            "explanation": "Verb second after trotzdem."
+          }
+        ],
+        "summary_en": "Link ideas and show contrast or addition without losing verb-second order.",
+        "summary_ur": "خلاصہ: جملوں کو جوڑنے والے الفاظ۔"
+      },
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m3-relative",
+      "title": "Introduction to relative clauses",
+      "lesson_type": "grammar",
+      "summary": "Give extra information about a person or thing with der, die, das.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use der, die, das as relative pronouns.",
+          "Match the pronoun to the noun it describes.",
+          "Put the verb at the end of the clause."
+        ],
+        "explanation": {
+          "en": "A relative clause describes a noun and is introduced by a relative pronoun that matches the noun's gender and number. The verb goes to the end: 'Der Mann, der dort steht, ist mein Lehrer.'",
+          "ur": "اس سبق میں آپ رشتہ دار جملے (relative clauses) سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "noun + , + relative pronoun + … + verb",
+        "rules": [
+          {
+            "title": "Pronouns",
+            "detail_en": "der (m), die (f), das (n), die (pl). Their case depends on their role in the relative clause.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Punctuation",
+            "detail_en": "A comma separates the relative clause from the main clause.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Position",
+            "detail_en": "Relative clause directly follows the noun it describes.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Mann, der dort steht, ist mein Lehrer.",
+            "en": "The man who is standing there is my teacher.",
+            "ur": "جو آدمی وہاں کھڑا ہے وہ میرا ٹیچر ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Das Buch, das ich lese, ist interessant.",
+            "en": "The book that I am reading is interesting.",
+            "ur": "جو کتاب میں پڑھ رہا ہوں وہ دلچسپ ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Die Frau, die hier arbeitet, heißt Anna.",
+            "en": "The woman who works here is called Anna.",
+            "ur": "جو عورت یہاں کام کرتی ہے اس کا نام انا ہے۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Der Mann, der steht dort, ist mein Lehrer.",
+            "right": "Der Mann, der dort steht, ist mein Lehrer.",
+            "why_en": "The verb goes to the end of the relative clause.",
+            "why_ur": "رشتہ دار جملے میں فعل آخر میں آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Das Buch, ___ ich lese, ist gut.",
+            "answer": "das",
+            "explanation": "Buch is neuter → das."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Die Frau, ___ dort wohnt, ist Ärztin.",
+            "answer": "die",
+            "explanation": "Frau is feminine → die."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Combine: Der Film ist lustig. Ich sehe den Film.",
+            "answer": "Der Film, den ich sehe, ist lustig.",
+            "explanation": "Accusative masculine pronoun: den."
+          }
+        ],
+        "summary_en": "Give extra information about a person or thing with der, die, das.",
+        "summary_ur": "خلاصہ: رشتہ دار جملے (relative clauses)۔"
+      },
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "slug": "a2-m3-zu",
+      "title": "Infinitive with zu",
+      "lesson_type": "grammar",
+      "summary": "Express intentions, hopes and duties with zu + infinitive.",
+      "estimated_minutes": 12,
+      "content": {
+        "objectives": [
+          "Use zu + infinitive after expressions like 'Ich habe Lust …'.",
+          "Place zu correctly with separable verbs.",
+          "Use um … zu for purpose."
+        ],
+        "explanation": {
+          "en": "Many expressions are followed by zu + infinitive: 'Ich habe Lust, ins Kino zu gehen'. With separable verbs, zu goes between the prefix and the verb: 'Ich versuche, früher aufzustehen'.",
+          "ur": "اس سبق میں آپ zu کے ساتھ مصدر سیکھیں گے۔ پہلے قاعدہ پڑھیں، پھر مثالیں دیکھیں اور آخر میں مشقیں حل کریں۔"
+        },
+        "structure": "expression + , + … zu + infinitive",
+        "rules": [
+          {
+            "title": "Common triggers",
+            "detail_en": "Ich habe Lust, Ich habe keine Zeit, Ich versuche, Es ist wichtig, Ich hoffe.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Separable verbs",
+            "detail_en": "aufstehen → aufzustehen, einkaufen → einzukaufen, anrufen → anzurufen.",
+            "detail_ur": ""
+          },
+          {
+            "title": "Purpose",
+            "detail_en": "um … zu = in order to: Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+            "detail_ur": ""
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe Lust, ins Kino zu gehen.",
+            "en": "I feel like going to the cinema.",
+            "ur": "میں سنیما جانا چاہتا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Es ist wichtig, jeden Tag zu üben.",
+            "en": "It is important to practise every day.",
+            "ur": "ہر روز مشق کرنا ضروری ہے۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich versuche, früher aufzustehen.",
+            "en": "I am trying to get up earlier.",
+            "ur": "میں جلدی اٹھنے کی کوشش کر رہا ہوں۔",
+            "kind": "positive"
+          },
+          {
+            "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+            "en": "I am learning German in order to work in Germany.",
+            "ur": "میں جرمنی میں کام کرنے کے لیے جرمن سیکھ رہا ہوں۔",
+            "kind": "positive"
+          }
+        ],
+        "common_mistakes": [
+          {
+            "wrong": "Ich versuche aufzustehen früher.",
+            "right": "Ich versuche, früher aufzustehen.",
+            "why_en": "zu stays with the infinitive at the end.",
+            "why_ur": "zu مصدر کے ساتھ آخر میں آتا ہے۔"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Complete: Ich habe Lust, schwimmen ___.",
+            "answer": "zu gehen",
+            "explanation": "Lust haben + zu + infinitive."
+          },
+          {
+            "type": "fill_blank",
+            "prompt": "Ich versuche, früher ___. (aufstehen)",
+            "answer": "aufzustehen",
+            "explanation": "Separable: auf + zu + stehen."
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Translate: It is important to learn vocabulary.",
+            "answer": "Es ist wichtig, Vokabeln zu lernen.",
+            "explanation": "Es ist wichtig + zu + infinitive."
+          }
+        ],
+        "summary_en": "Express intentions, hopes and duties with zu + infinitive.",
+        "summary_ur": "خلاصہ: zu کے ساتھ مصدر۔"
+      },
+      "sort_order": 4,
+      "is_published": true
+    }
+  ]
+}
