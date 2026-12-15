@@ -20,7 +20,10 @@ resp = client.auth.sign_up(
     {
         "email": email,
         "password": "Passw0rd123",
-        "options": {"data": {"full_name": "Probe User"}},
+        "options": {
+            "data": {"full_name": "Probe User"},
+            "email_redirect_to": "germanai.streamlit.app",
+        },
     }
 )
 session = getattr(resp, "session", None)
