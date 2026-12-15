@@ -22,7 +22,7 @@ resp = client.auth.sign_up(
         "password": "Passw0rd123",
         "options": {
             "data": {"full_name": "Probe User"},
-            "email_redirect_to": "germanai.streamlit.app",
+            "email_redirect_to": "https://germanai.streamlit.app",
         },
     }
 )
