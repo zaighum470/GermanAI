@@ -57,12 +57,29 @@ def sign_up(email: str, password: str, full_name: str, settings: Settings | None
     clean_email = validate_email_address(email)
     clean_password = validate_password(password)
     client = create_anon_client(resolved)
-    try:
-       import streamlit as st
 
-APP_URL = st.secrets.get(
-    "APP_URL"
-)
+    try:
+        import streamlit as st
+
+        app_url = st.secrets.get(
+            "APP_URL",
+            "http://localhost:8501"
+        )
+
+        response = client.auth.sign_up(
+            {
+                "email": clean_email,
+                "password": clean_password,
+                "options": {
+                    "data": {
+                        "full_name": (full_name or "").strip()[:120]
+                    },
+                    "email_redirect_to": app_url,
+                },
+            }
+        )
+
+        # Keep your existing response handling here.
 
 response = client.auth.sign_up(
     {
