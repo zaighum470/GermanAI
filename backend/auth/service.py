@@ -61,38 +61,19 @@ def sign_up(email: str, password: str, full_name: str, settings: Settings | None
     try:
         import streamlit as st
 
-        app_url = st.secrets.get(
-            "APP_URL",
-            "http://localhost:8501"
-        )
-
+        app_url = str(
+            st.secrets.get("APP_URL", "http://localhost:8501") or "http://localhost:8501"
+        ).strip()
         response = client.auth.sign_up(
             {
                 "email": clean_email,
                 "password": clean_password,
                 "options": {
-                    "data": {
-                        "full_name": (full_name or "").strip()[:120]
-                    },
+                    "data": {"full_name": (full_name or "").strip()[:120]},
                     "email_redirect_to": app_url,
                 },
             }
         )
-
-        # Keep your existing response handling here.
-
-response = client.auth.sign_up(
-    {
-        "email": clean_email,
-        "password": clean_password,
-        "options": {
-            "data": {
-                "full_name": (full_name or "").strip()[:120]
-            },
-            "email_redirect_to": APP_URL,
-        },
-    }
-)
     except Exception as exc:  # noqa: BLE001
         logger.info("Sign-up failed: %s", type(exc).__name__)
         raise _handle_auth_exception(exc) from exc
